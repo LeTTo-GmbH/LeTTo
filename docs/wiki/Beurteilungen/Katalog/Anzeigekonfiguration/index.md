@@ -82,6 +82,13 @@ Blendet die Spalte **Gruppe** im Katalog ein und erlaubt die Zuordnung von Schü
 
 Die Gruppen werden auch für die Funktion **Für Gruppe übernehmen** genutzt: Teilbeurteilungen, die im Schema mit `#` als Gruppenbeurteilung markiert sind, können beim klassenweisen Bewerten auf alle Schüler derselben Gruppe übertragen werden. Siehe [Für Gruppe übernehmen](../KlassenbeurteilungBewerten/index.md#für-gruppe-übernehmen).
 
+### Alias-Name
+
+Blendet die Spalte **Alias-Name** im Katalog ein (standardmäßig aus). Der Alias-Name (zB. Rufname, Aussprache) gilt für
+alle Lehrkräfte und ist für Schüler nie sichtbar – siehe [Alias-Name](../index.md#alias-name).
+
+![Schalter Alias-Name](../details/anzeigekonfiguration-alias-name.png)
+
 ### Gruppen-Auswahl
 
 Das Eingabefeld erscheint bei aktivierten Schülergruppen. Es dient zur kurzen Gruppen-Auswahl bzw. Filterangabe und wird gemeinsam mit der Anzeigekonfiguration gespeichert.

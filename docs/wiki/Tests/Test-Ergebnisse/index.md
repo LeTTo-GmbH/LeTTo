@@ -20,6 +20,8 @@ Rechts oben über der Tabelle:
   eine Aktivität läuft.
 * **Liste** – die Beispielnummern der Schüler (Reihenfolge, in der der Schüler die Frage bekommen hat) in den
   Ergebniszellen ein- oder ausblenden.
+* **Stift** – Eingabemodus **Punkte eingeben**: die Punkte je Frage direkt in der Tabelle eintragen, auch ohne
+  Versuch (Papiertest), siehe [Punkte eingeben](#punkte-eingeben).
 * **Stopp** – Aktivität beenden und die Ergebnisse für die Schüler freigeben. Das Symbol zeigt den Zustand der
   Aktivität (siehe [Aktivität beenden](#aktivität-beenden)).
 * **Teilen** – Dialog „Import / Export / Druck“ für die Ergebnisse. Die von den Schülern **abgegebenen Dateien**
@@ -62,6 +64,40 @@ einzelnen Schüler über die Aktionen seines Versuchs.
 Angezeigt werden die Schüler des Katalogs: Ist im Katalog eine
 [Schülerauswahl bzw. weitere Klassen](../../Beurteilungen/Katalog/Anzeigekonfiguration/index.md#klassen-und-schüler)
 festgelegt, gilt sie auch hier.
+
+## Punkte eingeben
+
+Der Stift in der Symbolleiste schaltet den Eingabemodus ein und aus:
+
+![Knopf Punkte eingeben](ergebnis-knopf-punkte-eingeben.png)
+
+Im Eingabemodus wird jede Spalte **Bp.1, Bp.2, …** zu einem Zahlenfeld. So können die Ergebnisse eines Tests in
+Tabellenform eingetragen werden, zB. wenn LeTTo nur zum Mitteilen der Ergebnisse eines Papiertests verwendet wird.
+
+![Eingabemodus Punkte eingeben](ergebnis-punkte-eingeben.png)
+
+* Erlaubt sind 0 bis zu den möglichen Punkten der Frage, als Dezimaltrenner Komma oder Punkt.
+* **Tab** bzw. **Enter** springt in das nächste Feld, **Shift+Enter** zurück, **Pfeil auf/ab** in dieselbe Spalte
+  der vorigen bzw. nächsten Zeile, **Esc** setzt den Wert zurück. Ein leeres Feld behält den bisherigen Wert.
+* Gespeichert wird beim Verlassen des Feldes. **Punkte**, Prozentwert und **Note** der Zeile werden sofort aktualisiert.
+* Die Punkte werden anteilig auf die Teilfragen verteilt und gelten als **vom Lehrer beurteilt**.
+* Hat ein Schüler noch keinen Versuch, wird beim ersten Eintrag ein Versuch angelegt und sofort abgeschlossen
+  (die Note wird angezeigt, der Schüler kann den Versuch nicht mehr bearbeiten).
+* Während der Eingabemodus aktiv ist, ist das automatische Aktualisieren (Polling) ausgeschaltet. Ein Klick auf eine
+  Ergebniszelle öffnet den Detail-Dialog nur außerhalb des Eingabemodus.
+
+## Korrekturen hochladen
+
+Korrigierte Dateien werden im Dialog **Import / Export / Druck** (Symbol **Teilen**) als ZIP-Datei hochgeladen. Die
+Dateinamen müssen dem Muster der heruntergeladenen Schülerdokumente entsprechen (sie enthalten die Nummer des
+Testdetails); jede Datei wird der passenden Frage des Schülers zugeordnet und erscheint als **gelbes Dokument-Symbol**.
+
+* Versteckte Einträge im ZIP werden ignoriert: `__MACOSX/…` und `._…` (ZIP-Dateien vom Mac), Dateien mit `.` am
+  Anfang, `Thumbs.db`, `desktop.ini`.
+* Ein bereits vorhandenes `korr_` im Dateinamen wird nicht verdoppelt; wird dieselbe Korrektur nochmals hochgeladen,
+  ersetzt sie die bisherige.
+* Die Zuordnung wird gegen den Test geprüft. Dateien, die keiner Frage dieses Tests zugeordnet werden können, werden mit
+  einer Meldung übersprungen.
 
 ## Sortierung
 

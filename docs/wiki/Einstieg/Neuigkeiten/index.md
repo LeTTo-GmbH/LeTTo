@@ -1,5 +1,25 @@
 # Neuigkeiten
 
+## Version 1.3 - 25.11.2026 (daily-1.3)
+* **Testmodus – Eingaben gehen nicht mehr verloren (#2592):** Nach dem Speichern bzw. beim Wechsel der Frage konnten bei
+  großen Fragen bereits eingegebene Werte verschwinden und beim nächsten Speichern auch am Server überschrieben werden.
+  Die App hält jetzt je Frage nur noch einen Stand, der Server lehnt veraltete Stände ab, die gespeicherte Eingaben
+  löschen würden – siehe [Gesicherter Modus](../../Schueler/GesicherterModus/index.md#speichern-der-eingaben)
+* **Gesicherter Modus:** der rote Knopf **i** zeigt die Hinweise ohne Fokusverlust (#2547), waagrechtes Scrollen mit
+  Shift + Mausrad bzw. Touchpad (#2588) – siehe [Gesicherter Modus](../../Schueler/GesicherterModus/index.md)
+* **Ergebnisse – Punkte eingeben (#2578):** Eingabemodus in der Ergebnistabelle, Punkte je Frage direkt eintragen, auch
+  für Papiertests – siehe [Punkte eingeben](../../Tests/Test-Ergebnisse/index.md#punkte-eingeben)
+* **Katalog – Alias-Name (#2471):** neue Spalte für Rufname oder Aussprache, für alle Lehrkräfte sichtbar, nie für
+  Schüler – siehe [Alias-Name](../../Beurteilungen/Katalog/index.md#alias-name)
+* **Bugfixes:**
+  * Korrekturen aus einer ZIP-Datei werden nicht mehr doppelt angelegt (ZIP vom Mac), erneutes Hochladen ersetzt die
+    Korrektur (#2518, #2551) – siehe [Korrekturen hochladen](../../Tests/Test-Ergebnisse/index.md#korrekturen-hochladen)
+  * Zuordnungsfrage: richtige Zuordnungen bei mehrfach gleichem linken Text werden grün angezeigt (#2587) – siehe
+    [Zuordnungsfrage](../../Fragen/Fragetypen/index.md#zuordnungsfrage)
+  * Export eines Ordners aus dem eingebundenen Exchange liefert keine leere LTO-Datei mehr (#2591) – siehe
+    [Ordner der Bibliothek](../../Bibliothek/Ordner/index.md#import--export--drucken)
+  * Import-Dialog und andere Dialoge der alten Oberfläche scrollen wieder senkrecht (#2559)
+
 ## Version 1.3 - 10.11.2026 (Entwicklungsstand)
 * **Lernmaterialien und Info-Seite für Schüler:** Der Menüpunkt „Beispiele“ heißt jetzt **Lernmaterialien** und erscheint
   nur, wenn es für den Schüler Übungsaufgaben gibt; auch Klassen allgemein gültiger Schuljahre, in denen der Schüler direkt

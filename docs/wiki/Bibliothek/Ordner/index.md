@@ -86,7 +86,10 @@ hat. Einträge mit **…** öffnen ein Untermenü.
 * **Reife- und Diplomprüfungsfragen drucken** – Angabeblätter für mündliche Prüfungen
   (siehe [Reife- und Diplomprüfungsfragen](../../Fragen/Reife-undDiplomprüfungsfragen/index.md))
 * **Ordner exportieren (LeTTo-Datei)** – alle Fragen und Unterordner als LTO-Datei
-  (siehe [Daten exportieren](../../Fragen/Dialoge/Datenexportieren/index.md))
+  (siehe [Daten exportieren](../../Fragen/Dialoge/Datenexportieren/index.md)). In der alten Oberfläche können auch
+  Ordner und einzelne Fragen aus dem eingebundenen **Exchange-Server** exportiert werden; die Fragen werden dabei vom
+  Exchange-Server geladen und in die LTO-Datei eingebettet. Der Wurzelknoten „Exchange-Server“ selbst wird nicht
+  exportiert.
 * **Daten importieren (LeTTo, Moodle-XML)** – Fragen aus einer LTO- oder Moodle-XML-Datei in diesen Ordner importieren
   (siehe [Fragen importieren](../../Fragen/Dialoge/Fragenimportieren/index.md))
 

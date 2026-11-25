@@ -36,6 +36,17 @@ Die Spalte **Gruppe** erscheint nur, wenn **Schülergruppen** in der [Anzeigekon
 
 Die Gruppenbezeichnung wird auch von der Funktion **Für Gruppe übernehmen** verwendet: Eine dafür konfigurierte Teilbeurteilung kann mit einem Klick für alle Schüler derselben Gruppe übernommen werden. Siehe [Klassenbeurteilung bewerten – Für Gruppe übernehmen](KlassenbeurteilungBewerten/index.md#für-gruppe-übernehmen).
 
+### Alias-Name
+
+Die Spalte **Alias-Name** erscheint nur, wenn **Alias-Name** in der [Anzeigekonfiguration](Anzeigekonfiguration/index.md#alias-name)
+aktiviert ist (standardmäßig aus). Hier kann für jeden Schüler zB. der Rufname oder die Aussprache des Namens eingetragen
+werden. Der Alias-Name wird beim Schüler gespeichert und ist für **alle Lehrkräfte** in allen Katalogen sichtbar, aber
+**nie für Schüler**. Gespeichert wird beim Verlassen des Feldes; **Tab** springt in die nächste Zeile, **Shift+Tab** in
+die vorige. Ein leeres Feld löscht den Alias-Namen. Ein Klick auf die Spaltenüberschrift sortiert nach dem Alias-Namen,
+die Schülersuche findet auch Alias-Namen.
+
+![Spalte Alias-Name](details/katalog-alias-name.png)
+
 ### 1. Semester und 2. Semester
 
 ![Schüler, Semesternoten und Summenwert](details/katalog-schueler-semester-summe.png)

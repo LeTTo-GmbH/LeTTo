@@ -23,6 +23,11 @@ Dem Schüler stehen zwei unterschiedliche Modi zur Fragenbeantwortung zur Verfü
 * drag &amp; drop
 * klick-klick
 
+In der Ergebnisansicht steht neben jeder Schülerantwort die korrekte Antwort. Kommt derselbe Begriff auf der linken
+Seite mehrmals vor (zB. „Grober Fehler“ für mehrere Begriffe), ist die Reihenfolge innerhalb dieser Gruppe egal: die
+korrekten Antworten werden passend zur Schülerantwort angeordnet, richtige Zuordnungen werden grün angezeigt – genauso
+wie bei der Bewertung.
+
 Moduswechsel erfolgt durch den Schüler zur Laufzeit des Tests mit einem Klick auf das Symbol ![ClipCapIt-200504-113148.PNG](ClipCapIt-200504-113148.PNG). Der Schüler kann den Modus beliebig oft wechseln.
 
 Für eine dynamische Fragenerstellung ist es möglich Werte aus dem Maximaberechnungsfeld oder auch Werte aus Datensätzen zu benutzen. Bsp: Eine Variable mit der Bezeichnung "wert" soll eingesetzt werden. Diese ist mit "{=wert}" in die Tabelle der Zuorndungsfrage einzutragen. 
