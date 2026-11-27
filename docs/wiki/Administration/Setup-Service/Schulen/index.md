@@ -10,8 +10,8 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 
 | Element | Bedeutung |
 |---|---|
-| Schulname | Bezeichnung der Schule, Link auf die Schule (`https://<server>/letto<schule>`) |
-| Kürzel | Kurzbezeichnung der Schule, ebenfalls ein Link |
+| Schulname | Bezeichnung der Schule, Link auf die Login-Seite der Schule in der App (`https://<server>/app/pages/login/<schule>`, mit [eigener Domain](../../Schul-Domain/index.md) über diese) |
+| Kürzel | Kurzbezeichnung der Schule, ebenfalls ein Link; daneben als Abzeichen die eigene Domain der Schule, wenn eine eingerichtet ist |
 | LIC | Lizenzstatus; z. B. `LICrestkey noLIC`, wenn Restkey oder Lizenz fehlen |
 | v2 | neue [Lizenzvergabe](../../Lizenzvergabe/index.md): grün = Token gültig, orange = Pflichtcheck versäumt, rot = gesperrt, abgelaufen oder ungültig; der Tooltip nennt Einzelheiten |
 | Datum (x/y) | Ablaufdatum der Lizenz – grün, orange (läuft in weniger als 20 Tagen ab) oder rot (abgelaufen) – und in Klammern die vergebenen/erlaubten Schülerlizenzen; **Keine Lizenz**, wenn die Schule keinen Lizenzcode hat |
@@ -30,6 +30,8 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 | RESTART | startet beide Container der Schule neu |
 | STOP | stoppt und entfernt nach einer Rückfrage beide Container – die Schule ist danach nicht erreichbar |
 | UPDATE | lädt die Images neu und startet beide Container neu |
+| Server deaktivieren / Inaktiv schalten / aktiv schalten | Betriebszustand der Schule (mit Rückfrage): **ohne Server** stoppt den alten LeTTo-Server, `/letto<schule>` leitet dann in die App um; **inaktiv** stoppt alle Container der Schule, sie erscheint in keiner Schulauswahl mehr (siehe [Eigene Domain einer Schule](../../Schul-Domain/index.md#verhalten-der-pfade-letto)) |
+| Domain | richtet eine [eigene Domain](../../Schul-Domain/index.md) für die Schule ein (zB. `mint.letto.at`) bzw. entfernt sie (leeres Feld); der A-Eintrag muss vorher auf den Server zeigen |
 | edit Daten | öffnet [Schule bearbeiten](../Schule-bearbeiten/index.md): Schuldaten, Administratoren, Lizenz, Datenbank importieren, Schule löschen |
 | Konfiguration | öffnet die [Schulkonfiguration](../Schule-bearbeiten/index.md#schulkonfiguration) (derzeit nur eine Platzhalterseite) |
 | LICENSE | holt die Lizenz der Schule neu vom Lizenzserver |

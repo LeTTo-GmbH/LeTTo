@@ -45,6 +45,12 @@ Anmerkung: wird CREATE_HTTPS von 1 auf 0 geändert, könnte danach die Datei htt
   * Bei Linux-Hosts auch von der Linux-Kommandozeile aus mit dem Script: 
    /opt/letto/docker/compose/certrenew.sh
 
+##  Zertifikate der Schul-Domains 
+* Hat eine Schule eine [eigene Domain](../Schul-Domain/index.md), bekommt diese ein **eigenes** Let's-Encrypt-Zertifikat; sie wird nicht in DOMAIN_ALTERNATIV eingetragen.
+* Die Erneuerung (Setup, Datensicherung, certrenew.sh) erneuert alle Zertifikate, auch die der Schul-Domains.
+* **CREATE lets encrypt CERTIFICATE** und createcert.sh erstellen das Hauptzertifikat (SERVER_NAME und DOMAIN_ALTERNATIV) neu und holen danach je Schul-Domain aus LETTO_DOMAINS ein eigenes Zertifikat. Seit letto-proxy rev7105 wird dabei nur das Hauptzertifikat gelöscht, die übrigen Zertifikate bleiben erhalten (bis dahin wurden alle Zertifikate gelöscht).
+* Werden Namen aus DOMAIN_ALTERNATIV entfernt, kann das Hauptzertifikat auch ohne vorheriges Löschen ersetzt werden – siehe [Umstellung eines Servers](../Schul-Domain/index.md#umstellung-eines-servers-mit-weiterleitungen-über-domain_alternativ).
+
 ##  eigenes Zertifikat als PEM-Zertifikat 
 * Ist ein eigenes https-Zertifikat für die Domain vorhanden kann auch diese im letto-proxy direkt verwendet werden.
 * Kopieren sie hierfür von einem **PEM-Zertifikat** das Zertifikat in die Datei **/opt/letto/docker/cert/cert.crt** und den Zertifikats-Key in die Datei **/opt/letto/docker/cert/cert.key**
