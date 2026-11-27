@@ -17,7 +17,7 @@ Geöffnet wird die Bibliothek im Menü der App über **Bibliothek**. Über **Bib
    Doppelklick stellt die Standardgröße wieder her. Die Einstellung gilt auch für die Fragen einer Aktivität und bleibt im
    Browser gespeichert.
 5. **Fragen als Kacheln** mit Vorschaubild, siehe [Fragen](Fragen/index.md)
-6. **Neue Frage** in diesem Ordner anlegen
+6. **Neu anlegen** – neuen Ordner oder neue Frage in diesem Ordner anlegen
 7. **Kopfzeile rechts** – Suche, zuletzt bearbeitete Fragen, Einstellungen, Neu laden, Hilfe und Logout
 
 ## Kopfzeile

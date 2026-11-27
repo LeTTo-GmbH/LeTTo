@@ -46,7 +46,7 @@ hat. Einträge mit **…** öffnen ein Untermenü.
 * **Im Ordner suchen** – [Suche](../Suche/index.md), auf diesen Ordner eingeschränkt
 * **Einfügen (Strg+V)** – erscheint, wenn kopierte bzw. ausgeschnittene Fragen oder ein ausgeschnittener Ordner in der
   Zwischenablage liegen
-* **Neuer Ordner …**
+* **Neu anlegen …**
   * **Neuer Ordner** – Unterordner anlegen
   * **Neue Frage …** – neue Frage in diesem Ordner, der Fragetyp wird danach gewählt
   * **Globalen Ordner einfügen** (nur Administrator) bzw. **User-Ordner einfügen** (in einem Hauptthema, wenn es noch keinen

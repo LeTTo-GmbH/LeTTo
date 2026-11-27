@@ -27,6 +27,8 @@ Rechts oben über der Tabelle:
 * **Teilen** – Dialog „Import / Export / Druck“ für die Ergebnisse. Die von den Schülern **abgegebenen Dateien**
   werden nicht hier, sondern je Frage heruntergeladen: Klick auf die Spaltenüberschrift der Frage (Bp.1, Bp.2, …) und
   dort „Alle Schülerdokumente als ZIP downloaden“ (siehe [Tabelle](#tabelle)).
+* **Bilder / Raster** (violett, ganz rechts) – zwischen der Tabelle und der [Beispielansicht](#beispielansicht)
+  umschalten.
 * **Pfeil nach oben** – Symbolleisten ausblenden, um mehr Platz für die Tabelle zu haben; eingeblendet werden sie
   wieder über das Auge-Symbol rechts oben.
 
@@ -64,6 +66,83 @@ einzelnen Schüler über die Aktionen seines Versuchs.
 Angezeigt werden die Schüler des Katalogs: Ist im Katalog eine
 [Schülerauswahl bzw. weitere Klassen](../../Beurteilungen/Katalog/Anzeigekonfiguration/index.md#klassen-und-schüler)
 festgelegt, gilt sie auch hier.
+
+## Beispielansicht
+
+Statt der Tabelle je Schüler zeigt die Beispielansicht **je Beispiel eine Kachel** mit dem Vorschaubild der Frage und den
+zusammengefassten Ergebnissen der Klasse. Umgeschaltet wird mit dem violetten Knopf ganz rechts in der Symbolleiste.
+
+![Beispielansicht](beispielansicht.png)
+
+Jede Kachel zeigt:
+
+* **Nummer** des Beispiels in der Aktivität (bei [gruppierten Fragen](../FragenGruppieren/index.md) zB. „G1.2“), Name und
+  mögliche Punkte
+* das **Vorschaubild** der Frage
+* einen **Balken** und die **Anzahl der Schüler** je Ergebnis: richtig (grün), teilweise richtig (gelb), falsch (rot),
+  nicht beurteilt (violett, Eingabe vorhanden, aber noch nicht beurteilt), nicht beantwortet (grau), nicht gestartet
+* **Ø** – durchschnittliche Punkte der bearbeiteten Versuche
+* das **Personen-Symbol** mit der Zahl der Schüler, die das Beispiel gerade geöffnet haben
+* die **Hand** – alle Schüler auf dieses Beispiel bringen (siehe [Schüler auf ein Beispiel bringen](#schüler-auf-ein-beispiel-bringen))
+
+Ein **Klick auf die Kachel** öffnet das Beispiel: links die Schüler (nach Ergebnis filterbar, mit Pfeil auf/ab blättern),
+rechts die Frage mit den **Eingaben des gewählten Schülers und den richtigen Ergebnissen**. „Bewerten“ öffnet den
+Dialog [Ergebnis einer Frage](#ergebnis-einer-frage).
+
+### Leiste über den Kacheln
+
+* **‹ Auswahl ›** – „Ganze Klasse“ oder ein einzelner Schüler (siehe [Einzelansicht](#einzelansicht)); mit den Pfeilen
+  blättert man zum vorigen bzw. nächsten Schüler.
+* **Kachelgröße** (– Regler +) – wie in der [Bibliothek](../../Bibliothek/Fragen/index.md); die Einstellung gilt für
+  Bibliothek, Aktivitäten und Beispielansicht gemeinsam. Doppelklick setzt die Standardgröße.
+* **Nicht gestartete ausblenden / einblenden (n)** – Schüler, die die Aktivität noch nicht gestartet haben, in Kacheln,
+  Zählern, Legende und Schülerauswahl aus- bzw. wieder einblenden. Die Einstellung wird im Browser gemerkt.
+* **Still auswerten (n)** – siehe [Stille Auswertung](#stille-auswertung).
+
+Darunter steht die **Legende** der Farben, rechts die Zahl der Schüler, die gerade arbeiten (offener Versuch).
+
+Am Handy zeigt die Leiste nur Symbole (der Text steht im Tooltip), die Kachelgröße entfällt, die Kacheln stehen untereinander.
+
+### Einzelansicht
+
+Wird in der Auswahl ein Schüler gewählt, zeigen die Kacheln **seine Ergebnisse**: farbiger Rand nach dem Ergebnis,
+Punkte, seine Eingaben und „gerade geöffnet“ beim Beispiel, an dem er gerade arbeitet. Die Leiste zeigt zusätzlich die
+Position in der Liste (zB. 1 / 28), den Stand des Versuchs (läuft, abgegeben, gesperrt), Punkte, Prozent und Note; die
+Legende zählt seine Ergebnisse. Fragen einer Gruppe „m aus n“, die der Schüler nicht bekommen hat, werden weggelassen.
+Ein Klick auf eine Kachel öffnet das Beispiel gleich mit diesem Schüler. **Ganze Klasse** kehrt zur Übersicht zurück.
+
+![Einzelansicht eines Schülers](beispielansicht-einzel.png)
+
+### Stille Auswertung
+
+Antworten, die ein Schüler schon eingegeben, aber noch nicht beurteilen lassen hat (zB. bei Aktivitäten ohne Prüfen),
+zählen als **nicht beurteilt**. Der Knopf **Still auswerten (n)** beurteilt diese Antworten – in der Einzelansicht nur die
+des gewählten Schülers:
+
+* Die Beurteilung wird **nicht gespeichert**: Der Schüler sieht davon nichts, seine Punkte, die Zahl seiner
+  Prüfversuche und der Versuch bleiben unverändert.
+* Die Ergebnisse fließen in Balken, Zähler und Durchschnitt ein und sind als **vorläufig** gekennzeichnet (Auge-Symbol
+  mit Zahl auf der Kachel, Hinweis in der Legende, „vorläufig“ in der Einzelansicht).
+* Ausgewertet wird nur auf Knopfdruck, in Paketen mit Fortschrittsbalken; ein weiterer Klick bricht ab. Ein erneuter
+  Klick schickt nur neue bzw. inzwischen geänderte Antworten. Ändert ein Schüler seine Antwort, gilt sie wieder als nicht
+  beurteilt.
+* Schon beurteilte Antworten (auch vom Lehrer beurteilte) werden nicht verändert.
+
+### Schüler auf ein Beispiel bringen
+
+Die **Hand** auf einer Kachel bringt alle Schüler mit offenem Versuch auf dieses Beispiel, zB. um ein Beispiel gemeinsam
+zu besprechen. Nach der Rückfrage wird die aktuelle Eingabe der Schüler gespeichert und sie wechseln innerhalb weniger
+Sekunden auf das Beispiel. Sie bleiben dort (die Fragenliste ist gesperrt), bis der Lehrer **Freigeben** klickt.
+
+![Rückfrage vor dem Steuern](beispielansicht-steuern.png)
+
+* Gibt es im Gegenstand **Schülergruppen**, wählt man in der Rückfrage die Gruppen, die auf das Beispiel gebracht werden
+  (mit der Zahl der offenen Versuche je Gruppe, eventuell „ohne Gruppe“). Die anderen Schüler arbeiten frei weiter. Sind
+  alle Gruppen gewählt, gilt es wie ohne Gruppen für alle.
+* Solange gesteuert wird, steht über den Kacheln ein Hinweis („Alle Schüler werden bei Beispiel … gehalten“ bzw. die
+  gewählten Gruppen) mit der Zahl der Schüler, die schon dort sind, und dem Knopf **Freigeben**. Die Ergebnisse werden
+  dabei laufend aktualisiert.
+* Schüler, die ihren Versuch erst später fortsetzen, kommen ebenfalls auf das Beispiel.
 
 ## Punkte eingeben
 

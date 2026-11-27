@@ -1,5 +1,18 @@
 # Neuigkeiten
 
+## Version 1.3 - 26.11.2026 (daily-1.3)
+* **Ergebnisse – Beispielansicht:** neben der Tabelle eine Ansicht mit einer Kachel je Beispiel (Vorschaubild, Ergebnisse
+  der Klasse als Balken und Zähler, Durchschnitt); Klick öffnet die Frage mit den Eingaben jedes Schülers und den
+  richtigen Ergebnissen – siehe [Beispielansicht](../../Tests/Test-Ergebnisse/index.md#beispielansicht)
+  * **Schüler auf ein Beispiel bringen:** alle Schüler mit offenem Versuch – bei Schülergruppen wahlweise nur bestimmte
+    Gruppen – werden auf ein Beispiel gebracht und dort gehalten, bis der Lehrer freigibt
+  * **Einzelansicht** je Schüler mit Blättern zum nächsten / vorigen Schüler
+  * **Still auswerten:** noch nicht beurteilte Antworten werden nur für den Lehrer beurteilt (vorläufig, nicht
+    gespeichert, der Schüler sieht nichts)
+  * nicht gestartete Versuche ausblenden, Kachelgröße wie in der Bibliothek
+* **Bibliothek:** der **+**-Knopf rechts unten legt auch Ordner an, im Kontextmenü heißt der Eintrag jetzt
+  **Neu anlegen …** – siehe [Neue Frage](../../Bibliothek/Fragen/index.md#neue-frage)
+
 ## Version 1.3 - 25.11.2026 (daily-1.3)
 * **Testmodus – Eingaben gehen nicht mehr verloren (#2592):** Nach dem Speichern bzw. beim Wechsel der Frage konnten bei
   großen Fragen bereits eingegebene Werte verschwinden und beim nächsten Speichern auch am Server überschrieben werden.

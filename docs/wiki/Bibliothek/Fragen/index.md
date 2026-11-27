@@ -33,10 +33,14 @@ Kacheln werden mit der Maus gezogen (am Handy: kurz halten und ziehen):
 
 ## Neue Frage
 
-Der runde **+**-Knopf rechts unten legt eine neue Frage im geöffneten Ordner an. Zuerst wird der Fragetyp gewählt, dann
-öffnet sich der [Editor](../Editor/index.md).
+Der runde **+**-Knopf rechts unten öffnet das Menü **Neu anlegen** für den geöffneten Ordner:
 
-![Neue Frage](neue-frage.png)
+* **Neuer Ordner** – Unterordner anlegen (siehe [Ordner](../Ordner/index.md))
+* **Fragetyp** (Mehrfach-Berechnungsfrage, Zuordnung, Multiple Choice, Freitext, Lückentext) – neue Frage dieses Typs
+  anlegen; nach dem Namen öffnet sich der [Editor](../Editor/index.md)
+* **Daten importieren** – Fragen aus einer LeTTo- oder Moodle-XML-Datei in den Ordner importieren
+
+![Neu anlegen](neue-frage.png)
 
 ## Kontextmenü
 
