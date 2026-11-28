@@ -176,6 +176,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Schule](admin/schule)
 * [Schuljahr](Tests/Schuljahr/index.md)
 * [Schultypen](admin/Schultypen/index.md)
+* [Schülereingaben in der Angabe weiterverwenden](Fragen/SchuelereingabenWeiterverwenden/index.md)
 * [Schülerpasswort setzen](Konfiguration/Schülerpasswortsetzen/index.md)
 * [Schülerpasswort zurücksetzen](Konfiguration/Schülerpasswortzurücksetzen/index.md)
 * [Setup-Service](Administration/Setup-Service/index.md)

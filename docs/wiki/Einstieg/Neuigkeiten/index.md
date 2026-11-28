@@ -1,5 +1,12 @@
 # Neuigkeiten
 
+## Version 1.3 - 28.11.2026 (daily-1.3)
+* **Schülereingaben in der Angabe weiterverwenden:** Angabetext, Formeln `{=...}` und Plugins (zB. ein Bodediagramm im
+  Plot-Plugin) werden mit den Eingaben anderer Teilfragen neu berechnet – Button „Angabe mit meinen Eingaben aktualisieren“
+  am Anfang der Teilfrage in der LeTTo-App (#1847), siehe [Schülereingaben in der Angabe weiterverwenden](../../Fragen/SchuelereingabenWeiterverwenden/index.md)
+* **Folgefehler:** eine falsche Eingabe 0 wird jetzt ebenfalls weiterverwendet (eine leere Eingabe weiterhin nicht)
+* **Bibliothek:** Datensätze mit den Namen Q0 bis Q100 sind nicht mehr erlaubt (für Teilfragen reserviert)
+
 ## Version 1.3 - 26.11.2026 (daily-1.3)
 * **Ergebnisse – Beispielansicht:** neben der Tabelle eine Ansicht mit einer Kachel je Beispiel (Vorschaubild, Ergebnisse
   der Klasse als Balken und Zähler, Durchschnitt); Klick öffnet die Frage mit den Eingaben jedes Schülers und den

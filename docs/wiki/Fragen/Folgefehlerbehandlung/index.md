@@ -16,3 +16,5 @@ Der Autor des Beispiels kann mit der Eingabe der SchülerInnen weiterverarbeiten
 Ein etwaiger Berechnungsfehler der SchülerInnen wird korrekt von LeTTo behandelt.
 <br>![150px-ClipCapIt-201218-083509.PNG](150px-ClipCapIt-201218-083509.PNG)
 
+## Eingaben auch in der Angabe verwenden
+Die Eingaben anderer Teilfragen können auch im Angabetext, in Formeln `{=...}` und in Plugins (zB. Bodediagramm im Plot-Plugin) verwendet werden. In der LeTTo-App aktualisieren Schülerinnen und Schüler die Angabe dann mit dem Button „Angabe mit meinen Eingaben aktualisieren“ – siehe [Schülereingaben in der Angabe weiterverwenden](../SchuelereingabenWeiterverwenden/index.md).
