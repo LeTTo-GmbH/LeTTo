@@ -24,5 +24,9 @@ kommen nicht wieder. Das ist nötig, wenn die Bauteilwerte in Maxima berechnet w
 [Schülereingaben](../../Fragen/SchuelereingabenWeiterverwenden/index.md#bauteile-eines-plugins-mit-eingaben-berechnen).
 Die Einstellung wird mit der Frage gespeichert (auch im `.lto`-Export).
 
+<img src="plugin-dialog-datensaetze.png" style="width:800px">
+
+Im Bild legt Plugin1 (Wsr) keine Datensätze für `R1` und `C1` an, Plugin2 (Plot) wie gewohnt.
+
 Kategorie:Dialoge [Plugins](../index.md)
 
