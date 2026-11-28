@@ -6,6 +6,10 @@
   am Anfang der Teilfrage in der LeTTo-App (#1847), siehe [Schülereingaben in der Angabe weiterverwenden](../../Fragen/SchuelereingabenWeiterverwenden/index.md)
 * **Folgefehler:** eine falsche Eingabe 0 wird jetzt ebenfalls weiterverwendet (eine leere Eingabe weiterhin nicht)
 * **Bibliothek:** Datensätze mit den Namen Q0 bis Q100 sind nicht mehr erlaubt (für Teilfragen reserviert)
+* **Schülereingaben:** Position des Buttons „Angabe mit meinen Eingaben aktualisieren“ per Tag `[INP]` bzw. `[INP Qx]`
+  im Fragetext, siehe [Position des Buttons](../../Fragen/SchuelereingabenWeiterverwenden/index.md#position-des-buttons-tag-inp)
+* **Plugin-Dialog (LeTTo-App):** Häkchen „Datensätze“ je Plugin – aus: beim Übernehmen werden für dieses Plugin keine
+  Datensätze angelegt (zB. Wsr-Bauteile, die in Maxima berechnet werden), siehe [Definition von Plugins](../../Plugins/DefinitionvonPlugins/index.md#datensaetze-anlegen)
 
 ## Version 1.3 - 26.11.2026 (daily-1.3)
 * **Ergebnisse – Beispielansicht:** neben der Tabelle eine Ansicht mit einer Kachel je Beispiel (Vorschaubild, Ergebnisse

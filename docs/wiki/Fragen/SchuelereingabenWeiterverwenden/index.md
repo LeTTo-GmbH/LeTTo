@@ -10,7 +10,8 @@ Die Funktion gibt es in der **LeTTo-App** (Test, Aktivität und Fragen-Vorschau 
 
 ## So sieht es für Schülerinnen und Schüler aus
 
-Hängt die Angabe einer Teilfrage von Eingaben anderer Teilfragen ab, steht am Anfang dieser Teilfrage der Button
+Hängt die Angabe einer Teilfrage von Eingaben anderer Teilfragen ab, steht am Anfang dieser Teilfrage (oder an der
+Stelle, die der Fragenautor mit [`[INP]`](#position-des-buttons-tag-inp) festlegt) der Button
 **„Angabe mit meinen Eingaben aktualisieren“**. Solange die benötigten Eingaben fehlen, steht an ihrer Stelle ein **?**.
 
 <img src="bode-vorher.png" style="width:700px">
@@ -45,6 +46,40 @@ LeTTo erkennt selbst, welche Teilfrage von welchen Eingaben abhängt: Verwendet 
 Klammern und die Plugin-Tags im Text **vor** dem Platzhalter `[Qx]` der Teilfrage sowie das Plugin, mit dem die
 Teilfrage beantwortet wird. Maxima-Variablen werden dabei bis zu ihren Quellen verfolgt. Eine Teilfrage ohne solche
 Bezüge bekommt keinen Button.
+
+### Position des Buttons: Tag [INP] {#position-des-buttons-tag-inp}
+
+Ohne weitere Angabe steht der Button am Anfang der Teilfrage. Mit dem Tag `[INP]` im Fragetext lässt er sich an eine
+beliebige Stelle setzen:
+
+| Tag | Wirkung |
+|-----|---------|
+| `[INP]` | Button der **nächsten** Teilfrage (des nächsten Platzhalters `[Qx]` nach dem Tag) an diese Stelle |
+| `[INP Q2]` | Button der Teilfrage `Q2` an diese Stelle – an beliebiger Stelle im Fragetext |
+
+Beispiel B mit dem Button unter dem Bodediagramm statt am Anfang von c):
+
+```html
+<li>Das Bodediagramm deiner Übertragungsfunktion (mit deinen Werten aus a und b):<br />
+[PIG Plugin1] [INP]<br />
+Wie groß ist der Betrag bei $\omega = 10 \cdot \omega_g$ in dB? $|G| = $ [Q2] dB</li>
+```
+
+<img src="button-inp.png" style="width:700px">
+
+* Groß-/Kleinschreibung ist egal (`[inp]`).
+* Hängt die Teilfrage nicht von Eingaben ab (kein Button), bleibt an der Stelle des Tags nichts stehen. Ein `[INP]`
+  ohne Teilfragenname hinter der letzten Teilfrage wird entfernt.
+
+### Bauteile eines Plugins mit Eingaben berechnen {#bauteile-eines-plugins-mit-eingaben-berechnen}
+
+Plugins wie [Wsr](../../Plugins/Wsr/index.md) legen für ihre Bauteile (zB. `R1`, `C1`) beim Übernehmen im
+[Plugin-Dialog](../../Plugins/DefinitionvonPlugins/index.md) automatisch Datensätze an. Sollen diese Werte aus
+Schülereingaben berechnet werden (zB. in Maxima `R1: Q0`), dürfen die Datensätze nicht existieren: Datensätze werden
+vor Maxima eingesetzt, die Berechnung wäre dann schon mit den Zufallswerten fertig.
+
+Dazu im Plugin-Dialog der LeTTo-App beim Plugin das Häkchen **„Datensätze“** ausschalten und die Datensätze der
+Bauteile löschen. Die Einstellung wird mit der Frage gespeichert, die Datensätze werden danach nicht mehr neu angelegt.
 
 ### Datensatznamen Q0 bis Q100
 

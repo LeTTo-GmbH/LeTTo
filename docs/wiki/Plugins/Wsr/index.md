@@ -92,7 +92,10 @@ Die Operatoren _-!? können auch nach einer Änderung mit &gt; zusätzlich verwe
 ### Datensätze
 * Das Plugin erstellt automatisch beim Beenden des Plugin-Editors die benötigten Datensätze
 * Für alle Bauteilwert darf aktuell nur ein reeller und kein komplexer Wert verwendet werden
-* Für Bauteile kann man den zugehörigen Datensatz löschen und durch eine Berechnung in Maxima überschreiben (Der Datensatz wird aber dann aktuell jedesmal wenn man in den Plugin-Dialog wechselt neu angelegt -&gt; Bug)
+* Für Bauteile kann man den zugehörigen Datensatz löschen und durch eine Berechnung in Maxima überschreiben. Damit der
+  Datensatz beim nächsten Übernehmen im Plugin-Dialog nicht wieder angelegt wird, in der LeTTo-App beim Plugin das
+  Häkchen **„Datensätze“** ausschalten (siehe [Definition von Plugins](../DefinitionvonPlugins/index.md#datensaetze-anlegen)).
+  Im alten Editor wird der Datensatz weiterhin neu angelegt.
 
 ### Verwendung des Plugins in der Frage
 #### Einfügen von Angabewerten
