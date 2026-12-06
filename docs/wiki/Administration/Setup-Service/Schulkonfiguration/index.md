@@ -1,0 +1,56 @@
+# Setup-Service: Schulkonfiguration (Cockpit einer Schule)
+
+Aufruf: Button **Konfiguration** bei einer Schule im Tab [Schulen](../Schulen/index.md) der Hauptseite.
+
+Das Cockpit bündelt alles, was eine einzelne Schule am Server betrifft, auf einer Seite mit Tabs. Die Kopfzeile zeigt Kürzel
+und Namen der Schule, den Betrieb, den Zustand von LeTTo-Server und Data-Service, die Datenbank, die Zahl der Schüler und das
+Ablaufdatum der Lizenz.
+
+| Tab | Inhalt |
+|---|---|
+| Übersicht | Kürzel, Schulname, Betrieb und letzte Sicherung der Schule |
+| Container | **Betrieb** (aktivieren, ohne Server betreiben, **stilllegen**), **Protokolle** der Container und die **Konfiguration (yml)** der Compose-Dateien |
+| Einstellungen | Werte der Schule aus der `.env` (zum Beispiel Speicher und Java-Optionen); ein leeres Feld entfernt den Wert, dann gilt der Standard der Vorlage; Änderungen wirken nach dem Neustart der Schule |
+| Benutzer | Benutzer der Schule suchen, neu anlegen und die aktuell angemeldeten Benutzer ansehen |
+| Logfiles | Logdateien der Schule ansehen, darin suchen und bereinigen |
+| Last &amp; Statistik | aktuelle Werte der Container, Verlauf und Kennzahlen im Zeitraum, Benutzeraktivität |
+| Datenbank | Zustand der Datenbank und des letzten Dumps; Dump erzeugen und herunterladen; Datenbank neu erstellen (alle Daten gehen verloren) |
+| Lizenz | Gültigkeit, Schüler- und Lehreranzahl; Lizenz prüfen, Verlauf ansehen und neu berechnen |
+| Verwaltung | Kürzel und Schulname, **Export für den Serverumzug** und **Gefährliche Aktionen** (Schule löschen) |
+
+In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die Seite neu.
+
+## Betrieb: aktiv, ohne Server, stillgelegt
+
+Im Tab **Container** wird der Betrieb der Schule umgeschaltet (jeweils mit Rückfrage):
+
+| Betrieb | Wirkung |
+|---|---|
+| aktiv | alle Container der Schule laufen |
+| ohne Server | der alte LeTTo-Server der Schule wird gestoppt, `/letto<schule>` leitet in die App um |
+| **stillgelegt** | alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben erhalten. **Aktivieren** macht es rückgängig |
+
+Stilllegen ist die Voraussetzung zum Löschen der Schule, siehe [Lebenslauf einer Schule](../Schul-Umzug/index.md#lebenslauf-einer-schule).
+
+## Verwaltung
+
+### Export für den Serverumzug
+
+Erzeugt ein Paket mit allen Daten der Schule, listet die vorhandenen Pakete mit Prüfsumme und überträgt sie zu einem anderen
+Server. Ablauf und Inhalt: [Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md).
+
+### Gefährliche Aktionen
+
+| Button | Wirkung |
+|---|---|
+| lösche Schule | nur für **stillgelegte** Schulen, mit Rückfrage. Entfernt die Schule aus der Konfiguration (`.env` wird vorher gesichert). Datenbank, Schülerfotos, Projekte, Kennlinien und öffentliche Dateien **bleiben erhalten** und stehen danach unter [Gelöschte Schulen](../Geloeschte-Schulen/index.md); dort werden sie endgültig gelöscht |
+
+Ist die Schule nicht stillgelegt, ist der Button gesperrt und ein Hinweis erklärt, dass sie zuerst im Tab **Container** stillgelegt
+werden muss.
+
+## siehe auch
+
+* [Schule anlegen und bearbeiten](../Schule-bearbeiten/index.md) (Schuldaten, Administratoren)
+* [Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md) · [Schul-Transfer](../Schul-Transfer/index.md) · [Gelöschte Schulen](../Geloeschte-Schulen/index.md)
+
+Zurück zur Übersicht: [Setup-Service](../index.md)

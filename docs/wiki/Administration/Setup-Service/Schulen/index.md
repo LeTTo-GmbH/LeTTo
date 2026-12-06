@@ -30,10 +30,10 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 | RESTART | startet beide Container der Schule neu |
 | STOP | stoppt und entfernt nach einer Rückfrage beide Container – die Schule ist danach nicht erreichbar |
 | UPDATE | lädt die Images neu und startet beide Container neu |
-| Server deaktivieren / Inaktiv schalten / aktiv schalten | Betriebszustand der Schule (mit Rückfrage): **ohne Server** stoppt den alten LeTTo-Server, `/letto<schule>` leitet dann in die App um; **inaktiv** stoppt alle Container der Schule, sie erscheint in keiner Schulauswahl mehr (siehe [Eigene Domain einer Schule](../../Schul-Domain/index.md#verhalten-der-pfade-letto)) |
+| Server deaktivieren / Stilllegen / aktiv schalten | Betriebszustand der Schule (mit Rückfrage): **ohne Server** stoppt den alten LeTTo-Server, `/letto<schule>` leitet dann in die App um; **stillgelegt** stoppt alle Container der Schule, sie erscheint in keiner Schulauswahl mehr und meldet sich nicht mehr beim Lizenzserver (siehe [Lebenslauf einer Schule](../Schul-Umzug/index.md#lebenslauf-einer-schule) und [Eigene Domain einer Schule](../../Schul-Domain/index.md#verhalten-der-pfade-letto)) |
 | Domain | richtet eine [eigene Domain](../../Schul-Domain/index.md) für die Schule ein (zB. `mint.letto.at`) bzw. entfernt sie (leeres Feld); der A-Eintrag muss vorher auf den Server zeigen |
-| edit Daten | öffnet [Schule bearbeiten](../Schule-bearbeiten/index.md): Schuldaten, Administratoren, Lizenz, Datenbank importieren, Schule löschen |
-| Konfiguration | öffnet die [Schulkonfiguration](../Schule-bearbeiten/index.md#schulkonfiguration) (derzeit nur eine Platzhalterseite) |
+| edit Daten | öffnet [Schule bearbeiten](../Schule-bearbeiten/index.md): Schuldaten, Administratoren, Lizenz, Datenbank importieren |
+| Konfiguration | öffnet die [Schulkonfiguration](../Schulkonfiguration/index.md) (Cockpit der Schule) |
 | LICENSE | holt die Lizenz der Schule neu vom Lizenzserver |
 | Download des SQL-Dump | lädt den zuletzt erstellten Dump `letto_<schule>.sql` herunter (nur wenn vorhanden) |
 | erzeuge SQL-Dump | erstellt einen Dump der Schul-Datenbank in `/opt/letto/docker/storage/database-dump`; der Server der Schule wird dafür kurz gestoppt (mit Rückfrage) |
@@ -54,6 +54,7 @@ Der Button **Schule hinzufügen** oben rechts öffnet [Schule bearbeiten](../Sch
 
 ## siehe auch
 
+* [Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md), [Gelöschte Schulen](../Geloeschte-Schulen/index.md)
 * Sicherung und Wiederherstellung der Schul-Datenbanken: [Datenbanken](../Datenbanken/index.md), [Datensicherung](../Datensicherung/index.md)
 * [Tab Services](../Services/index.md) · [Tab Question-Services](../Question-Services/index.md)
 

@@ -10,6 +10,8 @@ Eine Schule besteht aus Einträgen `LETTO_<n>_…` in der `.env`, einer MySQL-Da
 erstellt das Setup das alles, holt Restkey und Lizenz vom Lizenzserver (oder verwendet eine Demo-Lizenz) und startet
 die Container. Alle Aktionen laufen im Hintergrund und zeigen die [Befehlsausgabe](../Befehlsausgabe/index.md).
 
+Eine Schule lässt sich auch aus einem Exportpaket eines anderen Servers anlegen, siehe [Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md).
+
 Eine Anleitung für die Installation einer Schule steht unter
 [Schulinstallation](../../../../howto/admin/install/schulinstallation/index.md).
 
@@ -20,6 +22,10 @@ Eine Anleitung für die Installation einer Schule steht unter
 Zuerst wird das **Kürzel** eingegeben und gewählt, ob eine bestehende Datenbank importiert werden soll. Abhängig davon
 blendet die Seite die weiteren Felder und Buttons ein und warnt z. B., wenn die Schule oder die Datenbank schon existiert
 oder die Verbindung zum Datenbank-Server fehlschlägt.
+
+### Aus Exportpaket anlegen
+
+In der Karte **Aus Exportpaket anlegen** (nur bei **Schule hinzufügen**) wird ein [Exportpaket](../Schul-Umzug/index.md) aus `storage/transfer` gewählt. Die Schule wird mit Datenbank, Bildern, Schülerfotos, Projekten, Kennlinien, öffentlichen Dateien und den übernehmbaren Einstellungen angelegt. Pakete bringt der [Schul-Transfer](../Schul-Transfer/index.md) auf den Server.
 
 ### Datenbank-Import
 
@@ -100,17 +106,13 @@ Kurzbezeichnung leer, wird eine Abteilung mit Kürzel und Namen der Schule angel
 |---|---|
 | Speichern | Änderungen in der Schul-Datenbank (und Name/Lizenz in der `.env`) speichern; der Fortschritt erscheint in der [Befehlsausgabe](../Befehlsausgabe/index.md) |
 | Datenbank neu anlegen - alle Daten gehen verloren! | löscht die Datenbank der Schule und legt sie leer neu an (mit Rückfrage) |
-| lösche Schule | stoppt die Container und entfernt die Schule mit ihren Dateien und Einträgen in der `.env`; die `.env` wird vorher gesichert (mit Rückfrage) |
+| lösche Schule | nur für **stillgelegte** Schulen: entfernt die Schule aus der `.env` (wird vorher gesichert, mit Rückfrage). Die Daten bleiben erhalten und werden unter [Gelöschte Schulen](../Geloeschte-Schulen/index.md) endgültig gelöscht |
 
 Vor dem Löschen oder Neuanlegen einen Dump erstellen (**erzeuge SQL-Dump** im Tab [Schulen](../Schulen/index.md)).
 
 ## Schulkonfiguration
 
-![Schulkonfiguration](schulkonfiguration.png)
-
-Der Button **Konfiguration** im Tab [Schulen](../Schulen/index.md) öffnet die Seite **Schulkonfiguration**. Sie ist für
-weitere Einstellungen der Schule vorgesehen, zeigt derzeit aber nur das Kürzel. Die Buttons
-**Datenbank neu erstellen – alle Daten gehen verloren!** und **lösche Schule** haben hier noch keine Funktion – dafür
-die Seite **Schule Editieren** verwenden. In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die Seite neu.
+Der Button **Konfiguration** im Tab [Schulen](../Schulen/index.md) öffnet das Cockpit der Schule, siehe
+[Schulkonfiguration](../Schulkonfiguration/index.md).
 
 Zurück zur Übersicht: [Setup-Service](../index.md)

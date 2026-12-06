@@ -44,7 +44,7 @@ Nach der Anmeldung erscheint die [Hauptseite](Hauptseite/index.md). Sie hat eine
 
 * [Systeminformation](Hauptseite/index.md#tab-systeminformation) – Zustand des Servers (Speicher, Festplatte, CPU, Erreichbarkeit)
 * [Services](Services/index.md) – alle Docker-Container von LeTTo mit Start, Stop, Update, Zertifikat, Weiterleitung
-* [Schulen](Schulen/index.md) – die installierten Schulen
+* [Schulen](Schulen/index.md) – die installierten Schulen, mit der [Schulkonfiguration](Schulkonfiguration/index.md) je Schule
 * [Question-Services](Question-Services/index.md) – externe Question-Services (Fragesammlungen)
 
 Alle anderen Seiten haben oben rechts die Buttons **Übersicht** (zurück zur Hauptseite) und **Abmelden**. Das Ergebnis
@@ -103,6 +103,10 @@ Die früheren Buttons **Abbruch**, **OK** und **Refresh**/**neu Laden** gibt es 
 | Services → STATUS | [Docker-Status](Docker-Status/index.md) | alle Container, Netzwerke und Volumes |
 | Services → Proxy Konfiguration | [Proxy-Konfiguration](Proxy-Konfiguration/index.md) | nginx-Konfiguration des Proxy |
 | Schulen → Schule hinzufügen / edit Daten | [Schule bearbeiten](Schule-bearbeiten/index.md) | Schule anlegen, bearbeiten, importieren, löschen |
+| Schulen → Konfiguration | [Schulkonfiguration](Schulkonfiguration/index.md) | Cockpit einer Schule: Betrieb, Einstellungen, Logs, Export, Löschen |
+| Verwaltung → Schul-Transfer | [Schul-Transfer](Schul-Transfer/index.md) | Transfer-Schlüssel, Upload und Prüfsummen für den Schul-Umzug |
+| Verwaltung → Gelöschte Schulen | [Gelöschte Schulen](Geloeschte-Schulen/index.md) | Reste gelöschter Schulen endgültig löschen |
+|   | [Schul-Umzug](Schul-Umzug/index.md) | Schule exportieren, übertragen, importieren; Stilllegen, Löschen |
 | Question-Services → Konfiguration | [Externes Questionservice](Externes-Questionservice/index.md) | Question-Service anlegen und konfigurieren |
 | EDIT YAML, EDIT .env, out, Log … | [Datei-Editor](Datei-Editor/index.md) | Dateien bearbeiten und Logs anzeigen |
 | Start, Stop, Update, Backup … | [Befehlsausgabe](Befehlsausgabe/index.md) | Ausgabe laufender Aktionen |
