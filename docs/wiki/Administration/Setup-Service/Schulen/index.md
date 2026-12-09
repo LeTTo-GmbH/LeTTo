@@ -17,35 +17,28 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 | Datum (x/y) | Ablaufdatum der Lizenz – grün, orange (läuft in weniger als 20 Tagen ab) oder rot (abgelaufen) – und in Klammern die vergebenen/erlaubten Schülerlizenzen; **Keine Lizenz**, wenn die Schule keinen Lizenzcode hat |
 | Letto(Rev…) / Data(Rev…) | Revision, CPU- und Speicherauslastung der beiden Container; rot = nicht die aktuelle Revision (in Klammern die verfügbare) |
 
-## Buttons je Schule
+## Button und Abzeichen je Schule
 
-| Button | Wirkung |
+Je Schule gibt es nur den Button **Konfiguration**. Er öffnet die [Schulkonfiguration](../Schulkonfiguration/index.md) (Cockpit der Schule), in der
+alle Aktionen der Schule liegen. Daneben stehen Abzeichen mit Angaben zum Aufbau der Schule:
+
+| Abzeichen | Bedeutung |
 |---|---|
-| out | Ausgabe-Log des LeTTo-Servers der Schule |
-| err | Fehler-Log des LeTTo-Servers der Schule |
-| LOG-Data | Log des Data-Service (`docker logs letto-data-<schule>`) |
-| EDIT LeTTo-Server YAML | Compose-Datei `docker-lettoserver-<schule>.yml` im [Datei-Editor](../Datei-Editor/index.md) |
-| EDIT Schul-Dataservice YAML | Compose-Datei `docker-data-<schule>.yml` im Editor |
-| UPDATE YAML | erzeugt beide Compose-Dateien der Schule neu aus den Vorlagen (eigene Änderungen gehen verloren) |
-| RESTART | startet beide Container der Schule neu |
-| STOP | stoppt und entfernt nach einer Rückfrage beide Container – die Schule ist danach nicht erreichbar |
-| UPDATE | lädt die Images neu und startet beide Container neu |
-| Server deaktivieren / Stilllegen / aktiv schalten | Betriebszustand der Schule (mit Rückfrage): **ohne Server** stoppt den alten LeTTo-Server, `/letto<schule>` leitet dann in die App um; **stillgelegt** stoppt alle Container der Schule, sie erscheint in keiner Schulauswahl mehr und meldet sich nicht mehr beim Lizenzserver (siehe [Lebenslauf einer Schule](../Schul-Umzug/index.md#lebenslauf-einer-schule) und [Eigene Domain einer Schule](../../Schul-Domain/index.md#verhalten-der-pfade-letto)) |
-| Domain | richtet eine [eigene Domain](../../Schul-Domain/index.md) für die Schule ein (zB. `mint.letto.at`) bzw. entfernt sie (leeres Feld); der A-Eintrag muss vorher auf den Server zeigen |
-| edit Daten | öffnet [Schule bearbeiten](../Schule-bearbeiten/index.md): Schuldaten, Administratoren, Lizenz, Datenbank importieren |
-| Konfiguration | öffnet die [Schulkonfiguration](../Schulkonfiguration/index.md) (Cockpit der Schule) |
-| LICENSE | holt die Lizenz der Schule neu vom Lizenzserver |
-| Download des SQL-Dump | lädt den zuletzt erstellten Dump `letto_<schule>.sql` herunter (nur wenn vorhanden) |
-| erzeuge SQL-Dump | erstellt einen Dump der Schul-Datenbank in `/opt/letto/docker/storage/database-dump`; der Server der Schule wird dafür kurz gestoppt (mit Rückfrage) |
+| LeTTo-Server | die Schule betreibt den alten LeTTo-Server (Betrieb aktiv). Bei **ohne Server** und **stillgelegt** steht stattdessen ein Abzeichen mit dem Betrieb vor dem Schulnamen. Der LeTTo-Server entfällt in einer späteren Version |
+| Data-Service gemeinsam / Eigener Data-Service | die Schule nutzt den gemeinsamen Data-Service aller Schulen oder hat einen eigenen Container `letto-data-<schule>` |
 
-Nur bei Bedarf erscheinen außerdem:
+Wo die früheren Buttons der Liste jetzt zu finden sind:
 
-| Button | Wann |
+| Früherer Button | Jetzt im Cockpit |
 |---|---|
-| Benutzer anlegen / Benutzer und Datenbank anlegen / Datenbank anlegen / Passwort setzen | Datenbank-Benutzer oder Datenbank der Schule fehlen bzw. das Passwort stimmt nicht mit `LETTO_<n>_MYSQL_*` der `.env` überein |
-| Datenbank auf 6500 patchen | die Datenbank hat die Änderungen der Version 6500 noch nicht |
-| setze Restkey mit Wert aus der Schuldatenbank / setze Restkey in der Datenbank mit setup-restkey | Restkey in `.env` und Schul-Datenbank sind verschieden – gleicht in die angegebene Richtung ab |
-| setze Schullizenz mit Wert aus der Schuldatenbank / setze Schullizenz in der Datenbank mit Wert aus letto env-Datei | Lizenz in `.env` und Schul-Datenbank sind verschieden |
+| out, err, LOG-Data | Tab Container, Karte Protokolle |
+| EDIT LeTTo-Server YAML, EDIT Schul-Dataservice YAML, UPDATE YAML | Tab Container, Karte Konfiguration (yml) |
+| RESTART, STOP, UPDATE, aktiv schalten / ohne Server / Stilllegen | Tab Container, Karte Betrieb |
+| Domain | Tab Verwaltung (richtet eine [eigene Domain](../../Schul-Domain/index.md) ein bzw. entfernt sie) |
+| edit Daten | Tab Verwaltung ([Schule bearbeiten](../Schule-bearbeiten/index.md)) |
+| LICENSE, LIZENZEN NEU BERECHNEN, LIZENZHISTORIE | Tab Lizenz |
+| Download des SQL-Dump, erzeuge SQL-Dump | Tab Datenbank |
+| Benutzer anlegen, Datenbank anlegen, Passwort setzen, Datenbank auf 6500 patchen, Restkey und Lizenz zwischen `.env` und Schul-Datenbank abgleichen | Tab Datenbank, Karte Reparatur der Datenbank. Sie erscheint nur, wenn eine dieser Aktionen gerade gebraucht wird |
 
 ## Schule hinzufügen
 

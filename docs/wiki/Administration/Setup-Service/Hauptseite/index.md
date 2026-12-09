@@ -106,7 +106,7 @@ Der Tab zeigt nur Informationen, er hat keine Eingabefelder.
 | Servername | `SERVER_NAME` aus der `.env` – DNS-Name des Servers |
 | Serverinfo | `SERVER_INFO` aus der `.env` – freier Beschreibungstext |
 | HTTPS-REST-Ping (selbst) | **OK**, wenn der Server sich über seinen eigenen DNS-Namen per https erreicht; bei **FAIL** siehe [Https REST ping](../../HttpsRESTping/index.md) |
-| Lizenzserver | Erreichbarkeit des LeTTo-Lizenzservers (für Lizenzen und Restkey nötig); ein rotes **v2** nennt als Tooltip die Meldung der neuen [Lizenzvergabe](../../Lizenzvergabe/index.md) |
+| Lizenzserver | Erreichbarkeit des LeTTo-Lizenzservers (für Lizenzen und Restkey nötig) mit dessen Namen in Grau (zum Beispiel `license.letto.at`, die ganze Adresse als Tooltip), damit man sofort sieht, welcher Lizenzserver verwendet wird; ein rotes **v2** nennt als Tooltip die Meldung der neuen [Lizenzvergabe](../../Lizenzvergabe/index.md) |
 | Festplatte (frei/gesamt) | freier und gesamter Platz des Docker-Verzeichnisses |
 | Java-Speicher (belegt/gesamt) | Speicher des Setup-Service |
 | CPU (aktuell/Mittel/CPUs) | CPU-Last jetzt und im Mittel, Anzahl CPUs; **Verlauf** öffnet den [System-Status](../System-Status/index.md) |

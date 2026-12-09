@@ -14,9 +14,9 @@ Ablaufdatum der Lizenz.
 | Benutzer | Benutzer der Schule suchen, neu anlegen und die aktuell angemeldeten Benutzer ansehen |
 | Logfiles | Logdateien der Schule ansehen, darin suchen und bereinigen |
 | Last &amp; Statistik | aktuelle Werte der Container, Verlauf und Kennzahlen im Zeitraum, Benutzeraktivität |
-| Datenbank | Zustand der Datenbank und des letzten Dumps; Dump erzeugen und herunterladen; Datenbank neu erstellen (alle Daten gehen verloren) |
+| Datenbank | Zustand der Datenbank und des letzten Dumps; Dump erzeugen und herunterladen; Datenbank neu erstellen (alle Daten gehen verloren); **Reparatur der Datenbank** (nur wenn nötig: Benutzer, Datenbank, Passwort, Patch auf 6500, Restkey und Lizenz abgleichen) |
 | Lizenz | Gültigkeit, Schüler- und Lehreranzahl; Lizenz prüfen, Verlauf ansehen und neu berechnen; **Lizenz-Umzug dieser Schule** (Transfer-Code erzeugen und einlösen) |
-| Verwaltung | Kürzel und Schulname, **Export für den Serverumzug** und **Gefährliche Aktionen** (Schule löschen) |
+| Verwaltung | Schuldaten bearbeiten, **Domain** der Schule, **Export für den Serverumzug** und **Gefährliche Aktionen** (Schule löschen) |
 
 In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die Seite neu.
 
