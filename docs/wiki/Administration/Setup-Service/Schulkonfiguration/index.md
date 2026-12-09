@@ -9,7 +9,7 @@ Ablaufdatum der Lizenz.
 | Tab | Inhalt |
 |---|---|
 | Übersicht | Kürzel, Schulname, Betrieb und letzte Sicherung der Schule |
-| Container | **Betrieb** (LeTTo-Server aktivieren, ohne Server betreiben, **stilllegen**) und die **Konfiguration (yml)** der Compose-Dateien |
+| Container | **Betrieb** (LeTTo-Server aktivieren, ohne Server betreiben, **stilllegen**) und die **Konfigurationsdateien**: die Compose-Datei des LeTTo-Servers (nur bei aktivem Server), die des eigenen Data-Service (nur bei eigenem, laufendem Data-Service), die **Proxy-Konfiguration** `letto<schule>.conf` der Schule im Datei-Editor und **Proxy neu laden** (prüft nginx und lädt neu, damit Änderungen wirken). Der Proxy-Eintrag wird beim Umschalten des Betriebs und bei Updates vom Setup neu geschrieben, eigene Änderungen gehen dann verloren |
 | Einstellungen | Werte der Schule aus der `.env` (zum Beispiel Speicher und Java-Optionen); ein leeres Feld entfernt den Wert, dann gilt der Standard der Vorlage; Änderungen wirken nach dem Neustart der Schule |
 | Benutzer | Benutzer der Schule suchen, neu anlegen und die aktuell angemeldeten Benutzer ansehen |
 | Logfiles | **Protokolle** der Container (out und err nur bei aktivem LeTTo-Server, LOG-Data des Data-Service), Logdateien der Schule ansehen, darin suchen und bereinigen |
