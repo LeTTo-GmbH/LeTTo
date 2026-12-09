@@ -177,6 +177,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Schul-Transfer (Setup-Service)](Administration/Setup-Service/Schul-Transfer/index.md)
 * [Schul-Umzug (Setup-Service)](Administration/Setup-Service/Schul-Umzug/index.md)
 * [Schulkonfiguration (Setup-Service)](Administration/Setup-Service/Schulkonfiguration/index.md)
+* [Service-Konfiguration (Setup-Service)](Administration/Setup-Service/Service-Konfiguration/index.md)
 * [Schule](admin/schule)
 * [Schuljahr](Tests/Schuljahr/index.md)
 * [Schultypen](admin/Schultypen/index.md)

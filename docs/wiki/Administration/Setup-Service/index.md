@@ -104,6 +104,7 @@ Die früheren Buttons **Abbruch**, **OK** und **Refresh**/**neu Laden** gibt es 
 | Services → Proxy Konfiguration | [Proxy-Konfiguration](Proxy-Konfiguration/index.md) | nginx-Konfiguration des Proxy |
 | Schulen → Schule hinzufügen / edit Daten | [Schule bearbeiten](Schule-bearbeiten/index.md) | Schule anlegen, bearbeiten, importieren, löschen |
 | Schulen → Konfiguration | [Schulkonfiguration](Schulkonfiguration/index.md) | Cockpit einer Schule: Betrieb, Einstellungen, Logs, Export, Löschen |
+| Services → Konfiguration | [Service-Konfiguration](Service-Konfiguration/index.md) | Cockpit eines Services oder Containers: Ampel, Betrieb, Einstellungen (Speicher, Variablen), Logs, Last, Update |
 | Verwaltung → Schul-Transfer | [Schul-Transfer](Schul-Transfer/index.md) | Transfer-Schlüssel, Upload und Prüfsummen für den Schul-Umzug |
 | Verwaltung → Gelöschte Schulen | [Gelöschte Schulen](Geloeschte-Schulen/index.md) | Reste gelöschter Schulen endgültig löschen |
 |   | [Schul-Umzug](Schul-Umzug/index.md) | Schule exportieren, übertragen, importieren; Stilllegen, Löschen |

@@ -5,7 +5,7 @@ jeder anderen Seite über das LeTTo-Logo oder den Button **Übersicht** erreichb
 den Menüs und vier Tabs:
 
 * **Systeminformation** – auf dieser Seite beschrieben
-* [Services](../Services/index.md) – Docker-Container von LeTTo (Standard nach der Anmeldung)
+* [Services](../Services/index.md) – Docker-Container von LeTTo mit Ampel, je Service die [Service-Konfiguration](../Service-Konfiguration/index.md) (Standard nach der Anmeldung)
 * [Schulen](../Schulen/index.md) – installierte Schulen
 * [Question-Services](../Question-Services/index.md) – externe Question-Services
 

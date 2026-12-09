@@ -8,17 +8,19 @@ Stoppen und Aktualisieren. Darüber steht eine Zeile mit allen Services, Datenba
 „läuft“, rot „Fehler“ oder „gestoppt“ (Details im Tooltip).
 Ist [Keycloak](../Keycloak/index.md) installiert, steht in dieser Zeile zusätzlich **SSO: Keycloak**.
 
-Alle Container-Befehle laufen als `docker compose …` im Verzeichnis `/opt/letto/docker/compose/letto` und zeigen ihren
-Fortschritt in der [Befehlsausgabe](../Befehlsausgabe/index.md). Vor STOP fragt das Setup nach, alle anderen Buttons
-wirken sofort.
+Jeder Service und jeder Container hat in der Liste nur noch den Button **Konfiguration**. Er öffnet das Cockpit des Services
+([Service-Konfiguration](../Service-Konfiguration/index.md)): dort liegen Betrieb (START, RESTART, STOP, UPDATE), Compose-Datei
+und Proxy-Konfiguration, Einstellungen aus der `.env` (Speicher), Logfiles, Last und Update. Die Befehle laufen als
+`docker compose …` im Verzeichnis `/opt/letto/docker/compose/letto` und zeigen ihren Fortschritt in der
+[Befehlsausgabe](../Befehlsausgabe/index.md). Vor STOP fragt das Setup nach.
 
 ## Spalten
 
 | Spalte | Bedeutung |
 |---|---|
 | Name | Container bzw. Gruppe, z. B. MySQL Docker, Proxy, login-service |
-| Status | **OK**, Fehler oder gestoppt (Details im Tooltip) |
-| Buttons | Aktionen für diesen Container (siehe unten), dahinter die Revision des laufenden Images |
+| Status | **Ampel** (grün, gelb, rot) mit Laufzeit, CPU- und Speicherbalken und dem Update-Plan; der Tooltip nennt die Gründe, siehe [Die Ampel](../Service-Konfiguration/index.md#die-ampel) |
+| Konfiguration | Button zum Cockpit des Services, dahinter die Revision des laufenden Images |
 
 ## Zeile Docker Pfade
 
@@ -33,24 +35,16 @@ wirken sofort.
 
 Für **MySQL Docker**, **Mongo Docker**, **Redis Docker**, **Setup Docker**, **Proxy** und jeden installierten Service
 (z. B. `login-service`, `edit-service`, `lti-service`, `question-service`, `main-service`, `export-service`, die Plugins,
-`download-service`, `app-service`, `htmlpreview-service`) gibt es dieselben Buttons:
-
-| Button | Wirkung |
-|---|---|
-| out | zeigt das Log des Containers (`docker logs`) im [Datei-Editor](../Datei-Editor/index.md#datei-anzeigen) |
-| EDIT YAML | öffnet die Compose-Datei des Containers (z. B. `docker-compose-mysql.yml`, `docker-service-login.yml`) im Editor |
-| UPDATE YAML | ersetzt die Compose-Datei durch die aktuelle Vorlage aus dem Setup-Service; **eigene Änderungen in der Datei gehen verloren** |
-| RESTART / START | startet den Container neu (`down`/`up`); START erscheint, wenn der Container nicht läuft |
-| STOP | stoppt den Container nach einer Rückfrage (rot) – bei MySQL, Mongo, Redis oder Proxy fallen damit alle Schulen aus |
-| UPDATE | lädt das Image mit dem Tag aus der Compose-Datei (`pull`) und startet den Container neu |
-| Proxy Konfiguration | nur beim Proxy: öffnet die [Proxy-Konfiguration](../Proxy-Konfiguration/index.md) |
+`download-service`, `app-service`, `htmlpreview-service`) gibt es den Button **Konfiguration**. Die früheren Buttons der
+Liste (out, EDIT YAML, UPDATE YAML, RESTART/START, STOP, UPDATE, Proxy Konfiguration) sind in die
+[Service-Konfiguration](../Service-Konfiguration/index.md) gewandert.
 
 Besonderheiten beim **Setup Docker**: RESTART und UPDATE starten das Setup über einen Hilfscontainer selbst neu. Die
 Sitzung geht dabei verloren – nach etwa 20 Sekunden die Seite neu laden und neu anmelden. Einen STOP-Button gibt es beim
 Setup nicht, weil sich das Setup nicht selbst stoppen kann.
 
-Welche Version (Tag) ein Container verwendet, wird auf der Seite [Update-Konfiguration](../Update-Konfiguration/index.md)
-eingestellt. Dort können auch alle Container auf einmal aktualisiert werden.
+Welche Version (Tag) ein Container verwendet, wird in der Service-Konfiguration (Tab **Update**) oder auf der Seite
+[Update-Konfiguration](../Update-Konfiguration/index.md) eingestellt. Dort können auch alle Container auf einmal aktualisiert werden.
 
 ## Weitere Zeilen
 
