@@ -32,7 +32,7 @@ Wo die früheren Buttons der Liste jetzt zu finden sind:
 
 | Früherer Button | Jetzt im Cockpit |
 |---|---|
-| out, err, LOG-Data | Tab Container, Karte Protokolle |
+| out, err, LOG-Data | Tab Logfiles, Karte Protokolle (out und err nur bei aktivem LeTTo-Server, LOG-Data nur wenn der Data-Service der Schule bedient wird) |
 | EDIT LeTTo-Server YAML, EDIT Schul-Dataservice YAML, UPDATE YAML | Tab Container, Karte Konfiguration (yml) |
 | RESTART, STOP, UPDATE, LeTTo-Server aktivieren / deaktivieren, Stilllegen | Tab Container, Karte Betrieb |
 | Domain | Tab Verwaltung (richtet eine [eigene Domain](../../Schul-Domain/index.md) ein bzw. entfernt sie) |
