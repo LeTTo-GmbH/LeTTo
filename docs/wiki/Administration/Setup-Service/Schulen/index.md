@@ -12,6 +12,7 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 |---|---|
 | Schulname | Bezeichnung der Schule, Link auf die Login-Seite der Schule in der App (`https://<server>/app/pages/login/<schule>`, mit [eigener Domain](../../Schul-Domain/index.md) über diese) |
 | Kürzel | Kurzbezeichnung der Schule, ebenfalls ein Link; daneben als Abzeichen die eigene Domain der Schule, wenn eine eingerichtet ist |
+| S / D | **S** = LeTTo-Server, **D** = eigener Data-Service der Schule. Grün = läuft, rot = sollte laufen, läuft aber nicht, orange = läuft, obwohl er laut Betrieb nicht laufen soll. Ein Buchstabe erscheint nur, wenn der Container laufen soll: bei „ohne Server“ und gemeinsamem Data-Service fehlen beide, es steht nur **OK**. Orange S: im Cockpit stoppen („Falsch laufende Container stoppen“) |
 | LIC | Lizenzstatus; z. B. `LICrestkey noLIC`, wenn Restkey oder Lizenz fehlen |
 | v2 | neue [Lizenzvergabe](../../Lizenzvergabe/index.md): grün = Token gültig, orange = Pflichtcheck versäumt, rot = gesperrt, abgelaufen oder ungültig; der Tooltip nennt Einzelheiten |
 | Datum (x/y) | Ablaufdatum der Lizenz – grün, orange (läuft in weniger als 20 Tagen ab) oder rot (abgelaufen) – und daneben ein Balken mit den vergebenen/erlaubten Schülerlizenzen (grün, orange ab 90 %, rot bei Limit) samt Lehrerzahl; **Keine Lizenz**, wenn die Schule keinen Lizenzcode hat |
