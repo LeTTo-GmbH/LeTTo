@@ -28,7 +28,7 @@ Im Tab **Container** wird der Betrieb der Schule umgeschaltet (jeweils mit Rück
 |---|---|
 | aktiv | alle Container der Schule laufen |
 | ohne Server | der alte LeTTo-Server der Schule wird gestoppt, `/letto<schule>` leitet in die App um |
-| **stillgelegt** | alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben erhalten. **Aktivieren** macht es rückgängig |
+| **stillgelegt** | alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben erhalten. **LeTTo-Server aktivieren** macht es rückgängig (der alte LeTTo-Server entfällt später einmal, bitte mit der App arbeiten) |
 
 Stilllegen ist die Voraussetzung zum Löschen der Schule, siehe [Lebenslauf einer Schule](../Schul-Umzug/index.md#lebenslauf-einer-schule).
 

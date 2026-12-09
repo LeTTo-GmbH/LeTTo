@@ -113,7 +113,7 @@ Eine Schule durchläuft drei Stufen, jede ist eine eigene Aktion im Setup-Servic
 
 | Stufe | Wo | Wirkung |
 |---|---|---|
-| **Stilllegen** | Cockpit der Schule, Tab **Container** (Betrieb) oder Tab **Schulen** der Hauptseite | Alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben vollständig erhalten. **Aktivieren** macht es rückgängig. |
+| **Stilllegen** | Cockpit der Schule, Tab **Container** (Betrieb) oder Tab **Schulen** der Hauptseite | Alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben vollständig erhalten. **LeTTo-Server aktivieren** macht es rückgängig (der alte LeTTo-Server entfällt später einmal, bitte mit der App arbeiten). |
 | **Schule löschen** | Cockpit, Tab **Verwaltung**, Karte **Gefährliche Aktionen** | Nur für stillgelegte Schulen. Die Schule wird aus der Konfiguration entfernt, ihre **Daten bleiben** (Datenbank, Fotos, Projekte, Kennlinien, öffentliche Dateien) und werden als gelöscht vermerkt. |
 | **Endgültig löschen** | Menü **Verwaltung → [Gelöschte Schulen](../Geloeschte-Schulen/index.md)** | Entfernt die Daten wirklich und unwiderruflich. Das Kürzel muss zur Bestätigung eingetippt werden. |
 

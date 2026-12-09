@@ -34,7 +34,7 @@ Wo die früheren Buttons der Liste jetzt zu finden sind:
 |---|---|
 | out, err, LOG-Data | Tab Container, Karte Protokolle |
 | EDIT LeTTo-Server YAML, EDIT Schul-Dataservice YAML, UPDATE YAML | Tab Container, Karte Konfiguration (yml) |
-| RESTART, STOP, UPDATE, aktiv schalten / ohne Server / Stilllegen | Tab Container, Karte Betrieb |
+| RESTART, STOP, UPDATE, LeTTo-Server aktivieren / deaktivieren, Stilllegen | Tab Container, Karte Betrieb |
 | Domain | Tab Verwaltung (richtet eine [eigene Domain](../../Schul-Domain/index.md) ein bzw. entfernt sie) |
 | edit Daten | Tab Verwaltung ([Schule bearbeiten](../Schule-bearbeiten/index.md)) |
 | LICENSE, LIZENZEN NEU BERECHNEN, LIZENZHISTORIE | Tab Lizenz |
