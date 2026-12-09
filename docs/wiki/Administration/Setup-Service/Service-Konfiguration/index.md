@@ -12,6 +12,8 @@ werden dadurch nicht ersetzt.
 Die Kopfzeile zeigt Name und Container des Services, die **Ampel**, den Zustand (läuft/gestoppt), die Revision und den Tag
 (Update-Plan). Ist die Ampel nicht grün, steht darunter in einer Warnung, warum.
 
+![Tab Übersicht der Service-Konfiguration](uebersicht.png)
+
 ## Die Ampel
 
 In der Service-Liste und in der Kopfzeile zeigt ein farbiger Punkt den Zustand des Services. Der Tooltip nennt die Gründe.
@@ -40,6 +42,8 @@ verwendete Tag, bei den Datenbanken die Serie).
 
 In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die Seite neu.
 
+![Tab Container: Betrieb, Proxy-Konfiguration und Compose-Datei](container.png)
+
 ## Container: Betrieb und Konfigurationsdateien
 
 | Button | Wirkung |
@@ -56,6 +60,8 @@ In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die 
 Unter den Buttons stehen links die Proxy-Konfiguration (`.conf`) und rechts die Compose-Datei (`.yml`) des Services. Bearbeitet
 wird nur über die Buttons. Der Proxy-Eintrag kann bei Updates vom Setup neu geschrieben werden, eigene Änderungen gehen dann
 verloren. Bei MySQL, Mongo, Redis und Proxy gibt es keine eigene `.conf`, dort steht nur die Compose-Datei.
+
+![Tab Einstellungen: Speicherbedarf und Variablen](einstellungen.png)
 
 ## Einstellungen: Speicher und Variablen
 
@@ -88,6 +94,10 @@ Variablen stehen in der gemeinsamen `.env`, die sich auch als Tabelle bearbeiten
 |---|---|
 | Speichern | schreibt die Werte in die `.env` (die bisherige Datei wird vorher gesichert), der Container läuft unverändert weiter |
 | Speichern und neu starten | speichert und startet den Container neu (mit Rückfrage), damit die Werte wirken |
+
+![Tab Last und Statistik](last.png)
+
+![Tab Update](update.png)
 
 ## Besonderheiten
 
