@@ -14,8 +14,8 @@ dem LeTTo-Server `letto-server-<schule>` und dem Data-Service `letto-data-<schul
 | Kürzel | Kurzbezeichnung der Schule, ebenfalls ein Link; daneben als Abzeichen die eigene Domain der Schule, wenn eine eingerichtet ist |
 | LIC | Lizenzstatus; z. B. `LICrestkey noLIC`, wenn Restkey oder Lizenz fehlen |
 | v2 | neue [Lizenzvergabe](../../Lizenzvergabe/index.md): grün = Token gültig, orange = Pflichtcheck versäumt, rot = gesperrt, abgelaufen oder ungültig; der Tooltip nennt Einzelheiten |
-| Datum (x/y) | Ablaufdatum der Lizenz – grün, orange (läuft in weniger als 20 Tagen ab) oder rot (abgelaufen) – und in Klammern die vergebenen/erlaubten Schülerlizenzen; **Keine Lizenz**, wenn die Schule keinen Lizenzcode hat |
-| Letto(Rev…) / Data(Rev…) | Revision, CPU- und Speicherauslastung der beiden Container; rot = nicht die aktuelle Revision (in Klammern die verfügbare) |
+| Datum (x/y) | Ablaufdatum der Lizenz – grün, orange (läuft in weniger als 20 Tagen ab) oder rot (abgelaufen) – und daneben ein Balken mit den vergebenen/erlaubten Schülerlizenzen (grün, orange ab 90 %, rot bei Limit) samt Lehrerzahl; **Keine Lizenz**, wenn die Schule keinen Lizenzcode hat |
+| Letto … / Data … | Revision sowie CPU- und Speicherauslastung der **laufenden** Container in einer Zeile; gestoppte Container erscheinen nicht; rot = nicht die aktuelle Revision (in Klammern die verfügbare) |
 
 ## Button und Abzeichen je Schule
 

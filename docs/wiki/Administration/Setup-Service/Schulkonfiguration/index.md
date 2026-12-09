@@ -68,3 +68,7 @@ werden muss.
 * [Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md) · [Schul-Transfer](../Schul-Transfer/index.md) · [Gelöschte Schulen](../Geloeschte-Schulen/index.md)
 
 Zurück zur Übersicht: [Setup-Service](../index.md)
+
+## Falsch laufende Container
+
+Läuft ein Container, der laut Betrieb (ohne Server, stillgelegt) nicht laufen soll, erscheint oben in der Schulkonfiguration eine Warnung mit dem Button **Falsch laufende Container stoppen**. Er stoppt den Container und setzt seine Neustart-Richtlinie auf `no`, damit er nach einem Neustart von Docker oder Server nicht von selbst wieder startet (die Compose-Dateien verwenden `restart: always`). Beim Umschalten des Betriebs setzt das Setup die Richtlinie ebenfalls (`no` beim Stoppen, `always` beim Starten).
