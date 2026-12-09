@@ -305,7 +305,7 @@ siehe auch
 | JAVA_OPTS_PLUGINSOURCECODE    | Standard Speichereinstellungen für das Plugin-Sourcecode-Service                  | -Xms50m -Xmx300m                  |
 | JAVA_OPTS_PLUGINTESTER        | Standard Speichereinstellungen für das Plugin-Tester-Service                      | -Xms50m -Xmx500m                  |
 | JAVA_OPTS_QUESTION            | Standard Speichereinstellungen für das Question-Service                           | -Xms50m -Xmx500m                  |
-| JAVA_OPTS_SETUP               | Standard Speichereinstellungen für das Setup-Service                              | -Xms50m -Xmx300m                  |
+| JAVA_OPTS_SETUP               | Standard Speichereinstellungen für das Setup-Service                              | -Xms50m -Xmx500m                  |
 | MAIN_MEMORY_LIMIT             | Maximale verwendeter Speicher des Docker-Containers vom Main-Service              | 2G                                |
 | MYADMIN_MEMORY_LIMIT          | Maximale verwendeter Speicher des Docker-Containers vom phpMyAdmin-Service        | 100M                              |
 | MYSQL_MEMORY_LIMIT            | Maximale verwendeter Speicher des Docker-Containers vom MySQL-Service             | 1G                                |
