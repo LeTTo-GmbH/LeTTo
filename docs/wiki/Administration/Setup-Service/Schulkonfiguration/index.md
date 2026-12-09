@@ -15,7 +15,7 @@ Ablaufdatum der Lizenz.
 | Logfiles | Logdateien der Schule ansehen, darin suchen und bereinigen |
 | Last &amp; Statistik | aktuelle Werte der Container, Verlauf und Kennzahlen im Zeitraum, Benutzeraktivität |
 | Datenbank | Zustand der Datenbank und des letzten Dumps; Dump erzeugen und herunterladen; Datenbank neu erstellen (alle Daten gehen verloren) |
-| Lizenz | Gültigkeit, Schüler- und Lehreranzahl; Lizenz prüfen, Verlauf ansehen und neu berechnen |
+| Lizenz | Gültigkeit, Schüler- und Lehreranzahl; Lizenz prüfen, Verlauf ansehen und neu berechnen; **Lizenz-Umzug dieser Schule** (Transfer-Code erzeugen und einlösen) |
 | Verwaltung | Kürzel und Schulname, **Export für den Serverumzug** und **Gefährliche Aktionen** (Schule löschen) |
 
 In der Kopfzeile führt **Zurück** zur Hauptseite, **Aktualisieren** lädt die Seite neu.
@@ -31,6 +31,20 @@ Im Tab **Container** wird der Betrieb der Schule umgeschaltet (jeweils mit Rück
 | **stillgelegt** | alle Container der Schule werden gestoppt und bei Backup und Update nicht mehr gestartet. Die Schule meldet sich nicht mehr beim Lizenzserver. Datenbank und Dateien bleiben erhalten. **Aktivieren** macht es rückgängig |
 
 Stilllegen ist die Voraussetzung zum Löschen der Schule, siehe [Lebenslauf einer Schule](../Schul-Umzug/index.md#lebenslauf-einer-schule).
+
+## Lizenz-Umzug dieser Schule
+
+Im Tab **Lizenz** liegt die Karte **Lizenz-Umzug dieser Schule**. Sie verschiebt die Lizenz nur dieser Schule auf einen anderen
+Server; der Umzug des ganzen Servers steht unter [Lizenz-Umzug](../Lizenz-Umzug/index.md).
+
+| Element | Wirkung |
+|---|---|
+| Gültigkeit in Stunden (1 bis 72) | wie lange der Code gilt, Vorgabe 24 |
+| Code erzeugen | erzeugt am alten Server einen Transfer-Code `LTC-…` für genau diese Schule. Er erscheint nur jetzt, gilt einmal und läuft ab |
+| Transfer-Code einlösen | am neuen Server: den Code vom alten Server eingeben und einlösen (mit Rückfrage). Danach ist die Schule dort lizenziert und am alten Server vom Lizenzserver abgewiesen |
+
+Voraussetzung ist, dass der Server am Lizenzserver angemeldet ist. Der Ablauf mit Export und Import steht unter
+[Schule auf einen anderen Server umziehen](../Schul-Umzug/index.md#lizenz-beim-umzug).
 
 ## Verwaltung
 

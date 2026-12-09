@@ -99,7 +99,8 @@ Schüler können sich noch nicht anmelden, solange die Schule am alten Server ak
 1. Schule am alten Server **stilllegen** (siehe [Lebenslauf einer Schule](#lebenslauf-einer-schule)). Stillgelegte Schulen
    melden sich nicht mehr beim Lizenzserver.
 2. Die Lizenz mit einem **Transfer-Code** vom alten auf den neuen Server verschieben, siehe [Lizenz-Umzug](../Lizenz-Umzug/index.md)
-   (Art **Eine einzelne Schule**).
+   (Art **Eine einzelne Schule**). Den Code erzeugen und einlösen Sie auch direkt im Tab **Lizenz** des
+   [Cockpits](../Schulkonfiguration/index.md#lizenz-umzug-dieser-schule) der Schule.
 3. Ist der alte Server defekt und kann keinen Code mehr erzeugen, weist ein globaler Administrator die Schule direkt am
    Lizenzserver dem neuen Server zu. Das ist in der Lizenzserver-Anwendung beschrieben.
 
