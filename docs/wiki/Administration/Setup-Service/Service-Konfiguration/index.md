@@ -21,7 +21,7 @@ In der Service-Liste und in der Kopfzeile zeigt ein farbiger Punkt den Zustand d
 | Farbe | Bedeutung |
 |---|---|
 | grün | alles in Ordnung |
-| gelb | es gibt Probleme: Update verfügbar, Revision unbekannt, CPU-Last über 90 %, Speicher über 90 % (bei MySQL, Mongo und Redis zählt der Speicher nicht, sie nutzen ihren Puffer immer aus), Container startet gerade oder nur ein Teil der Container einer Compose-Datei ist gesund |
+| gelb | Text **Update**, wenn nur ein Update verfügbar ist; bei einem anderen oder mehreren Gründen **Probleme** (alle Gründe stehen im Tooltip): Update verfügbar, Revision unbekannt, CPU-Last über 90 %, Speicher über 90 % (bei MySQL, Mongo und Redis zählt der Speicher nicht, sie nutzen ihren Puffer immer aus), Container startet gerade oder nur ein Teil der Container einer Compose-Datei ist gesund |
 | rot | schwerwiegend oder nicht funktionsfähig: Container fehlt, läuft nicht oder ist nicht gesund (`unhealthy`) |
 
 Zusätzlich zeigt die Service-Liste seit wann der Container läuft (z. B. `14 h`), die **CPU-** und **Speicherauslastung als
