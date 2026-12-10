@@ -107,11 +107,13 @@ Der Tab zeigt nur Informationen, er hat keine Eingabefelder.
 | Serverinfo | `SERVER_INFO` aus der `.env` – freier Beschreibungstext |
 | HTTPS-REST-Ping (selbst) | **OK**, wenn der Server sich über seinen eigenen DNS-Namen per https erreicht; bei **FAIL** siehe [Https REST ping](../../HttpsRESTping/index.md) |
 | Lizenzserver | Erreichbarkeit des LeTTo-Lizenzservers (für Lizenzen und Restkey nötig) mit dessen Namen in Grau (zum Beispiel `license.letto.at`, die ganze Adresse als Tooltip), damit man sofort sieht, welcher Lizenzserver verwendet wird; ein rotes **v2** nennt als Tooltip die Meldung der neuen [Lizenzvergabe](../../Lizenzvergabe/index.md) |
-| Festplatte (frei/gesamt) | freier und gesamter Platz des Docker-Verzeichnisses |
-| Java-Speicher (belegt/gesamt) | Speicher des Setup-Service |
-| CPU (aktuell/Mittel/CPUs) | CPU-Last jetzt und im Mittel, Anzahl CPUs; **Verlauf** öffnet den [System-Status](../System-Status/index.md) |
-| Speicher (frei/gesamt/belegt/verfügbar) | Arbeitsspeicher des Hosts |
-| Swap (frei/gesamt/belegt) | Auslagerungsspeicher des Hosts |
+| Festplatte (frei/gesamt) | Balken mit dem belegten Anteil und freier/gesamter Platz des Docker-Verzeichnisses; ab 80 % gelb, ab 90 % rot |
+| Java-Speicher (belegt/gesamt) | Balken und Speicher des Setup-Service; ab 80 % gelb, ab 90 % rot |
+| CPU (aktuell/Mittel/CPUs) | Balken der aktuellen CPU-Last (ab 70 % gelb, ab 90 % rot), darunter Last jetzt und im Mittel, Anzahl CPUs; **Verlauf** öffnet den [System-Status](../System-Status/index.md) |
+| Speicher (frei/gesamt/belegt/verfügbar) | Balken mit dem belegten Anteil (gesamt minus verfügbar) und Arbeitsspeicher des Hosts; ab 80 % gelb, ab 90 % rot |
+| Swap (frei/gesamt/belegt) | Balken und Auslagerungsspeicher des Hosts; ab 50 % gelb, ab 80 % rot |
+| Letztes Backup | Zeitpunkt und Alter des letzten [Backups](../Datensicherung/index.md) und der nächste Termin. Grün: in Ordnung; **gelb**, wenn es 30 Stunden her ist (ein Lauf ist ausgefallen); **rot**, wenn es älter als 54 Stunden ist, mit Fehlern endete oder noch nie eines aufgezeichnet wurde. Fehlt die Backup-Zeit oder ist sie fehlerhaft, steht der nächste Termin in Orange mit dem Hinweis auf die Standardzeit 0:30 |
+| Automatische Updates | Schalter der automatischen Updates (Datenbanken, Services) und das Ergebnis des letzten nächtlichen Laufs: grün bei Update oder wenn nichts zu aktualisieren war, **orange**, wenn es wegen eines Backups mit Fehlern übersprungen wurde, **rot** bei einem Fehler oder wenn der nächtliche Lauf überfällig ist |
 | Java-Version | Java-Version des Setup-Service |
 
 Ausführlichere Informationen zum Server stehen auf der Seite [Host](../Host/index.md).

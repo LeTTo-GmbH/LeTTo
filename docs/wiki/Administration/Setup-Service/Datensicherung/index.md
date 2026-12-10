@@ -31,7 +31,7 @@ Alle Einstellungen werden in der `.env` gespeichert.
 |---|---|---|
 | Aktualisiert die Lizenz nach der Datensicherung | `CHECK_LICENSE_AUTO` | nach der Sicherung die Lizenzen aller Schulen vom Lizenzserver holen |
 | aktualisiert das LetsEncrypt Zertifikat nach der Datensicherung | `REFRESH_LETS_ENCRYPT_AUTO` | nach der Sicherung das [Https-Zertifikat](../../Https-Zertifikat/index.md) erneuern |
-| Startzeitpunkt des täglichen Backups (hh:mm) | `TIME_DAILY_BACKUP` | Uhrzeit der täglichen Sicherung, z. B. `0:30`; mehrere Zeiten mit Leerzeichen, Komma oder Strichpunkt getrennt; leer = keine automatische Sicherung |
+| Startzeitpunkt des täglichen Backups (hh:mm) | `TIME_DAILY_BACKUP` | Uhrzeit der täglichen Sicherung, z. B. `0:30`; mehrere Zeiten mit Leerzeichen, Komma oder Strichpunkt getrennt; **fehlt die Zeit oder ist sie fehlerhaft, läuft die Sicherung um 0:30** (sonst gäbe es auch keine Lizenzaktualisierung und keine automatischen Updates). Unter dem Eingabefeld steht die tatsächlich verwendete Zeit, bei Fehlern in Orange mit dem Hinweis auf die Standardzeit |
 | Stoppe Letto und Data-Service während des Database-Dumps | `BACKUP_STOP_LETTO` | stoppt die Container jeder Schule während ihres Dumps, damit der Dump in sich stimmig ist |
 | Minimal freier Festplattenspeicher vor der Sicherung in MB | `BACKUP_MIN_FREE_DISK_SPACE_MB` | Vorgabe 10000; ist weniger frei, werden zuerst alte Sicherungen gelöscht |
 | Datenbank-Dump aller Schulen und von LTI als Backup sichern | `BACKUP_DATABASE` | SQL-Dumps aller Schul-Datenbanken und der LTI-Datenbank erstellen |
