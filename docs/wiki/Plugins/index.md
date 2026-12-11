@@ -28,6 +28,7 @@ Ein Anführungszeichen " muss im Definitionsstring mit einem Backslash verblockt
 
 ####  Plugin-Entwicklung 
 
+* **Plugin entwickeln und veröffentlichen:** [Überblick](plugin-entwickeln/index.md) mit [Schnellstart](plugin-entwickeln/schnellstart/index.md), [Plugin-Paket](plugin-entwickeln/plugin-paket/index.md), [Veröffentlichen im Plugin-Katalog](plugin-entwickeln/veroeffentlichen/index.md), [Sicherheitsregeln](plugin-entwickeln/sicherheitsregeln/index.md) und [Beispielen](plugin-entwickeln/beispiele/index.md)
 * Als Vorlage für eigene Plugins steht das Referenz-Plugin (Java) mit einem Demo-Plugin einer einfachen Uhr auf GitHub zur Verfügung: https://github.com/LeTTo-GmbH/plugin-demo-java
   * Dokumentation: [Referenz-Plugin (Java)](referenz-plugin-java/index.md)
   * [Eigenes Plugin erstellen](referenz-plugin-java/eigenes-plugin/index.md): Schritt-für-Schritt-Anleitung aus dem Demoprojekt

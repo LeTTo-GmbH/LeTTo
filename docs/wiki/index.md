@@ -12,7 +12,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * **[Berechnungen](Berechnungen/index.md)** – Berechnungen, Datensätze, Einheiten, Funktionen
   * [Funktionen](Berechnungen/Funktionen/index.md)
   * [Funktionen – alphabetische Übersicht](Berechnungen/func/index.md)
-* **[Plugins](Plugins/index.md)** – Plugins in Fragen, Referenz-Plugins für Entwickler
+* **[Plugins](Plugins/index.md)** – Plugins in Fragen, Plugin entwickeln und im Katalog veröffentlichen, Referenz-Plugins
 * **[Tests und Aktivitäten](Tests/index.md)** – Online-Tests und Aktivitäten, Klassenzimmer, Schuljahr
   * [Labor](Tests/Labor/index.md)
 * **[Beurteilungen](Beurteilungen/index.md)** – Katalog, Beurteilungen, Kompetenzen
@@ -163,6 +163,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Plot](Plugins/Plot/index.md)
 * [Plot-Plugin Auflösung](Plugins/Plot-PluginAuflösung/index.md)
 * [Plot-Plugin Cursor Darstellung](Plugins/Plot-PluginCursorDarstellung/index.md)
+* [Plugin entwickeln und veröffentlichen](Plugins/plugin-entwickeln/index.md)
 * [Plugin Input Mode](Plugins/PluginInputMode/index.md)
 * [Plugins](Plugins/index.md)
 * [Pluginverwaltung](Plugins)
