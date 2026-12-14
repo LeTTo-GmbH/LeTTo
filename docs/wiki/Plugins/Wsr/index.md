@@ -181,7 +181,7 @@ verwendet werden:
 | sZges    | Gesamtimpedanz im s-Bereich (Laplace), `Ue/sIe`        | Polynombruch in s         |
 | sUR1     | Spannung am Widerstand R1 im s-Bereich (Laplace)       | Polynombruch in s         |
 | sIe      | Gesamtstrom am Eingang im s-Bereich (Laplace)          | Polynombruch in s         |
-| pUR1     | Polynomdarstellung (Zähler und Nenner als Polynom in s) von `sUR1` | Polynombruch in s |
+| pUR1     | Polynomdarstellung (Zähler und Nenner als Polynom in s) von `sUR1`, nur im Laplace-Modus | Polynombruch in s |
 
 ##### Polynomlösung bei Vorausberechnung und Parser
 
@@ -196,7 +196,7 @@ Für die Lösung im Laplace-Bereich (Polynombruch in `s`) gibt es parallel dazu 
 | Gesamtimpedanz als Funktion von `s`      | `sZges` oder `Ue/sIe`   | Polynombruch in `s`                      |
 | Gesamtimpedanz bei der Frequenz `f`      | `Zges`, `cZges`         | komplexe Zahl                            |
 | Spannung/Strom eines Bauteils als Funktion von `s` | `sUR1`, `sIC1`, `sIe` … | Polynombruch in `s`            |
-| Polynomdarstellung                       | `pUR1` …                | Polynom in `s` (Zähler und Nenner)       |
+| Polynomdarstellung (nur im Laplace-Modus) | `pUR1` …               | Polynom in `s` (Zähler und Nenner)       |
 
 Beispiel für die Antwort „Gesamtimpedanz als Funktion von s“ in der Frage: `{=sZges}`
 
