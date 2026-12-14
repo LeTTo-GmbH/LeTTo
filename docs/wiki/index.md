@@ -165,6 +165,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Plot-Plugin Cursor Darstellung](Plugins/Plot-PluginCursorDarstellung/index.md)
 * [Plugin entwickeln und veröffentlichen](Plugins/plugin-entwickeln/index.md)
 * [Plugin Input Mode](Plugins/PluginInputMode/index.md)
+* [Plugin-Katalog im Setup-Service](Administration/Setup-Service/Plugin-Katalog/index.md)
 * [Plugins](Plugins/index.md)
 * [Pluginverwaltung](Plugins)
 * [Profil anzeigen](Konfiguration/Mein-Profil)

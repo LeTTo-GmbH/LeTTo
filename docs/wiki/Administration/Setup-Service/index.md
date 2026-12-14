@@ -89,6 +89,7 @@ Die früheren Buttons **Abbruch**, **OK** und **Refresh**/**neu Laden** gibt es 
 | Konfiguration → Server-Token | [Server-Token](Server-Token/index.md) | Tokens für fremde Server |
 | Konfiguration → Lizenz-Umzug | [Lizenz-Umzug](Lizenz-Umzug/index.md) | Transfer-Code für Hardware-Umzug oder Schulwechsel erzeugen und einlösen |
 | Konfiguration → Plugins | [Plugins](Plugins/index.md) | registrierte Plugin-Services |
+| Plugins → Plugin-Katalog | [Plugin-Katalog](Plugin-Katalog/index.md) | Plugins aus dem geprüften Katalog installieren, aktualisieren, entfernen |
 | Plugins → hinzufügen | [Plugin hinzufügen](Plugin-hinzufuegen/index.md) | neues Plugin aus Proxy- und Compose-Datei |
 | Verwaltung → Benutzer | [Benutzer](Benutzer/index.md) | angemeldete Benutzer, Benutzerdetails |
 | Benutzer → Benutzer suchen | [Benutzersuche](Benutzersuche/index.md) | Benutzer aller Schulen suchen, Statistik |

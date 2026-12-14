@@ -7,6 +7,7 @@ Aufruf: Menü **Konfiguration → Plugins** auf der [Hauptseite](../Hauptseite/i
 Plugins sind eigene Docker-Container (z. B. Uhr, LeTTo-Plugins, Sourcecode-Plugin), die zusätzliche Fragetypen und
 Grafiken liefern. Jedes Plugin meldet sich beim Start selbst beim Setup-Service an. Diese Seite zeigt alle
 angemeldeten Plugin-Services; die Angaben zu den Plugins werden dabei direkt beim jeweiligen Container abgefragt.
+Plugins werden entweder aus dem [Plugin-Katalog](../Plugin-Katalog/index.md) installiert oder von Hand angelegt.
 Mehr zu Plugins: [Plugins](../../../Plugins/index.md).
 
 ## Buttons
@@ -15,6 +16,7 @@ Mehr zu Plugins: [Plugins](../../../Plugins/index.md).
 |---|---|
 | Zurück | in der Kopfzeile: zurück zur Hauptseite |
 | Aktualisieren | in der Kopfzeile: Angaben der Plugins neu abfragen |
+| Plugin-Katalog | in der Kopfzeile: Plugins aus dem geprüften Katalog von plugin.letto.at installieren – siehe [Plugin-Katalog](../Plugin-Katalog/index.md) |
 | hinzufügen | in der Kopfzeile: neues Plugin anlegen – siehe [Plugin hinzufügen](../Plugin-hinzufuegen/index.md) |
 
 ## Registrierte Plugin-Services
