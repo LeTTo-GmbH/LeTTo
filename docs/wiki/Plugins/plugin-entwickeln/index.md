@@ -41,4 +41,4 @@ Wie LeTTo mit einem Plugin spricht (REST-Schnittstelle, DTOs, `BasePlugin`, Java
 
 ## Entwickler werden
 
-Der Zugang ist **nur auf Einladung** möglich. Wer ein Plugin veröffentlichen will, schreibt an das LeTTo-Team (office@letto.at) und nennt Name und E-Mail-Adresse. Das Team lädt ein und legt die **Kennung** fest, das ist dein Namensraum in der Registry. Wie es danach weitergeht, steht unter [Veröffentlichen](veroeffentlichen/index.md).
+Der Zugang ist **nur auf Einladung** möglich. Wer ein Plugin veröffentlichen will, schreibt an das LeTTo-Team (office@letto.at) und nennt Name und E-Mail-Adresse. Das Team lädt ein und legt die **Kennung** fest, das ist dein Namensraum in der Registry. Vor der ersten Nutzung des Portals stimmst du den [Nutzungsbedingungen](https://plugin.letto.at/pluginserver/nutzungsbedingungen) zu. Wie es danach weitergeht, steht unter [Veröffentlichen](veroeffentlichen/index.md).

@@ -8,7 +8,9 @@ Der Weg zu einem freigegebenen Plugin im Katalog besteht aus fünf Schritten.
 2. Lege im LeTTo-Login ([sso.letto.at](https://sso.letto.at/)) ein Konto mit **derselben E-Mail-Adresse** an und bestätige die Adresse über die zugeschickte Mail. Das Passwort muss mindestens 12 Zeichen haben.
 3. Melde dich auf [plugin.letto.at](https://plugin.letto.at/) über **Anmelden** mit dem LeTTo-Login an. Ohne Einladung, mit unbestätigter Adresse oder bei gesperrtem Konto meldet das Portal einen Fehler und gibt nichts frei.
 
-Nach der Anmeldung siehst du **Meine Plugins**, **Hochladen** und **Registry-Token**.
+4. Bei der ersten Anmeldung zeigt das Portal die [Nutzungsbedingungen](https://plugin.letto.at/pluginserver/nutzungsbedingungen) für Entwickler (mit Haftungsausschluss). Erst nach deiner Zustimmung kommst du zu den anderen Seiten; ohne Zustimmung kannst du nichts hochladen und keinen Token anlegen. Ändert sich der Text, musst du der neuen Fassung beim nächsten Besuch erneut zustimmen. Die Zustimmung wird mit Fassung und Zeitpunkt gespeichert und protokolliert.
+
+Nach der Anmeldung siehst du **Meine Plugins**, **Hochladen**, **Registry-Token** und **Nutzungsbedingungen**.
 
 ## 2. Registry-Token und Image hochladen
 
@@ -66,4 +68,4 @@ Mit **Zurückziehen** nimmst du eine Version aus dem Katalog, zB. wegen eines Si
 
 ## Regeln der Nutzung
 
-Zunächst werden nur kostenlose Plugins aufgenommen. Nutzungsbedingungen und Haftungsausschluss für Entwickler legt das LeTTo-Team bei der Einladung fest.
+Zunächst werden nur kostenlose Plugins aufgenommen. Was Entwickler dabei zusichern und wofür LeTTo nicht haftet, steht in den [Nutzungsbedingungen](https://plugin.letto.at/pluginserver/nutzungsbedingungen), denen jeder Entwickler im Portal zustimmt.
