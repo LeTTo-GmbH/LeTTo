@@ -5,7 +5,7 @@
 | Referenz-Plugin „Uhr“ | Java (Spring Boot) | [plugin-demo-java](https://github.com/LeTTo-GmbH/plugin-demo-java) | [Referenz-Plugin (Java)](../../referenz-plugin-java/index.md) |
 | Referenz-Plugin „UhrPy“ | Python (FastAPI) | [plugin-demo-python](https://github.com/LeTTo-GmbH/plugin-demo-python) | [Referenz-Plugin (Python)](../../referenz-plugin-python/index.md) |
 
-Beide Repositories dienen als **Vorlage**: klonen oder forken, den Namen mit dem mitgelieferten Skript ändern und das Plugin umbauen. Die Docker-Images der Demo-Plugins liegen im Docker Hub unter `lettohub/`.
+Beide Repositories dienen als **Vorlage**: auf GitHub **Use this template** wählen, den Namen mit dem mitgelieferten Skript ändern und das Plugin umbauen. Die Docker-Images der Demo-Plugins liegen im Docker Hub unter `lettohub/`.
 
 ## Wo die Beispieldateien liegen
 

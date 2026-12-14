@@ -9,7 +9,7 @@ Der schnellste Weg ist, das Demo-Plugin zu kopieren, umzubenennen und lokal zu t
 | Java (Spring Boot) | [plugin-demo-java](https://github.com/LeTTo-GmbH/plugin-demo-java) | [Eigenes Plugin erstellen](../../referenz-plugin-java/eigenes-plugin/index.md) |
 | Python (FastAPI) | [plugin-demo-python](https://github.com/LeTTo-GmbH/plugin-demo-python) | [Eigenes Plugin in Python erstellen](../../referenz-plugin-python/eigenes-plugin/index.md) |
 
-Beide Vorlagen enthalten das Beispiel-Plugin „Uhr“. Zum Start das Repository klonen oder auf GitHub mit **Fork** eine eigene Kopie anlegen.
+Beide Vorlagen enthalten das Beispiel-Plugin „Uhr“. Auf GitHub kann mit **Use this template** eine eigene Kopie angelegt werden.
 
 ## 2. Namen festlegen
 
