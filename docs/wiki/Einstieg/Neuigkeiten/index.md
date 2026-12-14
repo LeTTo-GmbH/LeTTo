@@ -1,5 +1,9 @@
 # Neuigkeiten
 
+## Version 1.3 - 14.12.2026 (daily-1.3)
+* **Wsr-Plugin:** Dokumentation der Laplace-Variablen `sZges`, `sUR1`, `sIe`, `pUR1` und der Polynomlösung bei
+  Vorausberechnung und Parser (#1516), siehe [Wsr](../../Plugins/Wsr/index.md#polynomlösung-bei-vorausberechnung-und-parser)
+
 ## Version 1.3 - 28.11.2026 (daily-1.3)
 * **Schülereingaben in der Angabe weiterverwenden:** Angabetext, Formeln `{=...}` und Plugins (zB. ein Bodediagramm im
   Plot-Plugin) werden mit den Eingaben anderer Teilfragen neu berechnet – Button „Angabe mit meinen Eingaben aktualisieren“

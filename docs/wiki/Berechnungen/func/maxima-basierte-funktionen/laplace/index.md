@@ -14,6 +14,9 @@ Bestimmt die Laplace-Transformierte einer Funktion.
 
 Diese Funktion benötigt ein installiertes Maxima und wird auch bei aktiviertem internen Parser an Maxima gesendet.
 
+Bei Schaltungen des [Wsr-Plugins](../../../../Plugins/Wsr/index.md) mit Vorausberechnung und Parser liefert `Zges` nur eine komplexe Zahl.
+Die Laplace-Variante `sZges` (Polynombruch in `s`) und weitere Größen mit s-Präfix sind dort beschrieben.
+
 ## Syntax
 
 ```text

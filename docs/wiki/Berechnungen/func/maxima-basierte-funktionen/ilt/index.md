@@ -12,6 +12,8 @@ Bestimmt die inverse Laplace-Transformierte eine Laplace-Funktion
 
 ### Anwendung und Besonderheiten
 
+Die Laplace-Größen des [Wsr-Plugins](../../../../Plugins/Wsr/index.md) (`sZges`, `sUR1` …) können mit `ilt` in den Zeitbereich zurückgerechnet werden.
+
 Diese Funktion benötigt ein installiertes Maxima und wird auch bei aktiviertem internen Parser an Maxima gesendet.
 
 ## Syntax

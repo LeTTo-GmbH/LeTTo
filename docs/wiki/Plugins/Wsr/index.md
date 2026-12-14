@@ -178,6 +178,34 @@ verwendet werden:
 | Ue       | Gesamtspannung am Eingang eines Zweipols oder Vierpols | Polynombruch in s         |
 | Ie       | Gesamtstrom am Eingang eines Zweipols oder Vierpols    | Polynombruch in s         |
 | cZges    | komplexe Gesamtimpedanz                                | komplexe Zahl             |
+| sZges    | Gesamtimpedanz im s-Bereich (Laplace), `Ue/sIe`        | Polynombruch in s         |
+| sUR1     | Spannung am Widerstand R1 im s-Bereich (Laplace)       | Polynombruch in s         |
+| sIe      | Gesamtstrom am Eingang im s-Bereich (Laplace)          | Polynombruch in s         |
+| pUR1     | Polynomdarstellung (Zähler und Nenner als Polynom in s) von `sUR1` | Polynombruch in s |
+
+##### Polynomlösung bei Vorausberechnung und Parser
+
+Neue Fragen haben die Häkchen **Vorausberechnung** und **Parser** standardmäßig gesetzt. In diesem Fall setzt das Plugin
+in der normalen Lösung (`Zges`, `UR1`, `Ie` usw.) direkt `s = j·2·π·f` ein. Diese Variablen liefern dann nur noch eine
+**komplexe Zahl** und keine Funktion von `s`.
+
+Für die Lösung im Laplace-Bereich (Polynombruch in `s`) gibt es parallel dazu Variablen mit dem Präfix **s**:
+
+| Gewünscht                                | Variable                | Ergebnis bei Vorausberechnung und Parser |
+|------------------------------------------|-------------------------|------------------------------------------|
+| Gesamtimpedanz als Funktion von `s`      | `sZges` oder `Ue/sIe`   | Polynombruch in `s`                      |
+| Gesamtimpedanz bei der Frequenz `f`      | `Zges`, `cZges`         | komplexe Zahl                            |
+| Spannung/Strom eines Bauteils als Funktion von `s` | `sUR1`, `sIC1`, `sIe` … | Polynombruch in `s`            |
+| Polynomdarstellung                       | `pUR1` …                | Polynom in `s` (Zähler und Nenner)       |
+
+Beispiel für die Antwort „Gesamtimpedanz als Funktion von s“ in der Frage: `{=sZges}`
+
+Die Variablen mit s-Präfix gibt es nur, wenn das Plugin im Laplace-Modus rechnet (beim Wsr der Standard, abschaltbar mit
+dem Parameter `laplace=false`).
+
+Wird die Vorausberechnung abgewählt, erhält man die Polynomlösung auch mit `Zges` wie in früheren Versionen.
+Die Laplace-Funktionen sind unter [laplace](../../Berechnungen/func/maxima-basierte-funktionen/laplace/index.md)
+und [ilt](../../Berechnungen/func/maxima-basierte-funktionen/ilt/index.md) beschrieben.
 
 
 
