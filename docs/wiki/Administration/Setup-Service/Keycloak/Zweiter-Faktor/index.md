@@ -5,7 +5,8 @@ einen Einmalcode aus einer Authenticator-App (TOTP, z. B. Microsoft Authenticato
 Anmeldung beim Anbieter. Er ersetzt sie nicht.
 
 > **Stand:** Version 1.3, in Entwicklung. Der zweite Faktor gilt **nur für den Weg über SSO**. Die Anmeldung mit LeTTo-Benutzername und Passwort
-> bleibt wie sie ist, dort gibt es noch keinen zweiten Faktor. Ein erzwungener zweiter Faktor beim Start eines Tests folgt in einem späteren Schritt.
+> hat noch keinen zweiten Faktor. Der Server kann sie deshalb für Benutzer mit eingerichtetem Faktor sperren, mit befristeter Freigabe für Notfälle
+> (siehe [unten](#passwort-login-sperren-und-freigeben), ab Werk aus). Ein erzwungener zweiter Faktor beim Start eines Tests folgt in einem späteren Schritt.
 
 > **Zentraler Schalter:** Der Administrator des Servers kann den zweiten Faktor (und SSO insgesamt) im Setup-Service für alle Benutzer aus- und einschalten
 > (Konfiguration → SSO-Anbieter → Allgemein, siehe [Keycloak](../index.md)). Ist er aus, gibt es in Profil und App keine Einstellung dazu und es wird kein Code verlangt.
@@ -14,8 +15,8 @@ Anmeldung beim Anbieter. Er ersetzt sie nicht.
 
 ### Zweiten Faktor einschalten
 
-Der zweite Faktor wird im **Profil** ein- und ausgeschaltet (im bisherigen Main über das
-Schlüssel-Symbol in der Werkzeugleiste, Seite „Anmeldung und Sicherheit“; in der LeTTo-App folgt dieselbe Funktion im Profil):
+Der zweite Faktor wird im **Profil** ein- und ausgeschaltet (in der LeTTo-App im Profil, Karte „Anmeldung mit Google oder Microsoft (SSO)“;
+im bisherigen Main über das Schlüssel-Symbol in der Werkzeugleiste, Seite „Anmeldung und Sicherheit“):
 
 1. Zuerst muss ein SSO-Konto verknüpft sein (Abschnitt „Anmeldung über SSO“, Knopf **Mit Google verknüpfen** bzw. **Mit Microsoft verknüpfen**).
 2. **Zweiten Faktor verlangen** wählen.
@@ -32,6 +33,9 @@ nicht noch einmal eingerichtet werden.
 
 * Wiederherstellungscodes gibt es in dieser Version noch nicht. Wenden Sie sich an den **Administrator Ihrer Schule**, er setzt den zweiten Faktor zurück
   (siehe unten). Danach richten Sie ihn bei der nächsten Anmeldung neu ein.
+* Ist auf dem Server die **Passwort-Sperre** eingeschaltet, zeigt die Anmeldung mit Passwort die Meldung, dass ein zweiter Faktor eingerichtet ist.
+  Melden Sie sich dann über Google bzw. Microsoft an. Ohne Zugang zum Faktor (z. B. Handy vergessen) kann der Administrator der Schule, für Schüler
+  auch ein Lehrer, die Anmeldung mit Passwort für einige Stunden freigeben (siehe [unten](#passwort-login-sperren-und-freigeben)).
 * Wenn der Code abgelehnt wird, prüfen Sie die Uhrzeit des Handys (automatische Zeit einschalten) und warten Sie auf den nächsten Code.
 
 ## Für Administratoren der Schule
@@ -41,20 +45,58 @@ nicht noch einmal eingerichtet werden.
 Der Administrator der Schule kann für **Benutzer seiner Schule**
 
 * den **zweiten Faktor zurücksetzen**: Alle Faktoren des Benutzers (Authenticator-App, Wiederherstellungscodes, Passkeys) werden in Keycloak entfernt.
-  Die Einstellung „zweiten Faktor verlangen“ bleibt unverändert, der Benutzer richtet ihn bei der nächsten Anmeldung wie beim ersten Mal neu ein;
+  Die Einstellung „zweiten Faktor verlangen“ bleibt unverändert, der Benutzer richtet ihn bei der nächsten Anmeldung wie beim ersten Mal neu ein.
+  Bis dahin gilt er als „kein Faktor eingerichtet“, die Passwort-Sperre greift also nicht;
 * alle **SSO-Verknüpfungen lösen**, z. B. wenn der Benutzer sein Google-Konto verloren hat. Er bestätigt dann beim nächsten SSO-Login wieder
   einmal mit seinem LeTTo-Passwort.
 
-Beides geschieht über die Administrator-Schnittstelle des Login-Service (Token eines Administrators im Header `Authorization`):
+Beides geht in der **LeTTo-App** im Profil, Karte **SSO-Verwaltung (Administrator)**: Benutzername eingeben, **Anzeigen**, dann die gewünschte Aktion.
+Die Karte zeigt Verknüpfungen, ob der Benutzer den zweiten Faktor verlangt und eingerichtet hat und ob die Anmeldung nur mit Passwort gesperrt
+oder freigegeben ist. Dahinter steht die Administrator-Schnittstelle des Login-Service (Token eines Administrators im Header `Authorization`):
 
 | Aktion | Aufruf |
 |---|---|
 | Zustand eines Benutzers (Verknüpfungen, zweiter Faktor) | `GET /login/api/admin/sso_admin_info?username=…` |
 | Alle Verknüpfungen lösen | `POST /login/api/admin/sso_admin_unlink` mit `{"username":"…"}` |
 | Zweiten Faktor zurücksetzen | `POST /login/api/admin/sso_admin_mfa_reset` mit `{"username":"…"}` |
+| Passwort-Login befristet freigeben bzw. widerrufen | `POST /login/api/admin/sso_admin_release` mit `{"username":"…","hours":4}` (1–24, 0 = widerrufen) |
+| Protokoll der Freigaben der Schule (neueste 100) | `GET /login/api/admin/sso_admin_release_log` |
 
-Die Oberfläche dafür entsteht in der LeTTo-App (Benutzerverwaltung). Benutzer und Lehrer ohne Administratorrecht bekommen auf diese Aufrufe
-**403**. Ein Administrator kann nur Benutzer der **eigenen Schule** verwalten. Jede Aktion steht im Log des Login-Service.
+Benutzer und Lehrer ohne Administratorrecht bekommen auf diese Aufrufe **403**. Ein Administrator kann nur Benutzer der **eigenen Schule**
+verwalten. Jede Aktion steht im Log des Login-Service.
+
+## Passwort-Login sperren und freigeben
+
+Solange die Anmeldung mit Passwort keinen zweiten Faktor kennt, könnte jemand mit dem Passwort den Faktor umgehen. Der Server-Administrator kann
+deshalb im Setup-Service unter **Konfiguration → SSO-Anbieter → Allgemein** den Schalter **Passwort-Login mit zweitem Faktor sperren** einschalten
+(`SSO_PASSWORD_LOCK=true`, ab Werk aus).
+
+* **Wer gesperrt ist:** Benutzer, die den zweiten Faktor verlangen **und** sich schon mindestens einmal mit dem Faktor über SSO angemeldet haben.
+  Wer den Faktor nur eingeschaltet, aber noch nicht eingerichtet hat, kann sich weiter mit Passwort anmelden.
+* **Was gesperrt ist:** die Anmeldung mit LeTTo-Benutzername und Passwort auf allen Wegen (Login-Seite, App, LeTTo-Server, auch mit LDAP-Passwort).
+  Die Anmeldung zeigt eine eigene Meldung und zählt nicht als Fehlversuch. Die Anmeldung über Google bzw. Microsoft mit Faktor bleibt möglich.
+* **Freigabe:** Für einen Notfall kann die Anmeldung nur mit Passwort für **1 bis 24 Stunden** erlaubt werden:
+  * der **Administrator der Schule** für alle Benutzer der Schule außer sich selbst (Karte **SSO-Verwaltung (Administrator)** in der App),
+  * ein **Lehrer** für alle **Schüler** der Schule (Karte **Passwort-Login für Schüler freigeben** im Profil der App).
+
+  Die Karte zeigt nach **Anzeigen** den Zustand („gesperrt“, „möglich“ oder „freigegeben bis … (von …)“). Dauer wählen und **Passwort-Login
+  freigeben** drücken, mit **Freigabe widerrufen** endet sie sofort. Nach Ablauf gilt die Sperre wieder von selbst.
+* **Protokoll:** Jede Freigabe und jeder Widerruf wird mit Zeitpunkt, Benutzer, Ende und wer sie erteilt hat (mit Rolle) gespeichert
+  (Mongo, Sammlung `ssoreleaselog`) und im Log des Login-Service vermerkt. Der Administrator sieht das Protokoll seiner Schule in der App unter
+  **Protokoll der Freigaben**.
+
+Die Schnittstelle für Lehrer (Token eines Lehrers im Header `Authorization`):
+
+| Aktion | Aufruf |
+|---|---|
+| Zustand eines Schülers (ohne Verknüpfungen) | `GET /login/api/teacher/sso_teacher_info?username=…` (403, wenn es kein Schüler der Schule ist) |
+| Passwort-Login befristet freigeben bzw. widerrufen | `POST /login/api/teacher/sso_teacher_release` mit `{"username":"…","hours":2}` (1–24, 0 = widerrufen) |
+
+Abgewiesene Aufrufe liefern `ok: false` mit einer Meldung: `sso.error.hours` (Dauer nicht 1–24), `sso.error.notstudent` (Lehrer und kein Schüler),
+`sso.error.self` (eigene Anmeldung), `sso.error.notfound` (Benutzer unbekannt), `sso.error.disabled` (SSO oder zweiter Faktor aus).
+
+> **Hinweis:** Wer einen Schüler freigibt, sollte sich vorher vergewissern, dass er wirklich mit dem Schüler spricht (z. B. im Unterricht).
+> Eine Bestätigung durch die App ist noch nicht vorgesehen.
 
 ### Notfall: Zurücksetzen in Keycloak
 
@@ -73,7 +115,9 @@ Realm `letto` → Users → Benutzer wählen → Credentials → den Eintrag „
   Stufe 2 wird abgewiesen. Der Login-Service verlässt sich dabei nicht darauf, dass Keycloak den Code abgefragt hat.
 * Ohne die Einstellung „zweiten Faktor verlangen“ kommt kein Code. Ein Konto ohne lokales Passwort kann nie „nur mit Code“ anmelden,
   weil der Anbieter-Login immer vorausgeht.
-* Die Einstellung je Benutzer liegt im Login-Service (Mongo, Sammlung `ssousersettings`), die Faktoren selbst in Keycloak.
+* Meldet sich ein Benutzer über SSO mit bestätigter Stufe 2 an, vermerkt der Login-Service das bei ihm („Faktor eingerichtet“). Danach greift die
+  Passwort-Sperre ohne Rückfrage bei Keycloak, sie wirkt also auch, wenn Keycloak gerade nicht läuft. Das Zurücksetzen des Faktors löscht den Vermerk.
+* Die Einstellung je Benutzer (Faktor verlangt, Faktor eingerichtet, Freigabe) liegt im Login-Service (Mongo, Sammlung `ssousersettings`), die Faktoren selbst in Keycloak.
   Sie sind im MySQL-Backup (Datenbank `keycloak`) enthalten.
 
 ## Hinweise und Grenzen

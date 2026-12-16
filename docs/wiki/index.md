@@ -115,6 +115,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [JavaScript-Schnittstelle der Plugins](Plugins/JavaScript-Schnittstelle/index.md)
 * [Katalog](Beurteilungen/Katalog-alt/index.md)
 * [Kategorien](admin/ordner)
+* [Keycloak (SSO, Setup-Service)](Administration/Setup-Service/Keycloak/index.md)
 * [Klasse](admin/Klasse/index.md)
 * [Klassenweise Beurteilungen](Beurteilungen/KlassenweiseBeurteilungen/index.md)
 * [Klassenzimmer](Tests/Klassenzimmer/index.md)
@@ -157,6 +158,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Nv](Berechnungen/Funktionen/Nv/index.md)
 * [Online-Tests](Tests/Online-Tests/index.md)
 * [Ordnerverwaltung](Fragen/Ordnerverwaltung/index.md)
+* [Passwort-Login freigeben (zweiter Faktor)](Administration/Setup-Service/Keycloak/Zweiter-Faktor/index.md#passwort-login-sperren-und-freigeben)
 * [PDF](Fragen/PDF/index.md)
 * [Periodic](Berechnungen/Funktionen/Periodic/index.md)
 * [PiConfDialog](Plugins/PiConfDialog/index.md)
@@ -208,8 +210,10 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Verzeichnisse und Docker-Volumes](Administration/Docker/VerzeichnisseundDocker-Volumes/index.md)
 * [Wsr](Plugins/Wsr/index.md)
 * [Zahlendarstellung](Berechnungen/Zahlendarstellung/index.md)
+* [Zentraler SSO-Broker (sso.letto.at)](Administration/Setup-Service/Keycloak/Zentraler-Broker/index.md)
 * [ZielEinheit](Berechnungen/ZielEinheit/index.md)
 * [Zuordnung v. Beispielen](Beurteilungen/Kompetenzen/Zuordnungv.Beispielen/index.md)
+* [Zweiter Faktor (2FA) bei der Anmeldung über SSO](Administration/Setup-Service/Keycloak/Zweiter-Faktor/index.md)
 * [Liste aller Spezialseiten](Wiki-Pflege/ListeallerSpezialseitenq/index.md)
 
 ## Kategorien
