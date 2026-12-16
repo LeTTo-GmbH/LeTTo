@@ -28,6 +28,9 @@ Der Dialog fasst vier Funktionsbereiche zusammen: **Export**, **Import**, **Akti
 * **CSV** – wählt das CSV-Format.
 * **CSV-Datei / Export** – startet die Dateierstellung im gewählten Format.
 
+Im gemeinsamen Katalog mehrerer Lehrer enthalten beide Formate zusätzlich die Zeilen **Gew2**, **Gew1** und **Lehrer**,
+siehe [Export im gemeinsamen Katalog](../index.md#export-im-gemeinsamen-katalog).
+
 ### Druck des Katalogs als PDF
 
 * **EXPORT / Druck** – erzeugt die druckbare Katalogausgabe bzw. PDF-Ausgabe. Während der Erstellung kann ein Spinner angezeigt werden.

@@ -99,6 +99,15 @@ Ein Klick auf das Vorschaubild öffnet die Frage so, wie sie die Schüler sehen.
 5. **Prüfen** – die eingegebenen Antworten beurteilen, wie es ein Schüler im Übungsmodus sieht
 6. **Ergebnisse** – die richtigen Ergebnisse einblenden
 
+Neben **Prüfen** und **Ergebnisse** blättern die beiden Pfeile zur **vorherigen bzw. nächsten Frage** des Ordners – in der
+Reihenfolge, in der die Kacheln angezeigt werden. Der Datensatz beginnt dabei wieder bei 0. Fragen eines fremden Servers
+(Exchange, Demo) haben keine Pfeile.
+
+![Fuß der Vorschau mit vor/zurück](vorschau-blaettern.png)
+
+Die **zuletzt angesehene bzw. bearbeitete Frage** bekommt in der Bibliothek einen **grauen Rahmen** (wie die zuletzt
+geöffnete Frage einer Aktivität). Nach dem Blättern in der Vorschau wird ihre Kachel in den sichtbaren Bereich geholt.
+
 ## Kennzeichnung
 
 Mit der Kennzeichnung wird der Zustand einer Frage festgehalten, zB. wenn ein Fehler gefunden wurde oder die Frage

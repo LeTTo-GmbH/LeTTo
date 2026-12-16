@@ -52,6 +52,25 @@ Frage.
 | 17 | **Hilfe** zum Fragetyp |
 | 18 | **Schließen** – bei ungespeicherten Änderungen wird nachgefragt |
 
+Links vom Namen der Frage steht das **Symbol des Fragetyps**; der Tooltip nennt den Fragetyp (zB. „Fragetyp
+Mehrfachberechnungsfrage“). Die ID der Frage steht nicht mehr in der Titelleiste.
+
+![Titelleiste des Editors mit Fragetyp-Symbol und Maximieren](editor-kopf-typ.png)
+
+### Maximieren
+
+Das Symbol mit den vier Pfeilen (vor der Hilfe) **maximiert** den Editor: Er füllt den ganzen Schirm und der Browser
+wechselt in den Vollbildmodus. Ganz rechts erscheint dann der gelbe Knopf **Vollbild verlassen**, der den Editor wieder
+in normaler Größe zeigt; auch **Esc** beendet den Vollbildmodus.
+
+![Knopf „Vollbild verlassen“](editor-vollbild-verlassen.png)
+
+### Höhe des Fragetexts
+
+Die Linie zwischen dem Fragetext und den Teilfragen lässt sich **auf der ganzen Breite** ziehen (wie die anderen
+Trennlinien des Editors); ein Doppelklick stellt die Standardhöhe wieder her. Die Höhe wird im Browser gemerkt. Auf
+schmalen Bildschirmen (ohne Trennlinien) bleibt der Griff rechts unten im Fragetext.
+
 ## Fragetypen
 
 Der untere Bereich des Editors hängt vom [Fragetyp](../../Fragen/Fragetypen/index.md) ab.

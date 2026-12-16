@@ -30,6 +30,13 @@ Die Spalte **Name** enthält die Schüler. Ein Klick auf die Überschrift sortie
 
 In der normalen Desktopansicht wird durch Anklicken eines Schülers eine neue [Individualbeurteilung](Individualbeurteilung/index.md) angelegt. Auf kleinen Bildschirmen werden dafür eigene Aktionsflächen verwendet.
 
+#### Feedback an den Schüler
+
+Die **Sprechblase** neben dem Namen öffnet ein Textfeld für ein schriftliches Feedback an den Schüler (bis 4000 Zeichen,
+ein leeres Feld löscht das Feedback). Ist ein Feedback vorhanden, ist die Sprechblase gefüllt. Der Schüler sieht es in
+seiner Ansicht der Beurteilungen als Karte „Feedback deiner Lehrkraft“ – sofern die Noten im Beurteilungsschema für
+Schüler freigegeben sind.
+
 ### Gruppe
 
 Die Spalte **Gruppe** erscheint nur, wenn **Schülergruppen** in der [Anzeigekonfiguration](Anzeigekonfiguration/index.md) aktiviert sind. Hier kann für jeden Schüler eine Gruppenbezeichnung eingetragen werden. Ein Klick auf die Spaltenüberschrift sortiert nach den Gruppen.
@@ -127,6 +134,14 @@ Jeder beteiligte Lehrer erhält eine eigene Farbe. Dieselbe Farbe wird für die 
 
 Die farbige Lehrerzeile oberhalb des Katalogs dient dabei als Legende. Im Beispiel sind drei Lehrer beteiligt; deren Leistungen werden in drei unterschiedlichen Schriftfarben dargestellt.
 
+* Es gibt **12 gut unterscheidbare Farben** (kein Schwarz oder Grau wie normaler Text); die Lehrer sind nach Namen
+  geordnet, jeder behält dadurch seine Farbe. Ab dem 13. Lehrer wiederholen sich die Farben.
+* Die Farbe gilt für die Spaltenköpfe, die Noten und Prozentwerte, die Online-Aktivitäten (zB. Hausübungen,
+  Rechenübungen) und die Leistungsübersicht eines Schülers. Eine Beurteilung, die eine andere Lehrkraft eingetragen hat
+  (Fremdlehrer), hat die Farbe dieser Lehrkraft.
+* Die **Tooltips** der Spaltenköpfe, Noten und Aktivitäten nennen den Lehrer mit Name und Kürzel (zB. „Lehrer: MAYER
+  Thomas (l-mayt)“). Der Tooltip des Gesamtwerts ∑(%) lautet „Leistungsübersicht öffnen“.
+
 ### Gewichtung der Lehrer
 
 Neben jedem Lehrer steht seine Gewichtung in Klammern. Ein Klick auf den **farbig dargestellten Lehrernamen bzw. dessen Gewichtung** schaltet die Anzeige in ein Eingabefeld um.
@@ -136,6 +151,12 @@ Neben jedem Lehrer steht seine Gewichtung in Klammern. Ein Klick auf den **farbi
 * **Enter** oder Verlassen des Felds – speichert die neue Gewichtung.
 * **Esc** – verwirft die laufende Änderung.
 * Die Gewichtung beeinflusst, wie stark der Ergebnisanteil dieses Lehrers in die gemeinsame Berechnung eingeht.
+
+**Berechnung des gemeinsamen Prozentwerts:** gewichteter Mittelwert der Prozentwerte der Lehrer. Ein Lehrer zählt nur,
+wenn er mindestens eine Beurteilung bzw. Aktivität mit einer Gewichtung größer 0 hat (zB. zählt ein Lehrer, dessen
+einzige Aktivität die Gewichtung 0 hat, nicht mit 0 %). Ein Lehrer mit der Gewichtung 0 zählt nicht. Nur wenn alle
+Lehrer mit Ergebnissen die Gewichtung 0 haben, zählen sie gleich. In der Summenansicht bleibt die Spalte eines Lehrers,
+der nicht zählt, leer.
 
 ### Detailansicht und Summenansicht
 
@@ -161,6 +182,13 @@ Die Lehrerfarbe kennzeichnet also **von wem** eine Leistung stammt; der Zellhint
 Beurteilungen des eigenen Lehrer-Katalogs können in der gemeinsamen Ansicht weiterhin geöffnet werden. Fremde Beurteilungen dienen der gemeinsamen Übersicht und werden nicht als eigene Eingaben behandelt.
 
 Mit **Zurück zum Katalog** wird der gemeinsame Modus verlassen.
+
+### Export im gemeinsamen Katalog
+
+Der Export als CSV bzw. Excel ([Import / Export / Druck](ImportExportDruck/index.md)) enthält im gemeinsamen Katalog
+unter der Kopfzeile drei Zeilen: **Gew2** (Gewichtung der Beurteilung bzw. Aktivität), **Gew1** (Gewichtung der
+Beurteilungsart) und **Lehrer** (Kürzel des Lehrers je Spalte). Damit lässt sich die Note nachrechnen und jede Spalte
+einem Lehrer zuordnen. Der Export des eigenen Katalogs bleibt unverändert.
 
 ## Farben und besondere Zustände
 

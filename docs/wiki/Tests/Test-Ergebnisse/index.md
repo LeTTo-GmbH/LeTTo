@@ -22,6 +22,9 @@ Rechts oben über der Tabelle:
   Ergebniszellen ein- oder ausblenden.
 * **Stift** – Eingabemodus **Punkte eingeben**: die Punkte je Frage direkt in der Tabelle eintragen, auch ohne
   Versuch (Papiertest), siehe [Punkte eingeben](#punkte-eingeben).
+* **Uhr** (nur bei laufender Aktivität mit Zeitbegrenzung) – **Arbeitszeit verlängern**: neue Dauer in Minuten
+  (1–600). Die Schüler bekommen die neue Zeit ohne Neuladen mit dem Hinweis „Die Arbeitszeit wurde auf … Minuten
+  verlängert“.
 * **Stopp** – Aktivität beenden und die Ergebnisse für die Schüler freigeben. Das Symbol zeigt den Zustand der
   Aktivität (siehe [Aktivität beenden](#aktivität-beenden)).
 * **Teilen** – Dialog „Import / Export / Druck“ für die Ergebnisse. Die von den Schülern **abgegebenen Dateien**
@@ -213,7 +216,7 @@ Ein Klick auf eine Zeile zeigt darunter eine Leiste mit dem Namen, dem **Startze
 * **Schloss** – abgeschlossenen Versuch wieder für Eingaben öffnen bzw. (rot) den Fokusverlust aufheben
 * **Stopp** (nur bei laufendem Versuch) – Versuch beenden und beurteilen
 * **Dokument** – PDF des Versuchs erstellen
-* **Abmelden** – den Schüler abmelden
+* **Abmelden** (rotes Symbol, wie überall in LeTTo) – den Schüler abmelden
 * **Anmelden** – als dieser Schüler einloggen (Rolle wechseln)
 
 Hat ein Schüler noch keinen Versuch, kann für ihn ein Versuch **angelegt** oder die Aktivität für ihn **blockiert**

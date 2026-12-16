@@ -1,5 +1,50 @@
 # Neuigkeiten
 
+## Version 1.3 - 16.12.2026 (daily-1.3)
+* **Bibliothek – Vorschau:** Pfeile neben **Prüfen** und **Ergebnisse** blättern zur vorherigen bzw. nächsten Frage
+  des Ordners; die zuletzt angesehene Frage hat einen grauen Rahmen – siehe [Vorschau](../../Bibliothek/Fragen/index.md#vorschau)
+* **Bibliothek – Editor:** Maximieren (ganzer Schirm und Vollbild, Knopf **Vollbild verlassen**), die ganze Linie unter
+  dem Fragetext ändert dessen Höhe, Fragetyp als Symbol mit Tooltip links vom Namen, ohne ID – siehe
+  [Editor](../../Bibliothek/Editor/index.md#maximieren)
+* **Startseite/Gegenstand (Lehrer):** **Aktivitätskopie …** im **+**-Menü, Aktivitäten und Ordner per **Drag & Drop**
+  sortieren und verschieben (in Ordner, in den übergeordneten Ordner, direkt ins Fach, mit **Rückgängig**) und mit dem
+  Papierkorb **löschen** (#2641) – siehe [Aktivitäten anlegen, kopieren, verschieben und löschen](../../Tests/Schuljahr_neu/index.md#aktivitäten-anlegen-kopieren-verschieben-und-löschen-lehrer)
+* **Dashboard:** die Spalte **Abgabe** zeigt die Stoppzeit der Aktivität statt des Datums – siehe
+  [Dashboard](../../Schueler/Dashboard/index.md)
+* **Gruppierung von Aktivitäten (#2638):** mit **Keine Gruppierung** wird eine Aktivität wieder aus ihrer Gruppe
+  genommen – siehe [Info zur Gruppierung](../../Tests/Online-Tests/index.md#info-zur-gruppierung---gruppierung-von-aktivitäten)
+* **Gemeinsamer Katalog mehrerer Lehrer:**
+  * Gewichtung (#2637): ein Lehrer zählt nur mit Einträgen mit Gewichtung größer 0 und mit Gewichtung größer 0;
+    Einträge mit Gewichtung 0 sind in der Leistungsübersicht und für Schüler ausgegraut („zählt nicht“) – siehe
+    [Gewichtung der Lehrer](../../Beurteilungen/Katalog/index.md#gewichtung-der-lehrer)
+  * Farben und Tooltips (#2639): 12 unterscheidbare Lehrerfarben in fester Reihenfolge, auch für Hausübungen und
+    Rechenübungen; Tooltips mit Lehrer und Kürzel; CSV/Excel mit den Zeilen Gew2, Gew1 und Lehrer – siehe
+    [Farbzuordnung pro Lehrer](../../Beurteilungen/Katalog/index.md#farbzuordnung-pro-lehrer) und
+    [Export im gemeinsamen Katalog](../../Beurteilungen/Katalog/index.md#export-im-gemeinsamen-katalog)
+* **Logout-Symbole** sind überall rot, auch „Schüler abmelden“ in den Ergebnissen und unter Konfiguration / Benutzer (#2640)
+* **Fehlerhafte Einheit (EH) (#2617):** beim Durchrechnen im Editor steht die konkrete Ursache, zB. „Die Zieleinheit
+  symbolfull,w30t ist fehlerhaft! Mehrere Angaben mit ; trennen, zB. symbolfull;w30t.“ – siehe
+  [Ziel-Einheit](../../Berechnungen/ZielEinheit/index.md)
+
+## Version 1.3 - 15.12.2026 (daily-1.3)
+* **Abmeldung nach Inaktivität (#2630):** richtet sich nach dem `sessionTimeout` des Benutzers bzw. der Schule, die
+  letzten 2 Minuten als Countdown; nach einem Rollenwechsel kein Logout mehr in „Mein Profil“
+* **Bibliothek:** Datensätze werden vor dem Speichern bzw. „Durchrechnen“ neu erzeugt, wenn sich Zahlenbereich oder
+  Einheit geändert haben (#2621); die Vorschau zeigt die Punkte der Frage statt der Summe der Teilfragen (#2576); die
+  zuletzt geöffnete Frage einer Aktivität ist auch bei gruppierten Fragen markiert (#2613)
+* **Bugfixes:** ein verschobener Ordner nimmt seinen Inhalt in die neue Lehrer-Klasse mit, Aktivitäten fehlen nicht mehr
+  in Katalog und Klassenzimmeransicht (#2636); Beurteilungsschema mit fehlenden Positionen wird beim Start repariert (#2619)
+
+## Version 1.3 - 12.12.2026 (daily-1.3)
+* **Arbeitszeit verlängern (#2622):** während einer Aktivität mit Zeitbegrenzung in den Ergebnissen (Uhr-Symbol), die
+  Schüler bekommen die neue Zeit ohne Neuladen – siehe [Symbolleiste](../../Tests/Test-Ergebnisse/index.md#symbolleiste)
+* **Feedback an Schüler im Katalog (#2627):** Sprechblase neben dem Namen, der Schüler sieht das Feedback in seinen
+  Beurteilungen – siehe [Feedback an den Schüler](../../Beurteilungen/Katalog/index.md#feedback-an-den-schüler)
+* **Bugfixes:** Info-Meldungen verdecken die Toolbar nicht mehr (#2621); Ergebnisse der Vorschau beim Datensatzwechsel
+  (#2631); Fokusüberwachung bei geänderter Frage während eines Tests (#2633); MathQuill/TeX beim Speichern der Lösung
+  (#2632); Aktivitäten im Katalog über das ganze Jahr (#2628); Schülerbilder bei nicht begonnenen Aufgaben (#2623);
+  hochgeladene Bilder sind für Schüler sichtbar (#2625)
+
 ## Version 1.3 - 14.12.2026 (daily-1.3)
 * **Wsr-Plugin:** Dokumentation der Laplace-Variablen `sZges`, `sUR1`, `sIe`, `pUR1` und der Polynomlösung bei
   Vorausberechnung und Parser (#1516), siehe [Wsr](../../Plugins/Wsr/index.md#polynomlösung-bei-vorausberechnung-und-parser)

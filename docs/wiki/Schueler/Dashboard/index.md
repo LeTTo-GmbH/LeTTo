@@ -15,6 +15,9 @@ Hiermit wurde das Dashboard auf alle Aufgaben im Gegenstand AT1 eingeschänkt.
 In der Liste der **offenen Aktivitäten** sehen sie vor allem auch eine Prozentangabe, 
 wie weit Sie bei der Erledigung der Aufgabe bereits gekommen sind.
 
+Die Spalte **Start** zeigt, wann Sie die Aktivität begonnen haben, die Spalte **Abgabe** den Zeitpunkt, an dem die
+Aktivität automatisch beendet wird (Stoppzeit). Ist keine Stoppzeit gesetzt, bleibt die Spalte leer.
+
 Durch einen Klick auf eine der Aktivitäten im Dashboard werden Sie zu [dieser Aufgabe](../AktivitaetStart/index.md) geleitet 
 und können diese beginnen oder fortsetzen.
 

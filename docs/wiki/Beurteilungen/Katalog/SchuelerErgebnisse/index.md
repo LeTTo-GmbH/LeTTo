@@ -39,6 +39,11 @@ Die Leistungen werden nach Beurteilungsgruppen wie **Prüfungen** oder **Mitarbe
 
 In einer Schüleransicht kann statt **Berechnet** die Spalte **Teilbeurteilungen** gezeigt werden; dort werden die Teilresultate lesbar zusammengefasst.
 
+Einträge mit der Gewichtung 0 (Gew.1 oder Gew.2) werden **ausgegraut** mit dem Hinweis **zählt nicht** angezeigt – sie
+gehen nicht in die Summe ein. Im gemeinsamen Katalog werden alle Lehrer mit Einträgen gelistet; ein Lehrer ohne Eintrag
+mit Gewichtung größer 0 (oder mit der Gewichtung 0) ist ebenfalls ausgegraut, statt eines Prozentwerts steht „---“.
+Dasselbe gilt in der Ansicht der Beurteilungen für Schüler.
+
 ## Gruppensumme
 
 Unter jeder Gruppe werden zusammengefasste Werte angezeigt:

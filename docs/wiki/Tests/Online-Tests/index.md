@@ -112,6 +112,8 @@ Im Dialog ***Gruppierungseigenschaften*** (![img_3.png](img_3.png)) können Sie 
 wie die Gruppierung durchgeführt werden soll. Weiters sehen Sie, welche Aktivitäten zu einer Gruppe zusammengefasst sind.
 <br>![img_4.png](img_4.png)<br>
 Über die nebenstehende Auswahlliste können Sie eine Aktivität zur Gruppierung von Aktivitäten hinzufügen.
+Der erste Eintrag **Keine Gruppierung** (oder die Auswahl der Aktivität selbst) nimmt die Aktivität wieder aus ihrer
+Gruppe. Bleibt in der Gruppe nur eine Aktivität übrig, ist auch diese nicht mehr gruppiert.
 
 #### Feedback
 Dieser Auswahl ist im Moment noch nicht aktiviert!

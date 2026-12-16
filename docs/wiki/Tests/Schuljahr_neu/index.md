@@ -42,3 +42,28 @@ Alle Materialien, die dem Schüler bereitgestellt werden, sind unter dem Begriff
 * **Projekt**: Ein Projekt, bei dem die Schüler Daten am Server abgeben können.
 * **Dokumente**, die dem Schüler bereitgestellt werden.
 
+### Aktivitäten anlegen, kopieren, verschieben und löschen (Lehrer)
+
+In der eigenen Ansicht eines Gegenstandes bzw. Ordners hat jede Karte rechts oben den Knopf **+**:
+
+* **Neue Aktivität**, **Neuer Ordner**, **Link anlegen**, **Dokument hochladen** – an dieser Stelle (im Fach bzw. im
+  angezeigten Ordner)
+* unter einer Trennlinie **Aktivitätskopie …** – wie im Dialog [Aktivität bearbeiten](../../Bibliothek/Aktivitaeten/index.md)
+  der Bibliothek: eine Aktivität (auch aus anderen Schuljahren, Klassen oder Fächern) suchen, auswählen und kopieren;
+  die Kopie kommt ans Ende des Fachs bzw. des angezeigten Ordners
+
+**Verschieben per Drag & Drop:** Aktivitäten, Links, Dokumente und Ordner lassen sich mit der Maus ziehen.
+
+* Eine **blaue Linie** mit dem Namen der gezogenen Aktivität zeigt, wo sie eingefügt wird; die Aktivität selbst bleibt
+  blass an ihrer alten Stelle, die anderen Zeilen verschieben sich nicht.
+* Über der **Mitte eines Ordners** wird der Ordner orange umrandet („… in den Ordner … verschieben“) – die Aktivität
+  kommt dann in diesen Ordner. Im oberen bzw. unteren Viertel einer Ordnerzeile wird dagegen davor bzw. danach eingereiht.
+* Unten an der Liste erscheint beim Ziehen die Zone **Hier ablegen: ans Ende der Liste**. In einem Ordner gibt es
+  zusätzlich **in den übergeordneten Ordner** und **direkt ins Fach**.
+* Auch in ein anderes Fach desselben Lehrers (andere Karte der Seite) kann gezogen werden.
+* Nach dem Verschieben in einen anderen Ordner bzw. ein anderes Fach zeigt ein Hinweis den Knopf **Rückgängig** – damit
+  kommt die Aktivität wieder an ihre alte Stelle.
+
+**Löschen:** Der Papierkorb rechts in der Zeile löscht die Aktivität, den Link, das Dokument bzw. den Ordner (mit
+Inhalt) nach einer Rückfrage. Hat eine Online-Aktivität schon Versuche von Schülern, wird zusätzlich nachgefragt, ob die
+Versuche mitgelöscht werden sollen.
