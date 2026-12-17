@@ -50,7 +50,8 @@ Der Administrator der Schule kann für **Benutzer seiner Schule**
 * alle **SSO-Verknüpfungen lösen**, z. B. wenn der Benutzer sein Google-Konto verloren hat. Er bestätigt dann beim nächsten SSO-Login wieder
   einmal mit seinem LeTTo-Passwort.
 
-Beides geht in der **LeTTo-App** in der **Benutzerverwaltung**: Benutzer suchen und mit dem Bearbeiten-Symbol öffnen. Im Dialog des Benutzers steht
+Beides geht in der **LeTTo-App** in der **Benutzerverwaltung** im **Admin-Modus** (roter Knopf **Admin** links in der Fußleiste): Benutzer suchen
+und mit dem Bearbeiten-Symbol öffnen. Im Dialog des Benutzers steht
 die Karte **Anmeldung mit SSO und zweiter Faktor** mit den Knöpfen für die gewünschte Aktion. Die Karte zeigt Verknüpfungen, ob der Benutzer den zweiten Faktor verlangt und eingerichtet hat und ob die Anmeldung nur mit Passwort gesperrt
 oder freigegeben ist. Dahinter steht die Administrator-Schnittstelle des Login-Service (Token eines Administrators im Header `Authorization`):
 
@@ -76,7 +77,8 @@ deshalb im Setup-Service unter **Konfiguration → SSO-Anbieter → Allgemein** 
 * **Was gesperrt ist:** die Anmeldung mit LeTTo-Benutzername und Passwort auf allen Wegen (Login-Seite, App, LeTTo-Server, auch mit LDAP-Passwort).
   Die Anmeldung zeigt eine eigene Meldung und zählt nicht als Fehlversuch. Die Anmeldung über Google bzw. Microsoft mit Faktor bleibt möglich.
 * **Freigabe:** Für einen Notfall kann die Anmeldung nur mit Passwort für **1 bis 24 Stunden** erlaubt werden:
-  * der **Administrator der Schule** für alle Benutzer der Schule außer sich selbst,
+  * der **Administrator der Schule** für alle Benutzer der Schule außer sich selbst (im Admin-Modus der Benutzerverwaltung; ohne Admin-Modus
+    wie ein Lehrer nur für Schüler),
   * ein **Lehrer** für alle **Schüler** der Schule.
 
   Beide machen das in der **Benutzerverwaltung** der App: Benutzer suchen, mit dem Bearbeiten-Symbol öffnen, Karte **Anmeldung mit SSO und
@@ -84,7 +86,7 @@ deshalb im Setup-Service unter **Konfiguration → SSO-Anbieter → Allgemein** 
   freigeben** drücken, mit **Freigabe widerrufen** endet sie sofort. Nach Ablauf gilt die Sperre wieder von selbst.
 * **Protokoll:** Jede Freigabe und jeder Widerruf wird mit Zeitpunkt, Benutzer, Ende und wer sie erteilt hat (mit Rolle) gespeichert
   (Mongo, Sammlung `ssoreleaselog`) und im Log des Login-Service vermerkt. Der Administrator sieht das Protokoll seiner Schule in der App mit dem Knopf
-  **Protokoll der Freigaben** in der Benutzerverwaltung (neben **Neuer Benutzer**).
+  **Protokoll der Freigaben** in der Benutzerverwaltung (im Admin-Modus neben **Neuer Benutzer**).
 
 Die Schnittstelle für Lehrer (Token eines Lehrers im Header `Authorization`):
 
