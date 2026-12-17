@@ -91,6 +91,17 @@ Der Broker speichert je Google- bzw. Microsoft-Konto ein Konto mit der Kennung d
 liefert. Rollen, Schulen und Ergebnisse aus LeTTo kennt er nicht. Am Server wird wie bisher nur die Kennung und die bestätigte E-Mail-Adresse
 zur Verknüpfung gespeichert.
 
+**Speicherdauer:**
+
+* **Broker:** `sso-realm.py cleanup 30` löscht täglich (Cron auf `sso.letto.at`) Konten ohne aktive Sitzung, die älter als 30 Tage sind.
+  Das ist unbedenklich: Die Server kennen ein Konto nur über die Kennung bei Google bzw. Microsoft; bei der nächsten Anmeldung entsteht
+  es mit derselben Kennung neu, die Verknüpfungen bleiben gültig.
+* **Server:** Der Login-Service löscht 15 Minuten nach dem Start und danach alle 24 Stunden die SSO-Daten von Benutzern, die es in der
+  Schule nicht mehr gibt (Konto im lokalen Keycloak mit den zweiten Faktoren, Verknüpfungen, Einstellungen), und Einträge im Protokoll
+  der Freigaben, die älter als 365 Tage sind. Gelöscht wird nur, wenn der Data-Service den Benutzer ausdrücklich nicht kennt;
+  archivierte Benutzer behalten ihre Daten. Fehlen in einer Schule auf einmal mehr als die Hälfte der Benutzer mit SSO-Daten
+  (zB. nach einer falsch eingespielten Datenbank), wird diese Schule übersprungen und eine Warnung ins Log geschrieben.
+
 ## siehe auch
 
 * [Keycloak (SSO)](../index.md): Installation, Anmeldung über SSO, Variablen
