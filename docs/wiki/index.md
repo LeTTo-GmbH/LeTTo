@@ -67,6 +67,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Dockerinstallation Erstkonfiguration](Administration/DockerinstallationErstkonfiguration/index.md)
 * [Dokumente in der Frage bereitstellen](Fragen/DokumenteinderFragebereitstellen/index.md)
 * [Dsr](Plugins/Dsr/index.md)
+* [EasyPlot](Plugins/EasyPlot/index.md)
 * [Editor für den Angabetext](Fragen/EditorfürdenAngabetext/index.md)
 * [Eigene Domain einer Schule](Administration/Schul-Domain/index.md)
 * [Eigenes Lehrerpasswort ändern](Konfiguration/EigenesLehrerpasswortändern/index.md)
