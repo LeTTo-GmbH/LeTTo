@@ -34,6 +34,8 @@ bleibt gleich.
 * **Touch**: mit zwei Fingern zoomen und verschieben.
 * Knöpfe rechts unten (erscheinen, wenn die Maus über dem Bild ist): **+** vergrößern, **−** verkleinern, **Haus** zurück zur Startansicht.
 * Im Bodediagramm zoomen Betrag und Winkel gemeinsam.
+* **Eingaben bearbeiten**: Punkte und Linien mit der Maus verschieben, mit **Rechtsklick** oder **langem Drücken** (Touch)
+  löschen, mit **Strg+Z** oder dem Pfeil-Knopf links oben rückgängig machen (bis zu 50 Schritte).
 
 ## Zusätzliche Parameter
 Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
@@ -60,6 +62,31 @@ Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
 Eingaben (`input=point`, `points`, `line`, `lines`, `polyline`, `measure`, Multiple Choice ...) und die Beurteilung
 funktionieren wie bei [Plot](../Plot/index.md) bzw. [Plugin Input Mode](../PluginInputMode/index.md).
 Die eingegebenen Werte werden in den Einheiten der Achsen gespeichert und sind deshalb vom Zoom unabhängig.
+
+### Zusätzliche Eingabearten
+Die richtige Lösung steht im Lösungsfeld der Teilfrage. Die Toleranz der Teilfrage gilt relativ zum Achsenbereich
+(bzw. absolut in der Einheit der Achse). Komplexe Zahlen werden mit `%i` geschrieben.
+
+| Parameter | Eingabe | Lösung (Beispiel) | Beurteilung |
+|---|---|---|---|
+| `input=phasor` | Zeiger vom Ursprung: Spitze setzen | `[3+4*%i, 2-%i]` oder `[[3,4],[2,-1]]` | jeder Zeiger muss getroffen sein, Reihenfolge egal |
+| `input=phasorchain` | Zeigerkette: jeder Zeiger beginnt an der Spitze des vorigen, die Summe wird strichliert gezeigt | `[1V+2V*%i, 3V-1V*%i]` | Reihenfolge zählt |
+| `input=circle` | Kreise: Mittelpunkt setzen, Radius ziehen | `[[mx,my,r], ...]` | Mittelpunkt und Radius, Reihenfolge egal |
+| `input=interval` | Bereiche auf der waagrechten Achse: Anfang setzen, Ende ziehen | `[[2ms,5ms], ...]` | Grenzen, Reihenfolge egal |
+| `input=sketch` | Graph frei skizzieren; Übermalen ersetzt die Skizze im übermalten Bereich | `x^2-1` oder `y=x^2-1` | anteilig, siehe unten |
+| `input=bodeasym` | Asymptotenzug im Betragsdiagramm (`bode`): Knickpunkte setzen, Steigungen rasten auf Vielfache von 20 dB/Dekade ein und werden angezeigt | Matrix der Knickpunkte `[[1Hz,0],[159Hz,0],[100kHz,-56]]` (Pegel in dB) oder die Übertragungsfunktion `1/(1+s/1000)` | Knickfrequenzen, Steigungen und Pegel |
+| `score=streng` | | | nur volle oder keine Punkte |
+
+**Skizze:** Geprüft wird an 400 Stellen über den Bereich der waagrechten Achse, ob die Skizze im Toleranzschlauch um die
+richtige Funktion liegt (bei steilen Stellen zählt auch der waagrechte Abstand). Stellen, an denen die Funktion außerhalb
+des Bildes liegt, zählen nicht. Ab 90 % gibt es volle Punkte, unter 50 % keine, dazwischen linear anteilig.
+
+**Bode-Asymptoten:** Steht im Lösungsfeld eine gebrochen rationale Übertragungsfunktion G(s), wird der Asymptotenzug aus
+ihren Polen und Nullstellen berechnet (je ±20 dB/Dekade, konjugiert komplexe Paare ±40 dB/Dekade). Ist die Frequenzachse `f`,
+liegt der Knick bei f = ω/2π. Eine Matrix gibt die Knickpunkte direkt vor. Die Knickfrequenzen dürfen um die Toleranz
+(bezogen auf die Zahl der Dekaden der Achse, mindestens 0,02 Dekaden) abweichen, Steigungen um 5 dB/Dekade.
+
+Beispiel: `G(s):1/(1+s*R*C);bode;f:1Hz,100kHz;input=bodeasym` mit der Lösung `1/(1+s*R*C)`.
 
 ## Technischer Hintergrund
 * Der Server entfernt aus allen Definitionen die Einheiten und überträgt ein einheitenfreies Modell (Formeln als
