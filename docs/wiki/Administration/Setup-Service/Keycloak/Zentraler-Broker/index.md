@@ -5,8 +5,8 @@ Statt dass jede Schule eine eigene App anlegt ([Registrierungsdaten](../Registri
 **zentralen SSO-Broker** der LeTTo GmbH anmelden: Nur `sso.letto.at` ist bei Google und Microsoft registriert, die Server melden sich dort
 mit einem eigenen Zugang an.
 
-> **Stand:** Version 1.3, in Entwicklung. Der Broker-Modus ist im Setup-Service umgesetzt und lokal getestet. Der Broker auf `sso.letto.at`
-> ist noch nicht eingerichtet, Freigabe-Codes gibt es deshalb noch nicht.
+> **Stand:** Version 1.3, in Entwicklung. Der Broker-Modus ist im Setup-Service umgesetzt und lokal getestet. Auf `sso.letto.at` ist der
+> Realm `letto` des Brokers eingerichtet (17.12.2026); Google und Microsoft sind dort noch nicht angebunden, Freigabe-Codes gibt es deshalb noch nicht.
 
 ## Ablauf
 
