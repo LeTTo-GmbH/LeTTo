@@ -94,8 +94,8 @@ Mit `anim=name:von,bis,...` wird ein Animationsparameter definiert, höchstens 5
 Zeichenelementen eine Variable (er wird nicht als Datensatz angelegt). Unter dem Bild erscheint je Parameter ein
 Schieberegler mit Wertanzeige und eigenem Abspielknopf; alle Regler kann der Schüler bedienen. Am Anfang steht die
 Animation beim Startwert. Druck, PDF und Vorschaubilder zeigen das Bild beim Bildwert.
-Namen mathematischer Konstanten wie `e` (eulersche Zahl) oder `pi` sind als Parameter nicht möglich, weil sie in den
-Formeln als Zahl eingesetzt werden; der Konfigurationsdialog meldet das.
+Auch Namen mathematischer Konstanten wie `e`, `pi` oder `g` sind als Parameter möglich; sie gelten dann in allen
+Formeln des Bildes als Parameter und nicht mehr als Konstante.
 
 | Angabe | Beschreibung | Standard |
 |---|---|---|
