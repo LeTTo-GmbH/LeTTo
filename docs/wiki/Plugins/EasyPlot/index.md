@@ -75,6 +75,7 @@ Die richtige Lösung steht im Lösungsfeld der Teilfrage. Die Toleranz der Teilf
 | `input=interval` | Bereiche auf der waagrechten Achse: Anfang setzen, Ende ziehen | `[[2ms,5ms], ...]` | Grenzen, Reihenfolge egal |
 | `input=sketch` | Graph frei skizzieren; Übermalen ersetzt die Skizze im übermalten Bereich | `x^2-1` oder `y=x^2-1` | anteilig, siehe unten |
 | `input=bodeasym` | Asymptotenzug im Betragsdiagramm (`bode`): Knickpunkte setzen, Steigungen rasten auf Vielfache von 20 dB/Dekade ein und werden angezeigt | Matrix der Knickpunkte `[[1Hz,0],[159Hz,0],[100kHz,-56]]` (Pegel in dB) oder die Übertragungsfunktion `1/(1+s/1000)` | Knickfrequenzen, Steigungen und Pegel |
+| `input=anim` | Schieberegler einstellen (siehe [Animation](#animation)) | ein Wert `1.5`, bei mehreren Reglern ein Vektor `[5ms, 1.5]` in der Reihenfolge der Regler | alle Werte innerhalb der Toleranz (relativ zum Bereich des Reglers) |
 | `score=streng` | | | nur volle oder keine Punkte |
 
 **Skizze:** Geprüft wird an 400 Stellen über den Bereich der waagrechten Achse, ob die Skizze im Toleranzschlauch um die
@@ -87,6 +88,34 @@ liegt der Knick bei f = ω/2π. Eine Matrix gibt die Knickpunkte direkt vor. Die
 (bezogen auf die Zahl der Dekaden der Achse, mindestens 0,02 Dekaden) abweichen, Steigungen um 5 dB/Dekade.
 
 Beispiel: `G(s):1/(1+s*R*C);bode;f:1Hz,100kHz;input=bodeasym` mit der Lösung `1/(1+s*R*C)`.
+
+## Animation
+Mit `anim=name:von,bis,...` wird ein Animationsparameter definiert, höchstens 5 je Bild. Der Name ist in Funktionen und
+Zeichenelementen eine Variable (er wird nicht als Datensatz angelegt). Unter dem Bild erscheint je Parameter ein
+Schieberegler mit Wertanzeige und eigenem Abspielknopf; alle Regler kann der Schüler bedienen. Am Anfang steht die
+Animation beim Startwert. Druck, PDF und Vorschaubilder zeigen das Bild beim Bildwert.
+
+| Angabe | Beschreibung | Standard |
+|---|---|---|
+| `von,bis` | Bereich des Reglers, mit Einheit (angezeigt wird die Einheit von `bis`) | – |
+| `dauer=` | Abspieldauer von Anfang bis Ende | `4s` |
+| `schritt=` | Raster des Reglers | stufenlos |
+| `start=` | Startwert im Browser | `von` |
+| `bild=` | Wert für Druck und PDF | `start` |
+| `modus=` | `loop` (von vorne), `pendel` (hin und her), `einmal` | `loop` |
+| `text=` | Beschriftung des Reglers | Name |
+| `eingabe` | Regler gehört bei `input=anim` zur Eingabe (ohne Markierung zählen alle Regler) | – |
+
+Beispiele:
+
+| Darstellung | Definition |
+|---|---|
+| Punkt läuft auf der Sinuskurve | `u(t):U*sin(w*t);t:0s,40ms;u:-400V,400V;anim=tau:0s,40ms,dauer=6s,text=t;point(tau,U*sin(w*tau),color=red);line(tau,-400V,tau,400V,color=red)` |
+| Rotierender Zeiger mit veränderlicher Länge | `x:-2,2;y:-2,2;xy;anim=phi:0,2*pi,text=φ;anim=r:0.5,1.5,start=1,modus=pendel;circle(0,0,r);arrow(0,0,r*cos(phi),r*sin(phi))` |
+| Parameter einstellen lassen | `f(x):a*x^2;x:-3,3;y:-5,5;anim=a:-2,2,schritt=0.1,start=-1;input=anim` mit der Lösung `1` |
+
+Formeln, die der Browser nicht berechnen kann (z. B. Maxima-Funktionen), werden
+beim Bildwert abgetastet und bewegen sich nicht; der Konfigurationsdialog zeigt dazu eine Warnung.
 
 ## Technischer Hintergrund
 * Der Server entfernt aus allen Definitionen die Einheiten und überträgt ein einheitenfreies Modell (Formeln als
