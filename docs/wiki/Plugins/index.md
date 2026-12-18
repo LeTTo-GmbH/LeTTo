@@ -15,6 +15,7 @@
   * [DigiGraph](DigiGraph/index.md): zeichnet digitale Signale in ein virtuelles Oszilloskop 
   * [Plot](Plot/index.md): zeichnet Funktionsgraphen  - siehe [Video](https://youtu.be/s0ju5sV31yU)
   * [EasyPlot](EasyPlot/index.md): zeichnet Funktionsgraphen wie Plot, aber im Browser - zoomen und verschieben möglich
+  * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
   * [Freihand](Freihand/index.md): Stellt für den Schüler ein Zeichenfenster zur Verfügung, in dem der Schüler Freihand zeichnen kann
   * [MultiMeter](MultiMeter/index.md): einfache Multimeter für die Anzeige von elektrischen Größen und interaktive Schülereingaben  - siehe [Video](https://youtu.be/FYuSCteWRQc)
 * Sobald ein Plugin definiert ist, kann über die rechte Maustaste im Fragetext-Editor auf die verfügbaren Plugin-Textmodule zugegriffen werden.

@@ -208,6 +208,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Update rev66xx](Administration/Updaterev66xx/index.md)
 * [Update rev70xx](Administration/Updaterev70xx/index.md)
 * [User-Konfiguration](Konfiguration/User-Konfiguration-alt/index.md)
+* [Vect](Plugins/Vect/index.md)
 * [Verzeichnisse und Docker-Volumes](Administration/Docker/VerzeichnisseundDocker-Volumes/index.md)
 * [Wsr](Plugins/Wsr/index.md)
 * [Zahlendarstellung](Berechnungen/Zahlendarstellung/index.md)
