@@ -42,6 +42,10 @@ Direkt unter `docs/wiki` liegen nur die Bereiche, jede Seite gehört in einen Be
   eintragen (alte Adresse ohne `/` am Ende → neue Adresse). Die Doku wird aus Programmen direkt verlinkt
   (F1-Hilfe `help_*.properties` in letto-main, App, Plugins, Installations-Skripte), alte Links müssen weiter funktionieren.
 
+## Rechtstexte `docs/recht`
+
+Datenschutzerklärung und weitere Rechtstexte der LeTTo-Plattform liegen unter `docs/recht/` (außerhalb des Wikis, https://doc.letto.at/recht/). Die Adressen sind fest – sie werden aus Entra/Google (App-Branding), der App und von letto.at verlinkt, nicht umbenennen. Die App zeigt eigene Kopien (`letto-app/ionic-app/src/assets/rechtliches/*.html`, auch en/es/fr/hu): bei inhaltlichen Änderungen dort nachziehen und überall das Datum „Stand“ anpassen. Änderungen erst nach Freigabe durch Werner pushen.
+
 ## Suchindex `docs/search.json` muss immer gültiges JSON sein
 
 Die Suche in der Titelleiste lädt `search.json`. Ist die Datei kein gültiges JSON, liefert die Suche für **die gesamte Doku** keine Treffer mehr.

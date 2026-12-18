@@ -9,4 +9,4 @@
 | Formate | [LTO-Dateiformat](lto/index.md)          |                                                               |                                                             |
 | Betrieb | [Login](howto/login/index.md)            |                                                               |                                                             |
 
-[LeTTo GmbH](https://letto.at/) - [Impressum](https://letto.at/wordpress/index.php/impressum/)
+[LeTTo GmbH](https://letto.at/) - [Impressum](https://letto.at/wordpress/index.php/impressum/) - [Datenschutz und Rechtliches](recht/index.md)
