@@ -11,8 +11,8 @@ Vect baut auf [EasyPlot](../EasyPlot/index.md) auf und wird genauso konfiguriert
 (Linien, Rechtecke, Polygone, Kreise, Ellipsen, Texte ...), Funktionen, Animation mit Schiebereglern und `zoom=`
 gelten unverändert. Das Koordinatensystem ist immer kartesisch (`xy`) und standardmäßig im Maßstab 1:1.
 
-> **Ausbaustufen:** Diese Seite beschreibt Koordinatensystem, Zeichenelemente, Vektoren und Vektorfelder.
-> Die Eingabe von Vektoren durch Schüler mit Bewertung folgt.
+> **Ausbaustufen:** Diese Seite beschreibt Koordinatensystem, Zeichenelemente, Vektoren, Vektorfelder und die
+> Eingabe von Vektoren durch Schüler mit Bewertung. Animierte Teilchen im Feld und der Ausdruck der Schülereingabe folgen.
 
 ## Vektoren
 | Befehl | Beschreibung | Beispiel |
@@ -63,7 +63,7 @@ sichtbaren Ausschnitt neu, auch beim Zoomen, Verschieben und bei der Animation.
 | `uniform(E,Ex,Ey)` | homogenes Feld | `uniform(E,200'V/m',0'V/m')` |
 | `field(E,[Fx,Fy])` | Formel in den Achsenvariablen x und y, auch `field(E,Fx,Fy)` | `field(F,[-y,x])` |
 | `potential(E,φ)` | Feld aus einem Potential, E = −grad φ | `potential(V,x^2-y^2)` |
-| `fvec(E,x,y)` | Feldvektor des Feldes E im Punkt x/y, im Maßstab des Feldes; mit `tip` an der Pfeilspitze | `fvec(E,0cm,2cm,tex="ec E")` |
+| `fvec(E,x,y)` | Feldvektor des Feldes E im Punkt x/y, im Maßstab des Feldes; mit `tip` an der Pfeilspitze | `fvec(E,0cm,2cm,tex="\vec E")` |
 | `odot(x,y)`, `otimes(x,y)` | Symbol ⊙ (aus der Ebene heraus) bzw. ⊗ (in die Ebene hinein) | `odot(1cm,1cm)` |
 
 Ist die Stärke (q, I, p ...) **ohne Einheit** angegeben, rechnet Vect mit ε₀ = μ₀ = 1 (z. B. für Felder ohne
@@ -81,8 +81,56 @@ Die Angaben stehen bei einem beliebigen Baustein des Feldes:
 | `equicolor=farbe` | eigene Farbe der Äquipotentiallinien | `equicolor=gray` |
 | `grid=n` | Pfeilraster mit n Pfeilen in waagrechter Richtung, Länge nach dem Betrag im Maßstab des Feldes (siehe Maßstab oben) | `grid=10` |
 | `fixed` | Pfeilraster mit gleich langen Pfeilen, der Betrag zeigt sich in der Farbstärke | `grid=10,fixed` |
-| `color=`, `tex=`, `text=` | Farbe und Name des Feldes in der Legende | `color=blue,tex="ec B"` |
+| `color=`, `tex=`, `text=` | Farbe und Name des Feldes in der Legende | `color=blue,tex="\vec B"` |
 | `marker=off` | keine Symbole für Ladungen, Ströme, Quellen und Wirbel | `marker=off` |
+
+## Eingabe von Vektoren
+Mit `ivec` bzw. `ivecp` legt der Lehrer fest, welche Vektoren der Schüler einzeichnen muss. Die Eingabeart
+`input=vect` wird dabei automatisch gesetzt.
+
+<img src="beispiel-eingabe.png" width="380" alt="Eingabe von Kräften mit Kästchen links neben dem Bild">
+
+* Links neben dem Bild steht für jeden Vektor ein **Kästchen** mit Name, Farbe, Wert und Einheit (bei wenig Platz
+  über dem Bild). Ein Klick wählt den Vektor.
+* Der Schüler **zieht** den Vektor im Bild vom Fuß zur Spitze. Fuß, Spitze und der ganze Pfeil lassen sich danach
+  verschieben; Rechtsklick (Touch: lange drücken) löscht, Strg+Z macht rückgängig.
+* Unter den Kästchen stehen die **Felder** des gewählten Vektors: Ort, Betrag und Winkel (Grad, mathematisch positiv ab
+  der x-Achse), umschaltbar auf die Komponenten x/y. Eingetippte Werte gelten sofort; der Betrag muss nicht
+  maßstäblich ins Bild passen.
+* **Einrasten** (abschaltbar) rundet beim Ziehen den Winkel auf 1°, den Betrag auf ein Zehntel Kästchen und den
+  Ort auf ein Fünftel der Achsenteilung.
+
+Die **Lösung** steht nur in der Plugin-Konfiguration (Zahlen mit Einheit oder Variablen aus dem Datensatz bzw. der
+Berechnung) und wird nicht an den Browser geschickt. Das Lösungsfeld der Teilfrage wird für Vect nicht verwendet.
+
+| Befehl/Parameter | Bedeutung | Beispiel |
+|---|---|---|
+| `ivec(F,x0,y0,vx,vy)` | Vektor F mit Angriffspunkt x0/y0 und den Komponenten vx/vy (auch `ivec(F,[x0,y0],[vx,vy])`) | `ivec(FA,0.5m,0m,0N,FA)` |
+| `ivec(F,vx,vy)` | ohne Angriffspunkt: der Ort zählt nicht | `ivec(v,3'm/s',4'm/s')` |
+| `ivecp(F,x0,y0,betrag,winkel)` | Lösung mit Betrag und Winkel (ohne Einheit in Grad, mit Einheit wie angegeben) | `ivecp(G,2m,1m,G,-90,tip)` |
+| `pos=` | Prüfung des Ortes: `exact` Angriffspunkt (Standard), `line` auf der Wirkungslinie, `any` egal, `fixed` vorgegeben (der Schüler zeichnet nur Betrag und Richtung) | `pos=line` |
+| `tip` | der Angriffspunkt liegt an der Pfeilspitze | `tip` |
+| `color=`, `tex=`, `text=`, `unit=` | Farbe, Name und Einheit im Kästchen (Standard: Einheit der Lösung) | `tex="\vec F_A",unit=kN` |
+| `w=` | Gewicht des Vektors in der Gesamtwertung (Standard 1) | `w=2` |
+| `wpos=`, `wang=`, `wbet=` | Gewichte von Ort, Richtung und Betrag (je Standard 1) | `wpos=0.5` |
+| `tolpos=` | Toleranz des Ortes: mit Einheit oder in % der kleineren Bildseite | `tolpos=5cm` |
+| `tolang=` | Toleranz der Richtung in Grad | `tolang=5` |
+| `tolbet=` | Toleranz des Betrags: mit Einheit oder in % | `tolbet=2%` |
+| `group=` | Vektoren derselben Gruppe dürfen in beliebiger Reihenfolge eingezeichnet werden | `group=a` |
+| `alt=[...]` | weitere gleichwertige Lösung, auch mehrmals; es zählt die beste | `alt=[0m,0m,-1N,0N]` |
+| `score=streng` | nur volle oder keine Punkte | `score=streng` |
+
+### Bewertung
+Jeder Vektor bekommt Teilpunkte für **Ort**, **Richtung** und **Betrag** nach ihren Gewichten; bei `pos=any` und
+`pos=fixed` zählen nur Richtung und Betrag. Die gewichtete Summe aller Vektoren ist der Anteil an den Punkten des
+Fragefelds. Nicht eingezeichnete Vektoren zählen 0.
+
+Ohne eigene Angaben gelten die Toleranzen der Frage: bei relativer Toleranz t der Betrag auf t genau, die
+Richtung auf t·180° (mindestens 1°) und der Ort auf t mal die kleinere Bildseite; bei absoluter Toleranz der Betrag
+absolut, die Richtung auf 2° und der Ort auf 1 % der Bildseite.
+
+Ohne `vscale=` wird der Maßstab der Vektoren aus der Größenordnung der Lösung gewählt. Soll die Legende keinen
+Hinweis auf die Lösung geben, wird der Maßstab mit `vscale=` vorgegeben.
 
 ## Bedienung
 * **Mausrad**: zoomen, **Ziehen**: verschieben, **Touch**: mit zwei Fingern zoomen und verschieben.
@@ -90,6 +138,17 @@ Die Angaben stehen bei einem beliebigen Baustein des Feldes:
   Koordinatensystem. Das Haus führt zur Startansicht zurück (auch für den Maßstab der Vektoren).
 
 ## Beispiele
+Auflagerkräfte eines Balkens einzeichnen (G, FA und FB aus der Berechnung):
+```
+x:-1m,6m;y:-2m,4m;rect(0.5m,0m,4.5m,0.5m,fillcolor=#f0d8a0);vec(2.5m,0.5m,0N,-G,tex="\vec G",tip,color=black);
+ivec(FA,1m,0m,0N,FA,tip,tex="\vec F_A");ivec(FB,4m,0m,0N,FB,tip,tex="\vec F_B",color=blue)
+```
+
+Feldvektor in einem vorgegebenen Punkt einzeichnen (nur Betrag und Richtung werden bewertet):
+```
+x:-6cm,6cm;y:-4cm,4cm;charge(E,-2cm,0cm,Q,lines=12);charge(E,2cm,0cm,-Q);ivecp(E1,0cm,2cm,E1,0,pos=fixed,text=E)
+```
+
 Kräfte an einem Balken (G, FA, FB und F aus der Berechnung, z. B. G=2kN):
 ```
 x:-1m,6m;y:-2m,4m;rect(0.5m,0m,4.5m,0.5m,fillcolor=lightgray);
