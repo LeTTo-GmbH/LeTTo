@@ -29,6 +29,17 @@ im bisherigen Main über das Schlüssel-Symbol in der Werkzeugleiste, Seite „A
 **Ausschalten:** im Profil **Zweiten Faktor nicht mehr verlangen**. Der eingerichtete Faktor bleibt gespeichert, bei erneutem Einschalten muss er
 nicht noch einmal eingerichtet werden.
 
+### Google- und Microsoft-Konto gemeinsam
+
+Der zweite Faktor gilt für den LeTTo-Benutzer, nicht für ein einzelnes Anbieter-Konto. Wer schon ein SSO-Konto mit Faktor hat und ein weiteres
+verknüpft (z. B. Microsoft zusätzlich zu Google), meldet sich danach mit beiden Konten mit **demselben** Code an. Beim Verknüpfen führt der
+Login-Service dafür die beiden Konten im Keycloak des Servers zusammen. Das gilt auch für Konten, die vor dieser Änderung getrennt verknüpft wurden:
+Sie werden bei der nächsten Anmeldung mit dem Konto ohne eigenen Faktor zusammengeführt. Getrennt bleiben ein hinzukommendes Konto, das schon
+einen eigenen Faktor hat (der ginge sonst verloren), und zwei Konten desselben Anbieters (z. B. zwei Google-Konten).
+
+Auch die erste Anmeldung mit einem neuen SSO-Konto, bei der man sich einmal mit dem LeTTo-Passwort ausweist, verlangt danach den zweiten Faktor,
+wenn er eingeschaltet ist.
+
 ### Handy verloren oder Code geht nicht
 
 * Wiederherstellungscodes gibt es in dieser Version noch nicht. Wenden Sie sich an den **Administrator Ihrer Schule**, er setzt den zweiten Faktor zurück
