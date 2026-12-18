@@ -82,7 +82,9 @@ Der Broker nimmt nur Rücksprungadressen an, die der Server bei der Registrierun
 trägt der Betreiber in der `.env` von `letto-zentral` ein (`SSO_GOOGLE_*`, `SSO_MICROSOFT_*`).
 
 Für den MFA-Nachweis von Microsoft fordert die Microsoft-App des Brokers den optionalen Anspruch `amr` im ID-Token an (Entra ID →
-App-Registrierungen → Manifest, `optionalClaims.idToken`). `ensure` legt dazu am Anbieter `microsoft` den Mapper `upstream-amr` an, der
+App-Registrierungen → Manifest, unter `optionalClaims.idToken` einen Eintrag mit `"name": "amr"` ergänzen). Die Auswahlliste unter
+*Tokenkonfiguration* bietet `amr` nicht an, danach steht er dort mit einem Warndreieck – das ist in Ordnung, Microsoft liefert ihn trotzdem
+(`["pwd","mfa"]` nach einer MFA). `ensure` legt dazu am Anbieter `microsoft` den Mapper `upstream-amr` an, der
 dem Broker-Konto bei jeder Anmeldung die Rolle `letto-upstream.mfa` gibt oder entzieht. Der Standard-Scope `letto-upstream-amr` gibt sie
 als Claim `upstream_amr` = `mfa` an alle Server weiter. Der Client `letto-upstream` trägt nur diese Rolle und dient nicht zur Anmeldung.
 
