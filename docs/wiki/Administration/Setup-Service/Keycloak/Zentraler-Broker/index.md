@@ -6,7 +6,8 @@ Statt dass jede Schule eine eigene App anlegt ([Registrierungsdaten](../Registri
 mit einem eigenen Zugang an.
 
 > **Stand:** Version 1.3, in Entwicklung. Der Broker-Modus ist im Setup-Service umgesetzt und lokal getestet. Auf `sso.letto.at` ist der
-> Realm `letto` des Brokers eingerichtet (17.12.2026), Google angebunden (17.12.2026, Google-Cloud-Projekt „LeTTo SSO“ der LeTTo GmbH, in Produktion); Microsoft ist noch nicht angebunden.
+> Realm `letto` des Brokers eingerichtet (17.12.2026), Google angebunden (17.12.2026, Google-Cloud-Projekt „LeTTo SSO“ der LeTTo GmbH, in Produktion) und Microsoft angebunden (18.12.2026, App „LeTTo“ im Entra-Mandanten `lettogmbh.onmicrosoft.com` der LeTTo GmbH,
+> mehrinstanzenfähig, nur Arbeits- und Schulkonten).
 
 ## Ablauf
 
@@ -25,6 +26,10 @@ Browser ─► Login-Service ─► Keycloak des Servers (letto-keycloak) ─►
   Bestätigung mit dem LeTTo-Passwort.
 * **Abmelden:** Wer sich in LeTTo abmeldet, wird im Keycloak des Servers abgemeldet. Dieser meldet die Sitzung auch beim Broker ab, der nächste
   SSO-Login verlangt also wieder die Anmeldung beim Anbieter.
+* **Microsoft-Schulen brauchen einmal die Zustimmung ihres Administrators.** Microsoft lässt Benutzer einer fremden Organisation einer
+  App ohne verifizierten Herausgeber nicht selbst zustimmen; bei der ersten Anmeldung erscheint dann „Administratorgenehmigung erforderlich“.
+  Der IT-Administrator der Schule stimmt einmal für die ganze Schule zu, indem er als Administrator seines Microsoft-Mandanten diese Adresse öffnet:
+  `https://login.microsoftonline.com/organizations/adminconsent?client_id=97254a09-a010-4478-be98-6ba979bd44c9`
 
 ## Einrichtung am Server
 
