@@ -30,6 +30,8 @@ Browser ─► Login-Service ─► Keycloak des Servers (letto-keycloak) ─►
   App ohne verifizierten Herausgeber nicht selbst zustimmen; bei der ersten Anmeldung erscheint dann „Administratorgenehmigung erforderlich“.
   Der IT-Administrator der Schule stimmt einmal für die ganze Schule zu, indem er als Administrator seines Microsoft-Mandanten diese Adresse öffnet:
   `https://login.microsoftonline.com/organizations/adminconsent?client_id=97254a09-a010-4478-be98-6ba979bd44c9`
+* **Mehrstufige Anmeldung bei Microsoft:** Weist Microsoft eine erfolgte MFA aus, gibt der Broker das an den Server weiter, und LeTTo fragt
+  den eigenen Code nicht noch einmal ab (siehe [Zweiter Faktor](../Zweiter-Faktor/index.md#mehrstufige-anmeldung-bei-microsoft)).
 
 ## Einrichtung am Server
 
@@ -78,6 +80,11 @@ Der Broker ist ein Keycloak im Projekt `letto-zentral` auf `sso.letto.at`. Realm
 
 Der Broker nimmt nur Rücksprungadressen an, die der Server bei der Registrierung angegeben hat. Die Google- und Microsoft-Apps des Brokers
 trägt der Betreiber in der `.env` von `letto-zentral` ein (`SSO_GOOGLE_*`, `SSO_MICROSOFT_*`).
+
+Für den MFA-Nachweis von Microsoft fordert die Microsoft-App des Brokers den optionalen Anspruch `amr` im ID-Token an (Entra ID →
+App-Registrierungen → Manifest, `optionalClaims.idToken`). `ensure` legt dazu am Anbieter `microsoft` den Mapper `upstream-amr` an, der
+dem Broker-Konto bei jeder Anmeldung die Rolle `letto-upstream.mfa` gibt oder entzieht. Der Standard-Scope `letto-upstream-amr` gibt sie
+als Claim `upstream_amr` = `mfa` an alle Server weiter. Der Client `letto-upstream` trägt nur diese Rolle und dient nicht zur Anmeldung.
 
 ## Variablen in der .env des Servers
 

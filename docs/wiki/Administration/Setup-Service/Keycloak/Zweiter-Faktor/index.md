@@ -40,6 +40,17 @@ einen eigenen Faktor hat (der ginge sonst verloren), und zwei Konten desselben A
 Auch die erste Anmeldung mit einem neuen SSO-Konto, bei der man sich einmal mit dem LeTTo-Passwort ausweist, verlangt danach den zweiten Faktor,
 wenn er eingeschaltet ist.
 
+### Mehrstufige Anmeldung bei Microsoft
+
+Viele Schulen verlangen bei Microsoft selbst schon eine mehrstufige Anmeldung (MFA, z. B. mit der Microsoft Authenticator-App). Wer sich so
+angemeldet hat, wird von LeTTo nicht noch einmal nach dem Code gefragt. Ob Microsoft eine MFA verlangt, stellt der Microsoft-Administrator der
+Schule ein, nicht LeTTo. Ohne MFA bei Microsoft fragt LeTTo wie gewohnt den eigenen Code ab.
+
+Das gilt nur bei der Anmeldung über den [zentralen SSO-Broker](../Zentraler-Broker/index.md): Er reicht den Nachweis von Microsoft an den Server
+weiter. Der globale Administrator kann es im Setup-Service abschalten (Konfiguration → SSO-Anbieter, „Microsoft-MFA als zweiten Faktor
+anrechnen“, `SSO_UPSTREAM_MFA`). Dann verlangt LeTTo nach jeder Microsoft-Anmeldung den eigenen Code. Für die
+[Passwort-Sperre](#passwort-login-sperren-und-freigeben) zählt nur ein in LeTTo eingerichteter Faktor.
+
 ### Handy verloren oder Code geht nicht
 
 * Wiederherstellungscodes gibt es in dieser Version noch nicht. Wenden Sie sich an den **Administrator Ihrer Schule**, er setzt den zweiten Faktor zurück
@@ -131,6 +142,9 @@ Realm `letto` → Users → Benutzer wählen → Credentials → den Eintrag „
   weil der Anbieter-Login immer vorausgeht.
 * Meldet sich ein Benutzer über SSO mit bestätigter Stufe 2 an, vermerkt der Login-Service das bei ihm („Faktor eingerichtet“). Danach greift die
   Passwort-Sperre ohne Rückfrage bei Keycloak, sie wirkt also auch, wenn Keycloak gerade nicht läuft. Das Zurücksetzen des Faktors löscht den Vermerk.
+* **MFA bei Microsoft:** Microsoft weist eine erfolgte MFA im Claim `amr` aus (optionaler Anspruch der App des Brokers). Der Broker gibt den
+  Nachweis als Claim `upstream_amr` = `mfa` an den Keycloak des Servers weiter, dort gilt er nur für die eine Sitzung (Sitzungsnotiz). Der
+  Login-Service wertet ihn als Stufe 2, wenn `SSO_UPSTREAM_MFA` ein ist. Die Mapper legt das Setup-Service beim Speichern der SSO-Anbieter an.
 * Die Einstellung je Benutzer (Faktor verlangt, Faktor eingerichtet, Freigabe) liegt im Login-Service (Mongo, Sammlung `ssousersettings`), die Faktoren selbst in Keycloak.
   Sie sind im MySQL-Backup (Datenbank `keycloak`) enthalten.
 

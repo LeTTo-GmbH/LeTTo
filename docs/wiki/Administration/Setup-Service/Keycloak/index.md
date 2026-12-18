@@ -93,7 +93,7 @@ Login-Service neu, damit er Adresse und Client-Geheimnis übernimmt.
 
 ## SSO und zweiten Faktor zentral ein- und ausschalten
 
-Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt **Allgemein** drei Schalter für den ganzen Server:
+Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt **Allgemein** vier Schalter für den ganzen Server:
 
 * **Anmeldung über SSO eingeschaltet:** Ist er aus, zeigt die Login-Seite nichts von SSO, die Anmeldung über SSO wird abgelehnt und das Profil bietet
   keine Verknüpfungen an. Verknüpfungen und Einstellungen der Benutzer bleiben gespeichert und gelten wieder, sobald SSO eingeschaltet wird.
@@ -102,6 +102,9 @@ Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt *
 * **Passwort-Login mit zweitem Faktor sperren:** Ist er ein, melden sich Benutzer, die den zweiten Faktor verlangen und schon eingerichtet haben,
   nicht mehr nur mit Passwort an, sondern über Google bzw. Microsoft. Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen
   Lehrer (siehe [Zweiter Faktor](Zweiter-Faktor/index.md#passwort-login-sperren-und-freigeben)). Er gilt nur, wenn der zweite Faktor eingeschaltet ist.
+* **Microsoft-MFA als zweiten Faktor anrechnen:** Ist er ein, fragt LeTTo nach einer Microsoft-Anmeldung mit mehrstufiger Authentifizierung
+  (wie vom Microsoft-Administrator der Schule eingestellt) nicht noch einmal nach dem LeTTo-Code. Das geht nur über den
+  [zentralen SSO-Broker](Zentraler-Broker/index.md), siehe [Zweiter Faktor](Zweiter-Faktor/index.md#mehrstufige-anmeldung-bei-microsoft). Ab Werk ein.
 
 Beim Speichern wird der Login-Service neu gestartet. Die ersten beiden Schalter sind ab Werk eingeschaltet (`SSO_ENABLED`, `SSO_MFA_ENABLED` in
 der `.env`), die Passwort-Sperre ist ab Werk aus (`SSO_PASSWORD_LOCK`), bis auch die Anmeldung mit Passwort einen zweiten Faktor anbietet.
@@ -159,6 +162,7 @@ für die Zuordnung verwendet.
 | `SSO_ENABLED` | `false` schaltet SSO für alle Benutzer aus: Login-Seite, Profil und Apps zeigen nichts davon (Standard `true`; Setup-Seite SSO-Anbieter, Abschnitt Allgemein) |
 | `SSO_MFA_ENABLED` | `false` schaltet den zweiten Faktor für alle Benutzer aus (Standard `true`) |
 | `SSO_PASSWORD_LOCK` | `true` sperrt den Login nur mit Passwort für Benutzer mit eingerichtetem zweiten Faktor, außer bei befristeter Freigabe (Standard `false`) |
+| `SSO_UPSTREAM_MFA` | `true` = eine mehrstufige Anmeldung bei Microsoft (über den zentralen Broker) gilt als zweiter Faktor (Standard `true`) |
 | `SSO_MODE` | `local` = eigene Apps bei Google und Microsoft (Standard), `broker` = über den [zentralen SSO-Broker](Zentraler-Broker/index.md) |
 | `SSO_BROKER_URL`, `SSO_BROKER_CLIENT_ID`, `SSO_BROKER_CLIENT_SECRET`, `SSO_BROKER_REGISTRATION_URI`, `SSO_BROKER_REGISTRATION_TOKEN` | Adresse und Zugang am Broker, setzt das Setup-Service bei der Registrierung |
 | `LOGIN_REDIRECT_APP` | `false` = nach dem Login zum LeTTo-Server der Schule statt zur App (Standard `true`) |
