@@ -78,7 +78,16 @@ Der Broker ist ein Keycloak im Projekt `letto-zentral` auf `sso.letto.at`. Realm
 | `scripts/sso-realm.py clients` | angebundene Server anzeigen |
 | `scripts/sso-realm.py remove CLIENT_ID` | Anbindung eines Servers entfernen; er kann sich danach nicht mehr über den Broker anmelden |
 
-Der Broker nimmt nur Rücksprungadressen an, die der Server bei der Registrierung angegeben hat. Die Google- und Microsoft-Apps des Brokers
+Der Broker nimmt nur Rücksprungadressen an, die der Server bei der Registrierung angegeben hat; ein Server kann keine Anmeldung über die
+Adresse eines anderen Servers abschließen. Welche Adressen ein Server bei der Registrierung angibt, prüft der Broker nicht – der Schutz ist
+der Freigabe-Code: ihn nur für den Server erzeugen und weitergeben, für den er gedacht ist. Ein registrierter Server erhält am Broker keine
+Admin-Rechte und kann die Einträge anderer Server weder lesen noch ändern.
+
+**Ausfall des Brokers:** Die Login-Seite der Server fragt vor der Weiterleitung zu Google bzw. Microsoft ab, ob der Broker antwortet. Antwortet
+er nicht, bleibt sie mit dem Hinweis „Der SSO-Dienst ist derzeit nicht erreichbar …“ stehen. Die Anmeldung mit Benutzername und Passwort
+funktioniert weiter.
+
+Die Google- und Microsoft-Apps des Brokers
 trägt der Betreiber in der `.env` von `letto-zentral` ein (`SSO_GOOGLE_*`, `SSO_MICROSOFT_*`).
 
 Für den MFA-Nachweis von Microsoft fordert die Microsoft-App des Brokers den optionalen Anspruch `amr` im ID-Token an (Entra ID →
