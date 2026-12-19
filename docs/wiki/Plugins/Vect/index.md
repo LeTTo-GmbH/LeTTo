@@ -146,8 +146,13 @@ der Konfigurationseditor zeigt dazu eine Warnung.
 
 ## Druckbild
 Das Bild für Druck und PDF zeichnet der Server mit demselben Skript wie der Browser (GraalJS): Koordinatensystem,
-Zeichenelemente, Vektoren, Feldlinien, Pfeilraster und Äquipotentiallinien mit den Bildwerten der Regler. Wandernde
-Teilchen und die Eingabe des Schülers erscheinen im Druckbild nicht.
+Zeichenelemente, Vektoren, Feldlinien, Pfeilraster und Äquipotentiallinien mit den Bildwerten der Regler.
+
+Beim Druck einer Prüfung mit Antworten (PDF) enthält das Bild auch die Eingabe des Schülers: die eingezeichneten
+Vektoren mit ihren Namen und links oben eine Liste mit Betrag und Winkel jedes Vektors („nicht eingezeichnet“, wenn
+einer fehlt). Die Kästchen und Schaltflächen der Eingabe fehlen dort, ebenso die wandernden Teilchen. TeX-Namen werden
+im Druck vereinfacht geschrieben (`\vec F_A` als „FA“). Dieselbe Ansicht erscheint überall, wo das Plugin nur zur
+Ansicht und nicht zur Eingabe angezeigt wird.
 
 ## Bedienung
 * **Mausrad**: zoomen, **Ziehen**: verschieben, **Touch**: mit zwei Fingern zoomen und verschieben.
