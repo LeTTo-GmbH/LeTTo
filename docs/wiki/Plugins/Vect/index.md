@@ -24,6 +24,11 @@ gelten unverändert. Das Koordinatensystem ist immer kartesisch (`xy`) und stand
 Alle Angaben der Zeichenelemente gelten auch für Vektoren: `color=`, `size=`, `style=`, `text=`, `tex=`,
 `textposition=`, `textsize=` usw.
 
+Punkte und Vektoren können überall (Zeichenelemente, Feldbausteine, `ivec`/`ivecp`) statt mit zwei Werten auch als
+Vektor `[x,y]` oder als Vektorvariable aus der Berechnung angegeben werden: `vec(P,F)`, `charge(E,P,Q)`,
+`ivec(F,P,Fx,Fy)` oder `ivec(F,P,F)` mit `P:[1m,0m]` und `F:[0N,2kN]`
+(siehe [EasyPlot](../EasyPlot/index.md#punkte-und-vektoren-als-vektor-angeben)).
+
 ### Maßstab
 * Hat ein Vektor **dieselbe Einheit wie die Achsen** (z. B. ein Ortsvektor in m bei Achsen in m), wird er direkt im
   Koordinatensystem gezeichnet.

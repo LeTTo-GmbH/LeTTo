@@ -49,6 +49,27 @@ Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
 | `scale2=axis` oder `legend` | Zweite Einheit in der komplexen Ebene bzw. bei `xy`: eigene Skala rechts und oben (`axis`, Standard) oder Maßstab in der Legende (`legend`) | `scale2=legend` |
 | `equal=on` oder `off` | Maßstab 1:1 ein- oder ausschalten. Standard: `on` bei `xy` und Ortskurve, sonst `off` | `equal=off` |
 
+### Punkte und Vektoren als Vektor angeben
+
+In allen Zeichenelementen kann ein Punkt oder Vektor, der sonst mit zwei Werten `x,y` angegeben wird, auch als
+Vektor `[x,y]` oder als Variable mit einem solchen Vektor geschrieben werden, z. B. mit `A:[0,0]` und `B:[4,2]` aus
+der Berechnung:
+
+| statt | geht auch |
+|---|---|
+| `rect(0,0,4,2)` | `rect(A,B)` oder `rect([0,0],[4,2])` |
+| `circle(1,2,r)` | `circle(M,r)` |
+| `line(0,0,4,2)`, `arrow(...)`, `dimension(...)` | `line(A,B)`, `arrow(A,[4,2])` |
+| `point(1,2,"P")`, `text(1,2,"P")` | `point(P,"P")`, `text(P,"P")` |
+| `vec(x0,y0,vx,vy)` | `vec(P,F)` |
+
+Das gilt für `circle`, `oval`, `rect`, `rectc`, `line`, `arrow`, `dimension`, `hdimension`, `vdimension`, `rdimension`,
+`text`, `point`, `drawpoint`, `arc`, `loop`, `image`, `legend`, `vec`, `vecp`, `odot`, `otimes`, für die Bausteine der
+Vektorfelder (`charge(E,P,Q)`, `fvec(E,P)`) und für die Eingabe `ivec`/`ivecp`. Die Koordinaten dürfen auch von
+Animationsparametern abhängen (`point([2*cos(phi),2*sin(phi)])`). `point(name)` mit dem Namen einer Plot-Funktion
+schaltet wie bisher deren Darstellung auf Punkte; `vect(f)`, `line(f)` und `polyline(f)` mit einem Namen bleiben
+ebenfalls unverändert.
+
 ## Beispiele
 | Darstellung | Definition (Datensatz) |
 |---|---|
