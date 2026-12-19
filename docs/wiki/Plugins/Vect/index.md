@@ -11,8 +11,6 @@ Vect baut auf [EasyPlot](../EasyPlot/index.md) auf und wird genauso konfiguriert
 (Linien, Rechtecke, Polygone, Kreise, Ellipsen, Texte ...), Funktionen, Animation mit Schiebereglern und `zoom=`
 gelten unverändert. Das Koordinatensystem ist immer kartesisch (`xy`) und standardmäßig im Maßstab 1:1.
 
-> **Ausbaustufen:** Diese Seite beschreibt Koordinatensystem, Zeichenelemente, Vektoren, Vektorfelder und die
-> Eingabe von Vektoren durch Schüler mit Bewertung. Animierte Teilchen im Feld und der Ausdruck der Schülereingabe folgen.
 
 ## Vektoren
 | Befehl | Beschreibung | Beispiel |
@@ -82,6 +80,7 @@ Die Angaben stehen bei einem beliebigen Baustein des Feldes:
 | `grid=n` | Pfeilraster mit n Pfeilen in waagrechter Richtung, Länge nach dem Betrag im Maßstab des Feldes (siehe Maßstab oben) | `grid=10` |
 | `fixed` | Pfeilraster mit gleich langen Pfeilen, der Betrag zeigt sich in der Farbstärke | `grid=10,fixed` |
 | `color=`, `tex=`, `text=` | Farbe und Name des Feldes in der Legende | `color=blue,tex="\vec B"` |
+| `flow=n` | n Teilchen wandern im Browser mit dem Feld, schneller wo das Feld stärker ist (Knopf links oben: anhalten/weiter; nicht im Druckbild) | `flow=50` |
 | `marker=off` | keine Symbole für Ladungen, Ströme, Quellen und Wirbel | `marker=off` |
 
 ## Eingabe von Vektoren
@@ -131,6 +130,24 @@ absolut, die Richtung auf 2° und der Ort auf 1 % der Bildseite.
 
 Ohne `vscale=` wird der Maßstab der Vektoren aus der Größenordnung der Lösung gewählt. Soll die Legende keinen
 Hinweis auf die Lösung geben, wird der Maßstab mit `vscale=` vorgegeben.
+
+## Animation
+Wie in EasyPlot erzeugt `anim=name:von,bis,...` höchstens 5 Schieberegler unter dem Bild (siehe
+[EasyPlot](../EasyPlot/index.md)). Feldbausteine, Vektoren und Zeichenelemente dürfen von den Reglern abhängen; Feldlinien,
+Äquipotentiallinien und Pfeilraster werden bei jeder Änderung neu berechnet. Das Druckbild zeigt den Bildwert (`bild=`).
+
+Unabhängig davon lässt `flow=n` bei einem Feld n Teilchen mit dem Feld wandern, z. B. für Strömungen:
+```
+x:-4,4;y:-3,3;uniform(v,1,0,lines=10,color=blue,flow=60);source(v,-1,0,Q);source(v,1,0,-Q);anim=Q:0,10,start=4,text=Q
+```
+
+Einzugebende Vektoren (`ivec`) sollen nicht von einem Regler abhängen: die Lösung wird mit dem Bildwert bewertet,
+der Konfigurationseditor zeigt dazu eine Warnung.
+
+## Druckbild
+Das Bild für Druck und PDF zeichnet der Server mit demselben Skript wie der Browser (GraalJS): Koordinatensystem,
+Zeichenelemente, Vektoren, Feldlinien, Pfeilraster und Äquipotentiallinien mit den Bildwerten der Regler. Wandernde
+Teilchen und die Eingabe des Schülers erscheinen im Druckbild nicht.
 
 ## Bedienung
 * **Mausrad**: zoomen, **Ziehen**: verschieben, **Touch**: mit zwei Fingern zoomen und verschieben.
