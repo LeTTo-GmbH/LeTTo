@@ -98,8 +98,9 @@ Mit `ivec` bzw. `ivecp` legt der Lehrer fest, welche Vektoren der Schüler einze
   über dem Bild). Ein Klick wählt den Vektor.
 * Der Schüler **zieht** den Vektor im Bild vom Fuß zur Spitze. Fuß, Spitze und der ganze Pfeil lassen sich danach
   verschieben; Rechtsklick (Touch: lange drücken) löscht, Strg+Z macht rückgängig.
-* Unter den Kästchen stehen die **Felder** des gewählten Vektors: Ort, Betrag und Winkel (Grad, mathematisch positiv ab
-  der x-Achse), umschaltbar auf die Komponenten x/y. Eingetippte Werte gelten sofort; der Betrag muss nicht
+* Unter den Kästchen stehen die **Felder** des gewählten Vektors, je Zeile zwei: Ort x | y, Betrag | Winkel (Grad,
+  mathematisch positiv ab der x-Achse) und Komponente x | y. Alle Felder lassen sich eingeben; wird Betrag oder Winkel
+  geändert, rechnen sich die Komponenten nach und umgekehrt. Eingetippte Werte gelten sofort; der Betrag muss nicht
   maßstäblich ins Bild passen.
 * **Einrasten** (abschaltbar) rundet beim Ziehen den Winkel auf 1°, den Betrag auf ein Zehntel Kästchen und den
   Ort auf ein Fünftel der Achsenteilung.
