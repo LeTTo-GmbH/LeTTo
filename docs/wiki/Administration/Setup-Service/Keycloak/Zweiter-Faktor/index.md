@@ -15,7 +15,7 @@ LeTTo-Benutzer, nicht zu einem einzelnen Konto beim Anbieter.
 > **Stand:** Version 1.3. Umgesetzt sind die drei Faktoren, die Selbstverwaltung auf der Seite „Zweiter Faktor“, der zweite Faktor bei der
 > Anmeldung mit Passwort und über SSO, das Zurücksetzen durch Schuladmin, Lehrer (für Schüler) und globalen Administrator sowie die befristete
 > Freigabe der Anmeldung nur mit Passwort. Noch nicht umgesetzt: eine Pflicht zum zweiten Faktor je Rolle (bis dahin entscheidet jeder Benutzer
-> selbst), die Anmeldung mit Passwort und Faktor in der nativen App, ein LeTTo-Design der Keycloak-Seiten und Benachrichtigungen per E-Mail.
+> selbst), die Anmeldung mit Passwort und Faktor in der nativen App und Benachrichtigungen per E-Mail.
 
 > **Zentraler Schalter:** Der zweite Faktor braucht [Keycloak](../index.md) auf dem Server. Der Administrator des Servers schaltet ihn (und SSO
 > insgesamt) im Setup-Service für alle Benutzer aus und ein (Konfiguration → SSO-Anbieter → Allgemein). Ist er aus, gibt es in Profil und App
@@ -39,14 +39,14 @@ Danach lassen sich auf der Seite **Zweiter Faktor** weitere Faktoren hinzufügen
 
 ### Anmelden mit zweitem Faktor
 
-* **Mit Passwort auf der Login-Seite:** Benutzername und Passwort wie gewohnt. Danach leitet LeTTo auf die Anmeldeseite von Keycloak („LETTO“
-  über dem Fenster) und fragt den Faktor ab. Das Passwort selbst bleibt beim Login-Service, Keycloak bekommt es nie zu sehen.
+* **Mit Passwort auf der Login-Seite:** Benutzername und Passwort wie gewohnt. Danach leitet LeTTo auf die Anmeldeseite von Keycloak (im
+  LeTTo-Design) und fragt den Faktor ab. Das Passwort selbst bleibt beim Login-Service, Keycloak bekommt es nie zu sehen.
 * **Mit Google oder Microsoft:** nach der Anmeldung beim Anbieter dieselbe Abfrage.
 * Keycloak zeigt den Faktor, mit dem man zuletzt angemeldet war. Mit **Anderen Faktor verwenden** wählt man einen anderen (App, Passkey,
   Wiederherstellungscode).
 * Die Seiten von Keycloak gibt es auf Deutsch, Englisch, Französisch und Spanisch. Die Sprache kommt aus dem Browser und lässt sich rechts oben
   umstellen.
-* Über dem Codefeld zeigt Keycloak den internen Kontonamen (`letto.<schule>.<benutzer>`). Das ist richtig so.
+* Über dem Codefeld steht der Benutzer mit Schule, z. B. „max (htlstp)“. Mit dem Pfeil daneben beginnt die Anmeldung neu.
 
 Bei **Microsoft** kann die mehrstufige Anmeldung von Microsoft den LeTTo-Faktor ersetzen, siehe [unten](#mehrstufige-anmeldung-bei-microsoft).
 
@@ -206,6 +206,11 @@ Aktion steht im Protokoll der Schule mit der Rolle `global`.
   (Konfiguration → SSO-Anbieter → **Speichern**): den Ablauf mit den drei Faktoren, die Passkey-Einstellungen, den versteckten Anbieter
   „LeTTo-Login“ für die Anmeldung mit Passwort, die Sprachen und die LeTTo-Texte der Keycloak-Seiten. Nach einem Update also einmal
   **Speichern** drücken.
+* **LeTTo-Design der Keycloak-Seiten** (Theme `letto`, hell und dunkel nach Einstellung des Browsers): Das Setup-Service legt es bei der
+  Installation von Keycloak und bei jedem Start unter `/opt/letto/docker/keycloak/themes/letto` ab. Hat es sich geändert, startet das
+  Setup Keycloak neu. Keycloak bindet den Ordner über `docker-service-keycloak.yml` ein. Stammt die Datei aus einer älteren Version,
+  unter **Konfiguration → Update-Konfiguration** neu erzeugen. Kennt Keycloak das Theme nicht, bleiben die Standardseiten von
+  Keycloak, die Anmeldung funktioniert trotzdem. Ein anderes Theme, das ein Administrator in Keycloak eingestellt hat, bleibt unverändert.
 * Für die Anmeldung mit Passwort braucht der Login-Service das Geheimnis `SSO_LETTO_LOGIN_SECRET`. Das Setup legt es beim Speichern der SSO-Seite
   in der `.env` an, wenn es fehlt. Stammt die Datei `docker-service-login.yml` aus einer älteren Version, unter **Konfiguration →
   Update-Konfiguration** neu erzeugen.
