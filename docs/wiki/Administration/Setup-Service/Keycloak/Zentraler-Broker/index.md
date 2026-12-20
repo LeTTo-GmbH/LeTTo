@@ -55,6 +55,7 @@ Ist der Server schon registriert, fragt **Am Broker registrieren** vorher nach u
 | Der Broker ist nicht erreichbar. | Adresse prüfen, ausgehende Verbindungen des Servers zu `sso.letto.at` (Port 443) prüfen. |
 | Der Server ist noch nicht am Broker registriert. | Den Modus erst nach der Registrierung wählen. |
 | Die Registrierung am Broker ist fehlgeschlagen. | Details stehen im Log des Setup-Service. |
+| Microsoft: „Administratorgenehmigung erforderlich“ (bei der Anmeldung eines Benutzers) | Die Schule erlaubt keine Zustimmung durch Benutzer. Ein Administrator des Microsoft-Mandanten der Schule stimmt einmal für alle zu, siehe [Microsoft-Anmeldung für die Schule freischalten](../Zweiter-Faktor/index.md#microsoft-anmeldung-für-die-schule-freischalten). |
 
 ## Wechsel zwischen eigenen Apps und Broker
 

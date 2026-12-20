@@ -62,6 +62,48 @@ anrechnen“, `SSO_UPSTREAM_MFA`). Dann verlangt LeTTo nach jeder Microsoft-Anme
 
 ## Für Administratoren der Schule
 
+### Microsoft-Anmeldung für die Schule freischalten
+
+Bei der Anmeldung über den [zentralen SSO-Broker](../Zentraler-Broker/index.md) meldet sich der Benutzer bei Microsoft an der App **LeTTo** der
+LeTTo GmbH an. Für den Microsoft-Mandanten der Schule ist das eine fremde App. Viele Schulen erlauben ihren Benutzern nicht, einer fremden App
+selbst zuzustimmen. Dann zeigt Microsoft nach der Anmeldung statt LeTTo die Seite **„Administratorgenehmigung erforderlich“** („LeTTo benötigt
+für den Zugriff auf Ressourcen in Ihrer Organisation Berechtigungen, die nur ein Administrator erteilen kann“). Die Benutzer kommen dann nicht
+weiter, auch nicht zum zweiten Faktor.
+
+Abhilfe schafft eine **einmalige Zustimmung durch einen Administrator des Microsoft-Mandanten der Schule** (Rolle *Globaler Administrator*,
+*Administrator für Cloudanwendungen* oder *Anwendungsadministrator*). Sie gilt für alle Benutzer der Schule:
+
+1. Als Administrator des Mandanten im Browser diese Adresse öffnen, `<domain>` durch die Microsoft-Domain der Schule ersetzen
+   (z. B. `schule.at` oder `schule.onmicrosoft.com`):
+
+   ```
+   https://login.microsoftonline.com/<domain>/adminconsent?client_id=97254a09-a010-4478-be98-6ba979bd44c9
+   ```
+
+2. Microsoft zeigt die verlangten Berechtigungen. **Akzeptieren** drücken.
+3. Danach leitet Microsoft zum Broker zurück. Eine Fehlermeldung dort ist ohne Bedeutung, die Zustimmung ist gespeichert.
+
+Statt der Adresse geht es auch im **Microsoft Entra Admin Center** der Schule, sobald die App dort eingetragen ist:
+**Unternehmensanwendungen** → **LeTTo** → **Berechtigungen** → **Administratorzustimmung für &lt;Mandant&gt; erteilen**. Dort lässt sich die
+Zustimmung auch wieder entziehen (App löschen oder deaktivieren). Dann ist die Anmeldung mit Microsoft für die ganze Schule gesperrt.
+
+**Welche Rechte LeTTo verlangt:** nur `openid profile email`, also die Anmeldung selbst, den Namen und die E-Mail-Adresse des Benutzers. LeTTo
+liest weder Mails noch Dateien, Kalender oder Gruppen der Schule und kann nichts im Mandanten ändern.
+
+**Hinweise**
+
+* Die App-ID `97254a09-a010-4478-be98-6ba979bd44c9` gehört zur App „LeTTo“ im Mandanten `lettogmbh.onmicrosoft.com` und ist für alle Schulen gleich,
+  die den zentralen Broker nutzen. Sie ist kein Geheimnis, sie steht bei jeder Anmeldung in der Adresse.
+* Microsoft zeigt die App als **„nicht überprüft“**, solange die Prüfung der LeTTo GmbH als Herausgeber bei Microsoft noch läuft. Danach steht
+  dort „LeTTo GmbH“ mit Haken. Ob Benutzer dann selbst zustimmen dürfen, entscheidet weiter die Schule in ihren Einstellungen
+  (Entra Admin Center → Unternehmensanwendungen → **Zustimmung und Berechtigungen**). Die einmalige Zustimmung durch den Administrator
+  funktioniert in jedem Fall.
+* Ohne die Zustimmung bleibt die Anmeldung mit LeTTo-Passwort und mit Google möglich, außer die
+  [Passwort-Sperre](#passwort-login-sperren-und-freigeben) greift.
+* Betreibt der Server keinen Broker, sondern hat eine **eigene Microsoft-App** im Mandanten der Schule
+  ([Registrierungsdaten](../Registrierungsdaten/index.md)), ist die App schon im eigenen Mandanten. Die Zustimmung erteilt dann der Administrator,
+  der die App registriert hat (in der App unter **API-Berechtigungen** → **Administratorzustimmung erteilen**).
+
 ### Zweiten Faktor eines Benutzers zurücksetzen
 
 Der Administrator der Schule kann für **Benutzer seiner Schule**
