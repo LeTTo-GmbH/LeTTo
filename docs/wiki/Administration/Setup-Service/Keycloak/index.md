@@ -4,11 +4,11 @@ Keycloak ist die Grundlage für **Single Sign-On** (Anmeldung mit Microsoft oder
 **2-Faktor-Authentifizierung** von LeTTo. Das Setup-Service installiert Keycloak wie jeden anderen Service als
 Docker-Container und richtet ihn für die Installation ein.
 
-> **Stand:** Version 1.3, in Entwicklung. Umgesetzt sind die Installation und Einrichtung von Keycloak, die Anmeldung über SSO mit Google und
-> Microsoft (Einrichtung der Anbieter im Setup-Service), der [zweite Faktor](Zweiter-Faktor/index.md) bei der Anmeldung über SSO mit
-> Passwort-Sperre und befristeter Freigabe sowie die Anmeldung über den [zentralen SSO-Broker](Zentraler-Broker/index.md) `sso.letto.at`
-> (Broker selbst noch nicht eingerichtet). ID Austria sowie der erzwungene zweite Faktor beim Teststart folgen in weiteren Schritten und stehen
-> noch nicht zur Verfügung.
+> **Stand:** Version 1.3. Umgesetzt sind die Installation und Einrichtung von Keycloak, die Anmeldung über SSO mit Google und
+> Microsoft (Einrichtung der Anbieter im Setup-Service), der [zweite Faktor](Zweiter-Faktor/index.md) (Authenticator-App, Passkey,
+> Wiederherstellungscodes) bei der Anmeldung mit Passwort und über SSO, mit Zurücksetzen und befristeter Freigabe, sowie die Anmeldung über den
+> [zentralen SSO-Broker](Zentraler-Broker/index.md) `sso.letto.at`. ID Austria, eine Pflicht zum zweiten Faktor je Rolle und der erzwungene
+> zweite Faktor beim Teststart folgen in weiteren Schritten.
 
 ## Aufgabenteilung
 
@@ -40,7 +40,7 @@ erhalten.
 ## Was eingerichtet wird
 
 * **Realm `letto`** mit dem Anmeldeablauf `letto-browser`:
-  * Stufe 1 = Passwort (`acr` 1), Stufe 2 = Einmalcode/OTP (`acr` 2)
+  * Stufe 1 = Passwort (`acr` 1), Stufe 2 = zweiter Faktor: Authenticator-App, Passkey oder Wiederherstellungscode (`acr` 2)
   * Ein Anbieter kann über `kc_idp_hint` direkt gewählt werden.
   * Stufe 2 muss bei jeder Anforderung neu nachgewiesen werden; Keycloak stuft nie still auf Stufe 1 ab.
 * **Client `letto-login`** für den Login-Service (vertraulich, PKCE S256, Rücksprungadresse `https://<server>/login/open/sso/callback`).
@@ -99,9 +99,10 @@ Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt *
   keine Verknüpfungen an. Verknüpfungen und Einstellungen der Benutzer bleiben gespeichert und gelten wieder, sobald SSO eingeschaltet wird.
 * **Zweiter Faktor (2FA) eingeschaltet:** Ist er aus, wird kein zweiter Faktor verlangt, auch wenn Benutzer ihn für sich eingeschaltet haben. Das Profil bietet die
   Einstellung dann nicht an. Er gilt nur, wenn SSO eingeschaltet ist.
-* **Passwort-Login mit zweitem Faktor sperren:** Ist er ein, melden sich Benutzer, die den zweiten Faktor verlangen und schon eingerichtet haben,
-  nicht mehr nur mit Passwort an, sondern über Google bzw. Microsoft. Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen
-  Lehrer (siehe [Zweiter Faktor](Zweiter-Faktor/index.md#passwort-login-sperren-und-freigeben)). Er gilt nur, wenn der zweite Faktor eingeschaltet ist.
+* **Passwort-Login mit zweitem Faktor sperren:** Auf der Login-Seite verlangt LeTTo nach dem Passwort ohnehin den zweiten Faktor. Der Schalter
+  sperrt für Benutzer mit eingerichtetem Faktor die Anmeldung nur mit Passwort in der nativen App und über die Schnittstelle, die den Faktor noch
+  nicht kennen. Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen Lehrer (siehe
+  [Zweiter Faktor](Zweiter-Faktor/index.md#passwort-login-in-app-und-api-sperren)). Er gilt nur, wenn der zweite Faktor eingeschaltet ist.
 * **Microsoft-MFA als zweiten Faktor anrechnen:** Ist er ein, fragt LeTTo nach einer Microsoft-Anmeldung mit mehrstufiger Authentifizierung
   (wie vom Microsoft-Administrator der Schule eingestellt) nicht noch einmal nach dem LeTTo-Code. Das geht nur über den
   [zentralen SSO-Broker](Zentraler-Broker/index.md), siehe [Zweiter Faktor](Zweiter-Faktor/index.md#mehrstufige-anmeldung-bei-microsoft). Ab Werk ein.
