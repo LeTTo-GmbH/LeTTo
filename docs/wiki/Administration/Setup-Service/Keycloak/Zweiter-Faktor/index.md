@@ -14,8 +14,8 @@ LeTTo-Benutzer, nicht zu einem einzelnen Konto beim Anbieter.
 
 > **Stand:** Version 1.3. Umgesetzt sind die drei Faktoren, die Selbstverwaltung auf der Seite „Zweiter Faktor“, der zweite Faktor bei der
 > Anmeldung mit Passwort und über SSO, das Zurücksetzen durch Schuladmin, Lehrer (für Schüler) und globalen Administrator sowie die befristete
-> Freigabe der Anmeldung nur mit Passwort. Noch nicht umgesetzt: eine Pflicht zum zweiten Faktor je Rolle (bis dahin entscheidet jeder Benutzer
-> selbst), die Anmeldung mit Passwort und Faktor in der nativen App und Benachrichtigungen per E-Mail.
+> Freigabe der Anmeldung nur mit Passwort, auch in der LeTTo-App. Noch nicht umgesetzt: eine Pflicht zum zweiten Faktor je Rolle (bis dahin
+> entscheidet jeder Benutzer selbst) und Benachrichtigungen per E-Mail.
 
 > **Zentraler Schalter:** Der zweite Faktor braucht [Keycloak](../index.md) auf dem Server. Der Administrator des Servers schaltet ihn (und SSO
 > insgesamt) im Setup-Service für alle Benutzer aus und ein (Konfiguration → SSO-Anbieter → Allgemein). Ist er aus, gibt es in Profil und App
@@ -108,9 +108,9 @@ anrechnen“, `SSO_UPSTREAM_MFA`). Dann verlangt LeTTo nach jeder Microsoft-Anme
 
 ### LeTTo-App und Moodle
 
-* **LeTTo-App (nativ):** Die Anmeldung mit Passwort **und** Faktor gibt es dort noch nicht. Ist auf dem Server die
-  [Sperre für App und Schnittstelle](#passwort-login-in-app-und-api-sperren) eingeschaltet, melden sich Benutzer mit Faktor in der App mit
-  Google bzw. Microsoft an.
+* **LeTTo-App:** Die Anmeldung läuft wie auf der Login-Seite. Nach Benutzername und Passwort öffnet die App die Seite für den Faktor im
+  Browser (beim ersten Mal die Einrichtung der Authenticator-App), danach ist man in der App angemeldet. Die Anmeldung mit Google bzw.
+  Microsoft geht wie bisher.
 * **Moodle und andere LMS (LTI):** Der Einstieg aus dem LMS zählt als Anmeldung durch das LMS. LeTTo fragt dort keinen Faktor ab.
 
 ## Für Schuladmins und Lehrer
@@ -220,8 +220,8 @@ Aktion steht im Protokoll der Schule mit der Rolle `global`.
 
 ### Passwort-Login in App und API sperren
 
-Auf der **Login-Seite** führt die Anmeldung mit Passwort bei eingerichtetem Faktor immer über den Faktor. Die **native App** und andere
-Programme, die sich über die Schnittstelle des Login-Service mit Passwort anmelden, kennen den Faktor noch nicht. Der Schalter
+Auf der **Login-Seite** und in der **LeTTo-App** führt die Anmeldung mit Passwort immer über den Faktor, wenn der Benutzer ihn verlangt. Andere
+Wege mit Passwort (z. B. die Anmeldung am LeTTo-Server und ältere Schnittstellen) kennen den Faktor nicht. Der Schalter
 **Passwort-Login mit zweitem Faktor sperren** (Konfiguration → SSO-Anbieter → Allgemein, `SSO_PASSWORD_LOCK=true`, ab Werk aus) sperrt diese
 Anmeldung für Benutzer mit Faktor:
 
@@ -254,6 +254,10 @@ Alle Aufrufe mit dem LeTTo-Token im Header `Authorization`. Aktionen an anderen 
 | Faktoren eines Schülers zurücksetzen (Lehrer) | `POST /login/api/teacher/sso_teacher_mfa_reset` wie beim Schuladmin |
 | Passwort-Login eines Schülers freigeben (Lehrer) | `POST /login/api/teacher/sso_teacher_release` wie beim Schuladmin |
 | Zustand bzw. Zurücksetzen (globaler Administrator) | `GET /login/api/global/sso_global_info?school=…&username=…`, `POST /login/api/global/sso_global_mfa_reset` mit zusätzlich `"school":"…"` |
+
+**Anmeldung mit Passwort** (`POST /login/api/open/jwtlettologin`, wie die App): Verlangt der Benutzer den Faktor und hat er keine Freigabe,
+kommt bei richtigem Passwort kein Token, sondern `"message": "second factor via keycloak"` mit `redirectUri`. Diese Adresse öffnet der Client im
+Browser (einmalig, 2 Minuten gültig, ohne Passwort). Danach geht es wie bei der Anmeldung über SSO weiter.
 
 Abgewiesene Aufrufe liefern `ok: false` mit einer Meldung, z. B. `sso.error.hours` (Dauer nicht 1–24), `sso.error.notstudent` (Lehrer und kein
 Schüler), `sso.error.self` (eigener Zugang), `sso.error.notfound` (Benutzer oder Faktor unbekannt), `sso.error.disabled` (SSO oder Faktor aus).
