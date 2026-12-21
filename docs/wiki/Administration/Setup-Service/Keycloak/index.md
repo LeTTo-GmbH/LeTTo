@@ -6,9 +6,10 @@ Docker-Container und richtet ihn für die Installation ein.
 
 > **Stand:** Version 1.3. Umgesetzt sind die Installation und Einrichtung von Keycloak, die Anmeldung über SSO mit Google und
 > Microsoft (Einrichtung der Anbieter im Setup-Service), der [zweite Faktor](Zweiter-Faktor/index.md) (Authenticator-App, Passkey,
-> Wiederherstellungscodes) bei der Anmeldung mit Passwort und über SSO, mit Zurücksetzen und befristeter Freigabe, sowie die Anmeldung über den
-> [zentralen SSO-Broker](Zentraler-Broker/index.md) `sso.letto.at`. ID Austria, eine Pflicht zum zweiten Faktor je Rolle und der erzwungene
-> zweite Faktor beim Teststart folgen in weiteren Schritten.
+> Wiederherstellungscodes) bei der Anmeldung mit Passwort und über SSO, mit Zurücksetzen, befristeter Freigabe und
+> [Pflicht je Rolle](Zweiter-Faktor/index.md#pflicht-je-rolle), sowie die Anmeldung über den
+> [zentralen SSO-Broker](Zentraler-Broker/index.md) `sso.letto.at`. ID Austria und der erzwungene zweite Faktor beim Teststart folgen in
+> weiteren Schritten.
 
 ## Aufgabenteilung
 
@@ -93,22 +94,25 @@ Login-Service neu, damit er Adresse und Client-Geheimnis übernimmt.
 
 ## SSO und zweiten Faktor zentral ein- und ausschalten
 
-Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt **Allgemein** vier Schalter für den ganzen Server:
+Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt **Allgemein** diese Einstellungen für den ganzen Server:
 
 * **Anmeldung über SSO eingeschaltet:** Ist er aus, zeigt die Login-Seite nichts von SSO, die Anmeldung über SSO wird abgelehnt und das Profil bietet
   keine Verknüpfungen an. Verknüpfungen und Einstellungen der Benutzer bleiben gespeichert und gelten wieder, sobald SSO eingeschaltet wird.
 * **Zweiter Faktor (2FA) eingeschaltet:** Ist er aus, wird kein zweiter Faktor verlangt, auch wenn Benutzer ihn für sich eingeschaltet haben. Das Profil bietet die
   Einstellung dann nicht an. Er gilt nur, wenn SSO eingeschaltet ist.
-* **Passwort-Login mit zweitem Faktor sperren:** Auf der Login-Seite verlangt LeTTo nach dem Passwort ohnehin den zweiten Faktor. Der Schalter
-  sperrt für Benutzer mit eingerichtetem Faktor die Anmeldung nur mit Passwort in der nativen App und über die Schnittstelle, die den Faktor noch
-  nicht kennen. Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen Lehrer (siehe
+* **Zweiter Faktor Pflicht für:** Rollen (Schüler, Lehrer, Administratoren), die an allen Schulen den zweiten Faktor verwenden müssen
+  (`SSO_MFA_ROLES`, ab Werk keine). Die Schulen können weitere Rollen dazunehmen, siehe
+  [Pflicht je Rolle](Zweiter-Faktor/index.md#mindestpflicht-des-servers).
+* **Passwort-Login mit zweitem Faktor sperren:** Auf der Login-Seite und in der LeTTo-App verlangt LeTTo nach dem Passwort ohnehin den zweiten
+  Faktor. Der Schalter sperrt für Benutzer mit eingerichtetem Faktor die Anmeldung nur mit Passwort dort, wo keine Weiterleitung zum Faktor
+  möglich ist (z. B. Programme über die Schnittstelle). Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen Lehrer (siehe
   [Zweiter Faktor](Zweiter-Faktor/index.md#passwort-login-in-app-und-api-sperren)). Er gilt nur, wenn der zweite Faktor eingeschaltet ist.
 * **Microsoft-MFA als zweiten Faktor anrechnen:** Ist er ein, fragt LeTTo nach einer Microsoft-Anmeldung mit mehrstufiger Authentifizierung
   (wie vom Microsoft-Administrator der Schule eingestellt) nicht noch einmal nach dem LeTTo-Code. Das geht nur über den
   [zentralen SSO-Broker](Zentraler-Broker/index.md), siehe [Zweiter Faktor](Zweiter-Faktor/index.md#mehrstufige-anmeldung-bei-microsoft). Ab Werk ein.
 
 Beim Speichern wird der Login-Service neu gestartet. Die ersten beiden Schalter sind ab Werk eingeschaltet (`SSO_ENABLED`, `SSO_MFA_ENABLED` in
-der `.env`), die Passwort-Sperre ist ab Werk aus (`SSO_PASSWORD_LOCK`), bis auch die Anmeldung mit Passwort einen zweiten Faktor anbietet.
+der `.env`), die Passwort-Sperre ist ab Werk aus (`SSO_PASSWORD_LOCK`).
 
 Unter **Anmeldung über** wählt der Administrator, ob der Server eigene Apps bei Google und Microsoft hat (siehe unten) oder sich über den
 [zentralen SSO-Broker](Zentraler-Broker/index.md) der LeTTo GmbH anmeldet.
@@ -162,6 +166,7 @@ für die Zuordnung verwendet.
 | `SSO_PROVIDERS` | aktive Anbieter auf der Login-Seite (setzt das Setup-Service, z. B. `google microsoft`) |
 | `SSO_ENABLED` | `false` schaltet SSO für alle Benutzer aus: Login-Seite, Profil und Apps zeigen nichts davon (Standard `true`; Setup-Seite SSO-Anbieter, Abschnitt Allgemein) |
 | `SSO_MFA_ENABLED` | `false` schaltet den zweiten Faktor für alle Benutzer aus (Standard `true`) |
+| `SSO_MFA_ROLES` | Mindestpflicht des Servers: Rollen, die den zweiten Faktor verwenden müssen (`student`, `teacher`, `admin`, durch Komma getrennt, Standard leer) |
 | `SSO_PASSWORD_LOCK` | `true` sperrt den Login nur mit Passwort für Benutzer mit eingerichtetem zweiten Faktor, außer bei befristeter Freigabe (Standard `false`) |
 | `SSO_UPSTREAM_MFA` | `true` = eine mehrstufige Anmeldung bei Microsoft (über den zentralen Broker) gilt als zweiter Faktor (Standard `true`) |
 | `SSO_MODE` | `local` = eigene Apps bei Google und Microsoft (Standard), `broker` = über den [zentralen SSO-Broker](Zentraler-Broker/index.md) |

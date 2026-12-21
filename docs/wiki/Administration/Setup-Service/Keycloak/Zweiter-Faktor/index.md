@@ -14,8 +14,8 @@ LeTTo-Benutzer, nicht zu einem einzelnen Konto beim Anbieter.
 
 > **Stand:** Version 1.3. Umgesetzt sind die drei Faktoren, die Selbstverwaltung auf der Seite „Zweiter Faktor“, der zweite Faktor bei der
 > Anmeldung mit Passwort und über SSO, das Zurücksetzen durch Schuladmin, Lehrer (für Schüler) und globalen Administrator sowie die befristete
-> Freigabe der Anmeldung nur mit Passwort, auch in der LeTTo-App. Noch nicht umgesetzt: eine Pflicht zum zweiten Faktor je Rolle (bis dahin
-> entscheidet jeder Benutzer selbst) und Benachrichtigungen per E-Mail.
+> Freigabe der Anmeldung nur mit Passwort, auch in der LeTTo-App, und die [Pflicht zum zweiten Faktor je Rolle](#pflicht-je-rolle) mit
+> Ausnahmen für einzelne Benutzer. Noch nicht umgesetzt: Benachrichtigungen per E-Mail.
 
 > **Zentraler Schalter:** Der zweite Faktor braucht [Keycloak](../index.md) auf dem Server. Der Administrator des Servers schaltet ihn (und SSO
 > insgesamt) im Setup-Service für alle Benutzer aus und ein (Konfiguration → SSO-Anbieter → Allgemein). Ist er aus, gibt es in Profil und App
@@ -36,6 +36,12 @@ LeTTo-Benutzer, nicht zu einem einzelnen Konto beim Anbieter.
 4. Ab dann fragt jede Anmeldung nach dem Faktor. Der Code wechselt alle 30 Sekunden und gilt nur einmal.
 
 Danach lassen sich auf der Seite **Zweiter Faktor** weitere Faktoren hinzufügen, vor allem **Wiederherstellungscodes** für den Notfall.
+
+Der Schalter ist **eingeschaltet und gesperrt**, wenn
+* die Schule (oder der Server) den Faktor für deine Rolle verlangt, siehe [Pflicht je Rolle](#pflicht-je-rolle). Darunter steht dann „Für deine
+  Rolle verlangt die Schule den zweiten Faktor.“ Hast du noch keinen Faktor, richtest du ihn bei der nächsten Anmeldung ein.
+* du schon einen Faktor eingerichtet hast. Ein eingerichteter Faktor wird immer verlangt. Zum Ausschalten zuerst alle Faktoren auf der Seite
+  **Zweiter Faktor** entfernen (unter einer Pflicht der Rolle lässt sich der letzte Faktor nicht entfernen).
 
 ### Anmelden mit zweitem Faktor
 
@@ -115,6 +121,30 @@ anrechnen“, `SSO_UPSTREAM_MFA`). Dann verlangt LeTTo nach jeder Microsoft-Anme
 
 ## Für Schuladmins und Lehrer
 
+### Pflicht je Rolle
+
+Der Schuladmin legt fest, welche Rollen der Schule den zweiten Faktor **verwenden müssen**: in der **LeTTo-App**, **Benutzerverwaltung** im
+Admin-Modus, Knopf **Pflicht zum zweiten Faktor**. Zur Wahl stehen **Schüler**, **Lehrer** und **Administratoren**.
+
+* Rollen, die der Server vorgibt ([Mindestpflicht des Servers](#mindestpflicht-des-servers)), sind fest angehakt und mit **vom Server vorgegeben**
+  markiert. Die Schule kann Rollen nur dazunehmen, nicht abwählen.
+* Hat ein Benutzer mehrere Rollen, genügt eine mit Pflicht.
+* Wer unter die Pflicht fällt und noch keinen Faktor hat, richtet bei der nächsten Anmeldung die Authenticator-App ein (wie beim
+  [Einschalten](#zweiten-faktor-einschalten)). Den eigenen Schalter im Profil kann er nicht mehr ausschalten, den letzten Faktor nicht selbst
+  entfernen. Zurücksetzen durch Schuladmin oder Lehrer geht weiterhin, danach wird wieder eingerichtet.
+* Die Pflicht gilt für alle Anmeldearten: Passwort auf der Login-Seite, LeTTo-App, Google und Microsoft.
+* Ohne Pflicht bleibt es wie bisher: Jeder entscheidet im Profil selbst.
+
+### Ausnahme für einzelne Benutzer
+
+Einzelne Benutzer nimmt der Schuladmin von der Pflicht ihrer Rolle aus: Benutzer in der Benutzerverwaltung (Admin-Modus) öffnen, in der Karte
+**Anmeldung mit SSO und zweiter Faktor** auf **Von der Pflicht ausnehmen** drücken und bestätigen. Die Karte zeigt dann
+„Pflicht der Rolle: ja · ausgenommen von …“. **Ausnahme aufheben** stellt die Pflicht wieder her.
+
+* Die Ausnahme ist dauerhaft (für einen kurzen Notfall gibt es die [befristete Freigabe](#passwort-login-befristet-freigeben)).
+* Hat der Benutzer selbst einen Faktor eingerichtet oder den Faktor im Profil eingeschaltet, wird er trotz Ausnahme verlangt.
+* Sich selbst kann niemand ausnehmen.
+
 ### Faktoren eines Benutzers zurücksetzen
 
 In der **LeTTo-App** in der **Benutzerverwaltung** den Benutzer suchen und mit dem Bearbeiten-Symbol öffnen. Die Karte **Anmeldung mit SSO und
@@ -129,9 +159,9 @@ Wer darf was:
 
 | Rolle | Darf |
 |---|---|
-| **Schuladmin** (im Admin-Modus, roter Knopf **Admin** in der Fußleiste) | alle Benutzer der eigenen Schule: Faktoren zurücksetzen, **Alle Verknüpfungen lösen**, Passwort-Login freigeben, Protokoll lesen |
+| **Schuladmin** (im Admin-Modus, roter Knopf **Admin** in der Fußleiste) | alle Benutzer der eigenen Schule: Faktoren zurücksetzen, **Alle Verknüpfungen lösen**, Passwort-Login freigeben, Pflicht je Rolle festlegen, Benutzer ausnehmen, Protokoll lesen |
 | **Lehrer** | nur **Schüler** der eigenen Schule: Faktoren zurücksetzen, Passwort-Login freigeben |
-| **globaler Administrator** | im [Setup-Service](#für-den-administrator-des-servers) für alle Schulen des Servers |
+| **globaler Administrator** | im [Setup-Service](#für-den-administrator-des-servers) für alle Schulen des Servers, auch Pflicht je Rolle und Ausnahmen |
 
 Niemand kann seine eigenen Faktoren auf diesem Weg zurücksetzen. Die eigenen verwaltet jeder auf der Seite „Zweiter Faktor“.
 
@@ -143,9 +173,10 @@ Login-Seite und in der App. **Freigabe widerrufen** beendet sie sofort (ohne Hä
 
 ### Protokoll
 
-Jede Freigabe, jeder Widerruf und jedes Zurücksetzen wird gespeichert: Zeitpunkt, Benutzer, wer es getan hat (mit Rolle), bei Faktoren Art und
-Name, und ob die Anwesenheit bestätigt wurde. Der Schuladmin sieht das Protokoll in der Benutzerverwaltung im Admin-Modus mit dem Knopf
-**Protokoll (Freigaben und Reset)**. Zusätzlich steht jede Aktion im Log des Login-Service.
+Jede Freigabe, jeder Widerruf, jedes Zurücksetzen, jede Änderung der Pflicht je Rolle und jede Ausnahme wird gespeichert: Zeitpunkt, Benutzer,
+wer es getan hat (mit Rolle), bei Faktoren Art und Name, bei der Pflicht die Rollen, und ob die Anwesenheit bestätigt wurde. Der Schuladmin
+sieht das Protokoll in der Benutzerverwaltung im Admin-Modus mit dem Knopf **Protokoll (Freigaben, Reset, Pflicht)**. Zusätzlich steht jede
+Aktion im Log des Login-Service.
 
 > **Hinweis:** Wer einen Faktor zurücksetzt oder freigibt, sollte sich vergewissern, dass er wirklich mit dem Benutzer spricht, z. B. im
 > Unterricht oder mit Ausweis. Das Häkchen ist diese Bestätigung und steht im Protokoll.
@@ -200,6 +231,21 @@ Der globale Administrator öffnet im Setup-Service das **Cockpit** der Schule, R
 und Datum. Zurücksetzen geht einzeln oder für alle, auch hier nur mit dem Häkchen **Die Person ist anwesend und hat sich ausgewiesen**. Die
 Aktion steht im Protokoll der Schule mit der Rolle `global`.
 
+### Mindestpflicht des Servers
+
+Unter **Konfiguration → SSO-Anbieter → Allgemein**, Zeile **Zweiter Faktor Pflicht für**, wählt der Administrator des Servers Rollen, die an
+**allen Schulen** den zweiten Faktor verwenden müssen (`.env` `SSO_MFA_ROLES`, z. B. `teacher,admin`, ab Werk leer). Die Schulen können
+weitere Rollen dazunehmen, aber diese nicht abwählen. Der Login-Service liest den Wert beim Start (`sso_mfa_roles` in
+`docker-service-login.yml`): Stammt die Datei aus einer älteren Version, unter **Konfiguration → Update-Konfiguration** bzw. auf der Seite des
+Login-Service mit **yml aktualisieren** neu erzeugen. Speichern der SSO-Seite startet den Login-Service neu.
+
+### Pflicht und Ausnahmen im Schul-Cockpit
+
+Im **Cockpit** der Schule, Reiter **Benutzer**, zeigt die Karte **Zweiter Faktor: Pflicht je Rolle** die Rollen mit Pflicht: die des Servers
+fest angehakt (Markierung **Server**), die der Schule zum Ändern. Die Karte **Zweite Faktoren von …** (Knopf **2FA** beim Benutzer) zeigt
+zusätzlich „Pflicht der Rolle“ und eine Ausnahme mit dem, der sie gesetzt hat, und hat die Knöpfe **Von der Pflicht ausnehmen** bzw.
+**Ausnahme aufheben**. Änderungen stehen im Protokoll der Schule mit der Rolle `global`.
+
 ### Einrichtung
 
 * Das Setup-Service richtet alles in Keycloak ein, wenn Keycloak installiert wird und wenn die SSO-Seite gespeichert wird
@@ -225,7 +271,8 @@ Wege mit Passwort (z. B. die Anmeldung am LeTTo-Server und ältere Schnittstelle
 **Passwort-Login mit zweitem Faktor sperren** (Konfiguration → SSO-Anbieter → Allgemein, `SSO_PASSWORD_LOCK=true`, ab Werk aus) sperrt diese
 Anmeldung für Benutzer mit Faktor:
 
-* **Wer gesperrt ist:** Benutzer, die den Faktor verlangen **und** sich schon mindestens einmal mit dem Faktor angemeldet haben.
+* **Wer gesperrt ist:** Benutzer, die einen Faktor eingerichtet **und** sich schon mindestens einmal damit angemeldet haben (ein eingerichteter
+  Faktor wird immer verlangt).
 * **Was gesperrt ist:** die Anmeldung mit Benutzername und Passwort ohne Faktor über App, Schnittstelle und LeTTo-Server (auch mit
   LDAP-Passwort). Sie zeigt eine eigene Meldung und zählt nicht als Fehlversuch.
 * Eine [befristete Freigabe](#passwort-login-befristet-freigeben) hebt die Sperre für die gewählte Dauer auf.
@@ -253,6 +300,9 @@ Alle Aufrufe mit dem LeTTo-Token im Header `Authorization`. Aktionen an anderen 
 | Zustand eines Schülers (Lehrer) | `GET /login/api/teacher/sso_teacher_info?username=…` |
 | Faktoren eines Schülers zurücksetzen (Lehrer) | `POST /login/api/teacher/sso_teacher_mfa_reset` wie beim Schuladmin |
 | Passwort-Login eines Schülers freigeben (Lehrer) | `POST /login/api/teacher/sso_teacher_release` wie beim Schuladmin |
+| Pflicht je Rolle lesen bzw. speichern (Schuladmin) | `GET /login/api/admin/sso_admin_policy`, `POST` mit `{"roles":["student","teacher"]}` (`student`, `teacher`, `admin`; Rollen des Servers werden ignoriert) |
+| Benutzer ausnehmen bzw. Ausnahme aufheben (Schuladmin) | `POST /login/api/admin/sso_admin_exempt` mit `{"username":"…","enabled":true}` |
+| Pflicht je Rolle bzw. Ausnahme (globaler Administrator) | `GET /login/api/global/sso_global_policy?school=…`, `POST` mit `{"school":"…","roles":[…]}`, `POST /login/api/global/sso_global_exempt` mit `{"school":"…","username":"…","enabled":true}` |
 | Zustand bzw. Zurücksetzen (globaler Administrator) | `GET /login/api/global/sso_global_info?school=…&username=…`, `POST /login/api/global/sso_global_mfa_reset` mit zusätzlich `"school":"…"` |
 
 **Anmeldung mit Passwort** (`POST /login/api/open/jwtlettologin`, wie die App): Verlangt der Benutzer den Faktor und hat er keine Freigabe,
@@ -260,7 +310,9 @@ kommt bei richtigem Passwort kein Token, sondern `"message": "second factor via 
 Browser (einmalig, 2 Minuten gültig, ohne Passwort). Danach geht es wie bei der Anmeldung über SSO weiter.
 
 Abgewiesene Aufrufe liefern `ok: false` mit einer Meldung, z. B. `sso.error.hours` (Dauer nicht 1–24), `sso.error.notstudent` (Lehrer und kein
-Schüler), `sso.error.self` (eigener Zugang), `sso.error.notfound` (Benutzer oder Faktor unbekannt), `sso.error.disabled` (SSO oder Faktor aus).
+Schüler), `sso.error.self` (eigener Zugang), `sso.error.notfound` (Benutzer oder Faktor unbekannt), `sso.error.disabled` (SSO oder Faktor aus),
+`sso.error.mfa.policy` bzw. `sso.error.mfa.factor` (eigenen Faktor unter Pflicht bzw. mit eingerichtetem Faktor abschalten).
+`sso_info` liefert zusätzlich `mfaPolicy` (Pflicht der Rolle), `mfaExempt` und `mfaExemptBy`.
 Benutzer ohne die nötige Rolle bekommen **403**.
 
 ## Wie es funktioniert
