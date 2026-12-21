@@ -53,6 +53,8 @@ Passwort verbrauchen den Link nicht.
 * **LDAP-Benutzer** (Anmeldung über das Verzeichnis der Schule, Active-Directory-Name eingetragen) – ihr Passwort verwaltet die Schule.
 * Gesperrte Benutzer.
 * Benutzer einer Rolle, die der Server oder die Schule [ausgeschlossen](#einschränkung-je-rolle) hat.
+* Benutzer einer Rolle, die sich nur über Google bzw. Microsoft anmelden darf
+  ([Anmeldearten je Rolle](../../Administration/Setup-Service/Keycloak/Anmeldearten/index.md)) – die Login-Seite der App weist darauf hin.
 
 In diesen Fällen setzt wie bisher ein Lehrer oder Administrator das Passwort neu.
 

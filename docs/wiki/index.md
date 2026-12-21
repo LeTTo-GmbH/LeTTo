@@ -34,6 +34,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Aktivitätskopie](Bibliothek/Aktivitaeten/index.md#aktivitätskopie)
 * [Allgemein gültige Beispielsammlungen](Fragen/AllgemeingültigeBeispielsammlungen/index.md)
 * [Anforderungen](Administration/Anforderungen/index.md)
+* [Anmeldearten je Rolle (SSO)](Administration/Setup-Service/Keycloak/Anmeldearten/index.md)
 * [Anlegen von einzelnen Lehrern mit Gegenständen](admin/AnlegenvoneinzelnenLehrernmitGegenständen/index.md)
 * [Anonyme Befragung](Tests/AnonymeBefragung/index.md)
 * [Beispiele zu Test hinzufügen](Tests/BeispielezuTesthinzufügen/index.md)

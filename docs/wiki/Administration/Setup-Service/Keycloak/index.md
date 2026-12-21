@@ -103,6 +103,9 @@ Im Setup-Service unter **Konfiguration → SSO-Anbieter** gibt es im Abschnitt *
 * **Zweiter Faktor Pflicht für:** Rollen (Schüler, Lehrer, Administratoren), die an allen Schulen den zweiten Faktor verwenden müssen
   (`SSO_MFA_ROLES`, ab Werk keine). Die Schulen können weitere Rollen dazunehmen, siehe
   [Pflicht je Rolle](Zweiter-Faktor/index.md#mindestpflicht-des-servers).
+* **Erlaubte Arten des zweiten Faktors** und **Keine Anmeldung mit Passwort für:** welche Faktorarten neu eingerichtet werden dürfen
+  (`SSO_FACTORS`, ab Werk Passkey und Authenticator-App) und welche Rollen sich nur über einen Anbieter anmelden (`SSO_PASSWORD_DENY_ROLES`, ab
+  Werk keine). Die Schulen können je Rolle weiter einschränken, siehe [Anmeldearten je Rolle](Anmeldearten/index.md).
 * **Passwort-Login mit zweitem Faktor sperren:** Auf der Login-Seite und in der LeTTo-App verlangt LeTTo nach dem Passwort ohnehin den zweiten
   Faktor. Der Schalter sperrt für Benutzer mit eingerichtetem Faktor die Anmeldung nur mit Passwort dort, wo keine Weiterleitung zum Faktor
   möglich ist (z. B. Programme über die Schnittstelle). Für Notfälle gibt es die befristete Freigabe durch den Schuladmin bzw. einen Lehrer (siehe
@@ -167,6 +170,8 @@ für die Zuordnung verwendet.
 | `SSO_ENABLED` | `false` schaltet SSO für alle Benutzer aus: Login-Seite, Profil und Apps zeigen nichts davon (Standard `true`; Setup-Seite SSO-Anbieter, Abschnitt Allgemein) |
 | `SSO_MFA_ENABLED` | `false` schaltet den zweiten Faktor für alle Benutzer aus (Standard `true`) |
 | `SSO_MFA_ROLES` | Mindestpflicht des Servers: Rollen, die den zweiten Faktor verwenden müssen (`student`, `teacher`, `admin`, durch Komma getrennt, Standard leer) |
+| `SSO_FACTORS` | erlaubte Arten des zweiten Faktors (`passkey`, `totp`, durch Komma getrennt, Standard beide; siehe [Anmeldearten je Rolle](Anmeldearten/index.md)) |
+| `SSO_PASSWORD_DENY_ROLES` | Rollen ohne Anmeldung mit Passwort an allen Schulen (`student`, `teacher`, `admin`, Standard leer) |
 | `SSO_PASSWORD_LOCK` | `true` sperrt den Login nur mit Passwort für Benutzer mit eingerichtetem zweiten Faktor, außer bei befristeter Freigabe (Standard `false`) |
 | `SSO_UPSTREAM_MFA` | `true` = eine mehrstufige Anmeldung bei Microsoft (über den zentralen Broker) gilt als zweiter Faktor (Standard `true`) |
 | `SSO_MODE` | `local` = eigene Apps bei Google und Microsoft (Standard), `broker` = über den [zentralen SSO-Broker](Zentraler-Broker/index.md) |
@@ -201,6 +206,7 @@ steht dazu ein Hinweistext.
 ## siehe auch
 
 * [Zweiter Faktor bei der Anmeldung über SSO](Zweiter-Faktor/index.md)
+* [Anmeldearten je Rolle](Anmeldearten/index.md)
 * [Zentraler SSO-Broker (sso.letto.at)](Zentraler-Broker/index.md)
 * [Registrierungsdaten für Google und Microsoft besorgen](Registrierungsdaten/index.md)
 * [Services](../Services/index.md) – Statuszeile und Container-Zeilen

@@ -15,7 +15,7 @@ LeTTo-Benutzer, nicht zu einem einzelnen Konto beim Anbieter.
 > **Stand:** Version 1.3. Umgesetzt sind die drei Faktoren, die Selbstverwaltung auf der Seite „Zweiter Faktor“, der zweite Faktor bei der
 > Anmeldung mit Passwort und über SSO, das Zurücksetzen durch Schuladmin, Lehrer (für Schüler) und globalen Administrator sowie die befristete
 > Freigabe der Anmeldung nur mit Passwort, auch in der LeTTo-App, und die [Pflicht zum zweiten Faktor je Rolle](#pflicht-je-rolle) mit
-> Ausnahmen für einzelne Benutzer. Noch nicht umgesetzt: Benachrichtigungen per E-Mail.
+> Ausnahmen für einzelne Benutzer. Welche Faktorarten erlaubt sind, regeln Server und Schule je Rolle: [Anmeldearten je Rolle](../Anmeldearten/index.md). Noch nicht umgesetzt: Benachrichtigungen per E-Mail.
 
 > **Zentraler Schalter:** Der zweite Faktor braucht [Keycloak](../index.md) auf dem Server. Der Administrator des Servers schaltet ihn (und SSO
 > insgesamt) im Setup-Service für alle Benutzer aus und ein (Konfiguration → SSO-Anbieter → Allgemein). Ist er aus, gibt es in Profil und App
@@ -345,5 +345,6 @@ abgelehnt, damit der Login-Service nicht als offene Weiterleitung missbraucht we
 ## siehe auch
 
 * [Keycloak (SSO)](../index.md): Installation, Anmeldung über SSO, Variablen
+* [Anmeldearten je Rolle](../Anmeldearten/index.md): erlaubte Anbieter, Passwort und Faktorarten je Rolle
 * [Zentraler SSO-Broker](../Zentraler-Broker/index.md)
 * [Registrierungsdaten für Google und Microsoft besorgen](../Registrierungsdaten/index.md)
