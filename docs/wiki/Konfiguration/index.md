@@ -10,6 +10,8 @@
 
 **[Passwort vergessen und E-Mail-Adresse bestätigen](Passwort-vergessen/index.md)** – vergessenes Passwort selbst über einen Link zurücksetzen; dafür die eigene E-Mail-Adresse bestätigen.
 
+**[Passwortregeln und Wartezeit](Passwort-Richtlinie/index.md)** – Regeln für neue Passwörter, Hinweis bei unsicheren Passwörtern, Wartezeit nach Fehlversuchen und wie Lehrer sie aufheben.
+
 ![Klassenzuordnung](icon-klassenzuordnung.png) **[Klassenzuordnung](Klassenzuordnung/index.md)** – eigene Lehrer-Kataloge verwalten, zusätzliche Klassen/Fächer zuordnen und Zugriffe auf Kataloge freigeben.
 
 ![Benutzer](icon-benutzer.png) **[Benutzer](Benutzer/index.md)** – Benutzer suchen und, abhängig von den Rechten, bearbeiten, Passwörter neu setzen oder Klassen zuordnen.

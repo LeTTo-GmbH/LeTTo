@@ -17,7 +17,7 @@ auf die Tabelle zu.
 | Vorname, Nachname, E-Mail | optional; die E-Mail-Adresse wird auf ein gültiges Format geprüft |
 | Geschlecht | optional: männlich oder weiblich. Ohne Auswahl wird der Benutzer wie bisher als nicht männlich gespeichert |
 | Rolle | mindestens eine Rolle: **Schüler**, **Lehrer**, **Administrator** oder **globaler Administrator**. Lehrer, Administrator und globaler Administrator lassen sich kombinieren. **Schüler schließt die anderen Rollen aus**: Wird Lehrer, Administrator oder globaler Administrator angekreuzt, wird Schüler automatisch abgewählt (und umgekehrt). Weitere Eigenschaften lassen sich danach im [Benutzerdialog](../Benutzer/index.md#benutzerdetails) ändern |
-| Passwort | optional, mindestens 8 Zeichen. **Leer lassen** erzeugt ein zufälliges Initialpasswort |
+| Passwort | optional, muss die [Passwortregeln](../../../Konfiguration/Passwort-Richtlinie/index.md) der Schule erfüllen. **Leer lassen** erzeugt ein zufälliges Initialpasswort (16 Zeichen). Erfüllt ein eingegebenes Passwort die Regeln nicht, wird der Benutzer ohne Passwort angelegt und die Seite meldet das – dann im Benutzerdialog ein Passwort setzen |
 | Benutzer anlegen | legt den Benutzer an und setzt das Passwort |
 | Zurück | in der Kopfzeile: zurück zur Seite [Benutzer](../Benutzer/index.md) |
 

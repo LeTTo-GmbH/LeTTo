@@ -32,7 +32,9 @@ Gut zu wissen:
 2. Den **Benutzernamen** eingeben und **Link anfordern**.
 3. LeTTo antwortet immer gleich: „Wenn es den Benutzer gibt und er eine bestätigte E-Mail-Adresse hat, wurde ein Link gesendet.“ So lässt sich
    nicht ausprobieren, welche Benutzernamen es gibt.
-4. In der Mail auf **Neues Passwort setzen** klicken, das neue Passwort zweimal eingeben (mindestens 8 Zeichen) und speichern.
+4. In der Mail auf **Neues Passwort setzen** klicken, das neue Passwort zweimal eingeben und speichern. Es muss die
+   [Passwortregeln](../Passwort-Richtlinie/index.md) erfüllen (Schüler mindestens 10, Lehrer und Administratoren 12 Zeichen); die Seite zeigt
+   die Mindestlänge an.
 
 Danach gilt:
 

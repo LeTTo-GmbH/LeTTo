@@ -173,6 +173,8 @@ Login-Seite und in der App. **Freigabe widerrufen** beendet sie sofort (ohne Hä
 
 ### Protokoll
 
+Im selben Protokoll steht auch das Aufheben einer [Wartezeit nach Fehlversuchen](../../../../Konfiguration/Passwort-Richtlinie/index.md#wartezeit-aufheben).
+
 Jede Freigabe, jeder Widerruf, jedes Zurücksetzen, jede Änderung der Pflicht je Rolle und jede Ausnahme wird gespeichert: Zeitpunkt, Benutzer,
 wer es getan hat (mit Rolle), bei Faktoren Art und Name, bei der Pflicht die Rollen, und ob die Anwesenheit bestätigt wurde. Der Schuladmin
 sieht das Protokoll in der Benutzerverwaltung im Admin-Modus mit dem Knopf **Protokoll (Freigaben, Reset, Pflicht)**. Zusätzlich steht jede

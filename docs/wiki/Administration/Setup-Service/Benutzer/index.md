@@ -57,7 +57,7 @@ Die Benutzerdetails öffnen sich mit **Benutzer** hier oder in der [Benutzersuch
 Das Speichern prüft die Eingaben und schützt Zugang und Rechte:
 
 * **Eingaben:** Der Login muss gültig sein (Buchstaben, Ziffern und `.` `_` `-` `@` `+`) und in der Schule **noch frei** (auch Logins archivierter Benutzer gelten als vergeben),
-  die E-Mail-Adresse muss ein gültiges Format haben, ein neues Passwort braucht mindestens 8 Zeichen. Bei einem Fehler wird nichts gespeichert und die Eingaben bleiben im Formular.
+  die E-Mail-Adresse muss ein gültiges Format haben, ein neues Passwort muss die [Passwortregeln](../../../Konfiguration/Passwort-Richtlinie/index.md) der Schule erfüllen (Schüler mindestens 10, Lehrer und Administratoren 12 Zeichen, keine bekannten Passwörter). Bei einem Fehler wird nichts gespeichert und die Eingaben bleiben im Formular.
 * **Bestätigung:** Änderungen von **Login, Administrator, globalem Administrator, Lehrer, Schüler, Deaktiviert und Passwort** werden erst nach **Bestätigen und speichern** übernommen.
   Die Seite listet dazu die Änderungen (zum Beispiel „Administrator: false → true“) und speichert noch nichts. Andere Änderungen (Name, E-Mail …) werden sofort gespeichert.
 * **Protokoll:** Jede gespeicherte Änderung steht im Änderungsprotokoll.

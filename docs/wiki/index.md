@@ -160,6 +160,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Online-Tests](Tests/Online-Tests/index.md)
 * [Ordnerverwaltung](Fragen/Ordnerverwaltung/index.md)
 * [Passwort vergessen](Konfiguration/Passwort-vergessen/index.md)
+* [Passwortregeln und Wartezeit nach Fehlversuchen](Konfiguration/Passwort-Richtlinie/index.md)
 * [Passwort-Login freigeben (zweiter Faktor)](Administration/Setup-Service/Keycloak/Zweiter-Faktor/index.md#passwort-login-befristet-freigeben)
 * [PDF](Fragen/PDF/index.md)
 * [Periodic](Berechnungen/Funktionen/Periodic/index.md)
