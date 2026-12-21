@@ -16,6 +16,10 @@ Angezeigt werden unter anderem **Schule**, **Server**, **Name**, **Benutzer/Logi
 
 Für eine Passwortänderung werden das **alte Passwort**, das **neue Passwort** und die **Wiederholung des neuen Passworts** eingegeben. Mit **Passwort ändern** wird die Änderung gespeichert. Die Wiederholung verhindert Tippfehler beim Festlegen des neuen Passworts.
 
+## E-Mail-Adresse
+
+In der LeTTo-App zeigt das Profil die Karte **E-Mail-Adresse**: eingetragene Adresse, ob sie bestätigt ist, und den Knopf **Bestätigungslink senden**. Nur mit bestätigter Adresse kann man ein vergessenes Passwort selbst zurücksetzen, siehe [Passwort vergessen und E-Mail-Adresse bestätigen](../Passwort-vergessen/index.md).
+
 ## Token-Refresh
 
 Mit **Token-Refresh** wird gesteuert, wann und ob man automatisch aus der Anwendung abgemeldet wird.

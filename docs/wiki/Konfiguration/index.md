@@ -8,6 +8,8 @@
 
 ![Profil](icon-profil.png) **[Mein Profil](Mein-Profil/index.md)** – persönliche Benutzerinformationen anzeigen und das eigene Passwort ändern.
 
+**[Passwort vergessen und E-Mail-Adresse bestätigen](Passwort-vergessen/index.md)** – vergessenes Passwort selbst über einen Link zurücksetzen; dafür die eigene E-Mail-Adresse bestätigen.
+
 ![Klassenzuordnung](icon-klassenzuordnung.png) **[Klassenzuordnung](Klassenzuordnung/index.md)** – eigene Lehrer-Kataloge verwalten, zusätzliche Klassen/Fächer zuordnen und Zugriffe auf Kataloge freigeben.
 
 ![Benutzer](icon-benutzer.png) **[Benutzer](Benutzer/index.md)** – Benutzer suchen und, abhängig von den Rechten, bearbeiten, Passwörter neu setzen oder Klassen zuordnen.

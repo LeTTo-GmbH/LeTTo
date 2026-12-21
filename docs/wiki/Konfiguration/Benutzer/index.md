@@ -8,7 +8,7 @@ Die Benutzerverwaltung dient zum Suchen, Auswählen und – abhängig von der ei
 
 ![Benutzersuche](detail-benutzersuche.png)
 
-Die Suche kann über **Login-Name**, **Active-Directory-Login**, **Nachname**, **Vorname**, **Klasse**, optional **Schuljahr** sowie eine **Eingrenzung/Rolle** erfolgen. **Suchen** führt die Abfrage aus. **Neuer Benutzer** öffnet den Dialog zum Anlegen eines Benutzers.
+Die Suche kann über **Login-Name**, **Active-Directory-Login**, **Nachname**, **Vorname**, **Klasse**, optional **Schuljahr** sowie eine **Eingrenzung/Rolle** erfolgen. **Suchen** führt die Abfrage aus. **Neuer Benutzer** öffnet den Dialog zum Anlegen eines Benutzers. Im Admin-Modus legt **Passwort vergessen: Rollen** fest, welche Rollen der Schule bei „Passwort vergessen“ keinen Link bekommen (siehe [Passwort vergessen](../Passwort-vergessen/index.md#einschränkung-je-rolle)).
 
 **Wichtig:** Das Schuljahr ist bereits mit dem aktuellen Schuljahr vorausgefüllt. Um Benutzer zu finden, die nicht dem aktuellen Schuljahr zugeordnet sind, das Schuljahr auf **--Bitte Schuljahr auswählen--** stellen.
 
