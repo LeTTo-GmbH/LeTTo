@@ -53,7 +53,9 @@ Unbekannte Namen oder Winkel erscheinen als Warnung unter der Vorschau.
 * **Bauteil** (nach Anklicken, gestrichelt markiert): übergeordneter Zweig, verschieben (auch mit den Pfeiltasten oder
   durch Ziehen), drehen, spiegeln, Beschriftung, Wert, Pfeile, Farbe, zurücksetzen.
 * **Baukasten:** Schaltung per Mausklick aufbauen – Bauteil wählen und in Serie oder parallel zum gewählten Element
-  einfügen oder das gewählte Element löschen. Der Schaltungsstring wird in die erste Zeile der Konfiguration geschrieben.
+  einfügen, als neue Stufe anhängen oder das gewählte Element löschen. Der Schaltungsstring wird in die erste Zeile der
+  Konfiguration geschrieben. Neue Bauteile erhalten den nächsten freien Namen (R3, C1 …); ändern lassen sich nur Bauteile,
+  deren Name genau einmal in der Schaltung steht. Den Baukasten gibt es bei Wsr, Gsr und Zp.
 
 ## Bode-Diagramm, Ortskurve und Zeigerdiagramm
 Im Stil modern zeichnet [EasyPlot](../EasyPlot/index.md) Bode-Diagramm und Ortskurve, [Vect](../Vect/index.md) das
