@@ -99,9 +99,10 @@ im Protokoll der Schule mit der Rolle `global`.
 
 ### Anbieter im ID-Token
 
-Damit der Login-Service den Anbieter einer SSO-Anmeldung kennt, legt das Setup-Service beim Speichern der SSO-Anbieter im Keycloak-Client
-`letto-login` den Mapper `identity_provider` an (Sitzungsnotiz → Claim im ID-Token). Fehlt der Claim (Keycloak noch nicht neu eingerichtet),
-werden alle Anbieter wie bisher zugelassen. Nach dem Update daher die Seite **SSO-Anbieter** einmal speichern.
+Damit der Login-Service den Anbieter einer SSO-Anmeldung kennt, legt das Setup-Service im Keycloak-Client `letto-login` den Mapper
+`identity_provider` an (Sitzungsnotiz → Claim im ID-Token): bei jedem Start des Setup-Service, sobald Keycloak bereit ist, und beim Speichern der
+SSO-Anbieter. Nach einem Update ist er also ohne Zutun da. Fehlt der Claim trotzdem (Keycloak nicht erreichbar), werden alle Anbieter wie
+bisher zugelassen.
 
 ## Schnittstelle
 
