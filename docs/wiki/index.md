@@ -180,6 +180,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Referenz-Plugin (Java)](Plugins/referenz-plugin-java/index.md)
 * [Referenz-Plugin (Python)](Plugins/referenz-plugin-python/index.md)
 * [Reife- und Diplomprüfungsfragen](Fragen/Reife-undDiplomprüfungsfragen/index.md)
+* [Schaltungen im Browser (Wsr1, Gsr1, Dsr1, Elektronik1, Zp1)](Plugins/Schaltungen-Browser/index.md)
 * [Schul-Administrator](admin/Schul-Administrator/index.md)
 * [Schul-Konfiguration](admin/global/Schul-Konfiguration/index.md)
 * [Schul-Transfer (Setup-Service)](Administration/Setup-Service/Schul-Transfer/index.md)

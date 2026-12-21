@@ -3,6 +3,8 @@
 
 Zeichnet lineare elektrische Schaltungen und liefert auch das mathematische Modell in Form von Maxima-Befehlen.
 
+**Neu:** [Wsr1](../Schaltungen-Browser/index.md) rechnet gleich, zeichnet aber im Browser (Layout-Befehle, Eingaben im Bode- und Zeigerdiagramm).
+
 ### Definition der Schaltung
 #### Schaltungselemente
 Die Schaltung wird im Plugindialog über einen String(Zeichenkette) definiert, wobei folgende Zeichen definiert sind:

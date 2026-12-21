@@ -48,6 +48,7 @@ Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
 | Achse `...,zoom=von..bis` | Bereich einer Achse, der beim Zoomen und Verschieben nicht verlassen werden darf, mit Einheit | `t:0s,10ms,zoom=0s..100ms` |
 | `scale2=axis` oder `legend` | Zweite Einheit in der komplexen Ebene bzw. bei `xy`: eigene Skala rechts und oben (`axis`, Standard) oder Maßstab in der Legende (`legend`) | `scale2=legend` |
 | `equal=on` oder `off` | Maßstab 1:1 ein- oder ausschalten. Standard: `on` bei `xy` und Ortskurve, sonst `off` | `equal=off` |
+| `hide=f` (auch `hide=f,g`) | Die Funktion legt nur ihre Achse fest und wird weder gezeichnet noch in der Legende gezeigt; ihr Ausdruck wird nicht an den Browser geschickt. Gedacht für `input=sketch`, wenn die Achse der gesuchten Funktion gebraucht wird. | `u(t):=10V*sin(314Hz*t);hide=u;input=sketch` |
 
 ### Punkte und Vektoren als Vektor angeben
 

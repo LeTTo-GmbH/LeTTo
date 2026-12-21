@@ -3,6 +3,8 @@
 
 Zeichnet Schaltungen der Drehstromtechnik.
 
+**Neu:** [Dsr1](../Schaltungen-Browser/index.md) rechnet gleich, zeichnet aber im Browser (Layout-Befehle, Eingaben im Bode- und Zeigerdiagramm).
+
 ### Definition der Schaltung
 Die Schaltung wird im Plugindialog über einen String(Zeichenkette) definiert, der Drehstromelemente durch Beistrich getrennt beinhaltet.<br>
 #### Drehstrom-Schaltungselemente

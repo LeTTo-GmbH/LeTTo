@@ -9,6 +9,7 @@
   * [Wsr](Wsr/index.md): zeichnet lineare elektrische Schaltungen und liefert auch die Maxima-Berechnung dazu  - siehe [Video](https://youtu.be/YL-T-61QUh4)
   * [Dsr](Dsr/index.md): zeichnet lineare Drehstromschaltungen und liefert auch die Maxima-Berechnung dazu  - siehe [Video](https://youtu.be/Z62GKTSbKDA)
   * [Elektronik](../Fragen/Elektronik/index.md): zeichnet elektroniksche Schaltungen mit OPV und Transistor
+  * [Wsr1, Gsr1, Dsr1, Elektronik1, Zp1](Schaltungen-Browser/index.md): die Schaltungs-Plugins mit Darstellung im Browser, Layout-Befehlen, Eingaben im Bode- und Zeigerdiagramm und Zeitverlauf (Gsr1)
   * [Zp](/notimplemented/index.md): zeichnet eine elektrische Schaltung als Zweipol auf den Bildschirm. Dieses Plugin ist nur aus Kompatibilitätsgründen  vorhanden. Es sollte statt dessen nur mehr "Wsr" verwendet werden.
   * [SourceCode](CodeCheck/index.md): automatische Bewertung von Sourcecode(aktuell nur Java)
   * [Graph](Graph/index.md): zeichnet ein Zeitsignal in ein virtuelles Oszilloskop  - siehe [Video](https://youtu.be/O7dSg1LACq8)

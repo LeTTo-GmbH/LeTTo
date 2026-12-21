@@ -6,6 +6,8 @@
 
 siehe auch: [Plugins](../index.md)
 
+**Neu:** [Gsr1](../Schaltungen-Browser/index.md) rechnet gleich, zeichnet aber im Browser und kann Schaltvorgänge (Zeitverlauf).
+
 ### Definition der Schaltung
 #### Schaltungselemente
 Die Schaltung wird im Plugindialog über einen String(Zeichenkette) definiert, wobei folgende lineare Bauteile definiert sind:
