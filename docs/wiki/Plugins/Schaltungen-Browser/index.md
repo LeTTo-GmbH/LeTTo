@@ -61,7 +61,8 @@ Unbekannte Namen oder Winkel erscheinen als Warnung unter der Vorschau.
 ## Bode-Diagramm, Ortskurve und Zeigerdiagramm
 Im Stil modern zeichnet [EasyPlot](../EasyPlot/index.md) Bode-Diagramm und Ortskurve, [Vect](../Vect/index.md) das
 Zeigerdiagramm (zoomen, verschieben, messen). Nach einem `;` im PIG-Tag kann eine Eingabe des Schülers angegeben werden;
-das Eingabeelement der Teilfrage muss dann auf **Plugin** stehen.
+das Eingabeelement der Teilfrage muss dann auf **Plugin** stehen. Beurteilt wird die Eingabe, wenn diese Angaben (z. B.
+`zd UI;input=zd`) als Parameter des Plugins in der Teilfrage eingetragen sind; ein PIG-Tag im Text zeigt nur das Bild.
 
 | Angabe | Eingabe | Beispiel |
 |---|---|---|
