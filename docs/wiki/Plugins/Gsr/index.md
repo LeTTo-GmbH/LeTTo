@@ -154,7 +154,7 @@ Beispiele:
 
 | Plugin-Definition | PIG-Tag                                                                                                      | Bild                                                                        |
 |-------------------|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| ,R,R,,R,LL;Ia     | S w,w50;loop(2.5,1.5,0.6,tex="I");loop(7.5,1.5,0.6,tex="II");circle(5,4,0.3,color=red);text(5,4.7,tex="III") | <br>![200px-ClipCapIt-200603-133148.PNG](200px-ClipCapIt-200603-133148.PNG) |
+| ,R,R,,R,LL;Ia     | S w,w50;loop(2.5,1.5,0.6,tex='I');loop(7.5,1.5,0.6,tex='II');circle(5,4,0.3,color=red);text(5,4.7,tex='III') | <br>![200px-ClipCapIt-200603-133148.PNG](200px-ClipCapIt-200603-133148.PNG) |
 
 
 #### Maximafeld
