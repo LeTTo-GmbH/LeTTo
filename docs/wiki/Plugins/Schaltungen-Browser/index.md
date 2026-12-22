@@ -14,6 +14,7 @@ siehe auch: [Plugins](../index.md), [EasyPlot](../EasyPlot/index.md), [Vect](../
 |---|---|---|
 | `stil=modern` | Standard: geglättete Linien, schlanke Pfeile, TeX-Beschriftung | `U,R1,R2;stil=modern` |
 | `stil=alt` | Bild wie bisher (pixelgleich zum alten Plugin) | `[PIG plugin1 "S W;stil=alt"/]` |
+| `unitstyle=slash` | Einheit an den Achsen der Diagramme als *U/V* statt *U in V* (Standard: `unitstyle=in`) | `R1+C1;unitstyle=slash` |
 
 Der Stil kann in der Konfiguration (gilt für alle Bilder) oder im PIG-Tag (nur dieses Bild) angegeben werden; `style=` ist gleichwertig.
 
@@ -68,6 +69,10 @@ das Eingabeelement der Teilfrage muss dann auf **Plugin** stehen.
 | `input=sketch` | Verlauf skizzieren | `[PIG plugin1 "bode UC1,W;input=sketch"/]` |
 | `input=zd` | alle Zeiger außer dem Bezugszeiger einzeichnen | `[PIG plugin1 "zd UI;input=zd"/]` |
 | `input=zd(UR1,IC1)` | nur diese Zeiger, die anderen sind vorgegeben | `[PIG plugin1 "zd UI;input=zd(UR1,IC1);bezug=UQ1"/]` |
+
+Das Zeigerdiagramm liegt in der komplexen Ebene (waagrecht Re, senkrecht Im). Die Skala der Spannungen steht links und
+unten, die der Ströme rechts und oben. Mit Umschalt+Mausrad (oder `U+` / `U−`) werden nur die Spannungen gezoomt, mit
+Strg+Mausrad (oder `I+` / `I−`) nur die Ströme, mit dem Mausrad allein beide.
 
 Beim Zeigerdiagramm werden Richtung und Länge der Zeiger bewertet, nicht ihr Ort. Weitere EasyPlot-Optionen (`score=`, `zoom=` …) werden weitergegeben.
 

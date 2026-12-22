@@ -46,6 +46,25 @@ Vektor `[x,y]` oder als Vektorvariable aus der Berechnung angegeben werden: `vec
 Zusammengesetzte Einheiten stehen wie überall in LeTTo in Hochkommas: `500'V/m'`, `3'm/s'`, `4.5'm/s^2'`.
 Ohne Hochkommas wird z. B. `500V/m` nicht als Wert mit Einheit erkannt, der Maßstab gilt dann als fehlerhaft.
 
+## Zeigerdiagramme
+
+Mit `komplex` wird die komplexe Ebene gezeichnet: waagrecht der Realteil (Re), senkrecht der Imaginärteil (Im).
+Zeiger in der Einheit der Achsen (z. B. V) haben ihre Skala links und unten, Zeiger mit einer anderen Einheit
+(z. B. A) rechts und oben. Beide Skalen haben denselben Nullpunkt und sind für Re und Im gleich geteilt.
+Fußpunkte werden in der Einheit der Achsen angegeben, `vscale=` legt den Startmaßstab der zweiten Größe fest.
+
+| Bedienung | Wirkung |
+|---|---|
+| Mausrad | beide Größen zoomen |
+| Umschalt+Mausrad oder `U+` / `U−` | nur die Größe der Achsen (Spannung) |
+| Strg+Mausrad oder `I+` / `I−` | nur die zweite Größe (Strom) |
+
+```
+komplex;x:-2V,12V;y:-6V,8V;vscale=I:0.1A;
+vec(0V,0V,8V,0V,color=blue,tex="\underline U_R");vec(8V,0V,0V,6V,color=blue,tex="\underline U_L");
+vec(0V,0V,0.5A,0A,color=red,tex="\underline I")
+```
+
 ## Vektorfelder
 Ein Vektorfeld wird aus **Bausteinen** zusammengesetzt. Der erste Parameter jedes Bausteins ist der **Name des Feldes**:
 Bausteine mit gleichem Namen werden überlagert (z. B. zwei Ladungen), verschiedene Namen ergeben eigene Felder mit eigener

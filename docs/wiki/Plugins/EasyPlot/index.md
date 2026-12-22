@@ -43,6 +43,8 @@ Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
 | Parameter | Beschreibung | Beispiel |
 |---|---|---|
 | `xy` (oder `kartesisch`) | Kartesisches Koordinatensystem: beide Achsen gleichberechtigt, standardmäßig 1:1. Zwei Einheiten werden über Farben und Legende unterschieden. | `f(x):=x^2;xy` |
+| `unitstyle=in` oder `slash` | Schreibweise der Einheit an den Achsen: *U in V* (`in`, Standard) oder *U/V* (`slash`) | `unitstyle=slash` |
+| `komplex` | Komplexe Ebene für Zeigerdiagramme mit den Achsen Re und Im und getrennt zoombaren Skalen für zwei Größen, siehe [Vect](../Vect/index.md#zeigerdiagramme) | `komplex;x:-10V,10V;y:-10V,10V` |
 | `zoom=on`, `off`, `x`, `y`, `xy` | Zoomen und Verschieben ein- oder ausschalten oder nur in eine Richtung erlauben. Standard: `on` | `zoom=x` |
 | `zoom=a..b` | Grenzen des Zoomfaktors bezogen auf die Startansicht: `a` ist der kleinste sichtbare Ausschnitt (0.1 = zehnfach vergrößert), `b` der größte (10 = zehnfach verkleinert). Standard: `0.1..10` | `zoom=0.5..4` |
 | Achse `...,zoom=von..bis` | Bereich einer Achse, der beim Zoomen und Verschieben nicht verlassen werden darf, mit Einheit | `t:0s,10ms,zoom=0s..100ms` |
