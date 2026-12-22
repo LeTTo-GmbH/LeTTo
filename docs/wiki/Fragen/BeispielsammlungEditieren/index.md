@@ -60,7 +60,7 @@ Bei Mehrfachberechnungsfragen ist dieses Feld gesperrt und die Punkteanzahl wird
 Gesamtpunktezahl aus allen Teilfragen berechnet.
 
 #### Penalty ####
-Abzug, der bei einer falschen Beantwortung im [Rechenübungs- oder Hausübungmodus](../../Tests/Online-Tests/index.md#testart) pro Versuch 
+Abzug, der bei einer falschen Beantwortung im [Rechenübungs- oder Hausübungmodus](../../Tests/Online-Tests/index.md#art-der-aktivität) pro Versuch 
 abgezogen wird.
 
 #### EinheitenFehler ####
@@ -76,7 +76,7 @@ Das Beispiel hat 4 Punkte, der EH-Faktor ist 0.1.
 Gibt nun der Schüler statt 0.2A den Wert 0.2V an, so erhält er 4*(1-0.1) = 3.6 Punkte.
 Gibt der Schüler einen falschen Einheitenvorsatz wie 0.2mA an, so erhält er keine Punkte, da der Wert falsch ist!
 
-Siehe auch [Einheiten](../../Berechnungen/Einheit/index.md), [Einheiteneinstellungen](../../Tests/Online-Tests/index.md#einheiteneinstellungen)!
+Siehe auch [Einheiten](../../Berechnungen/Einheit/index.md), [Online-Aktivitäten](../../Tests/Online-Tests/index.md)!
 
 #### Checkbox Parser ####
 Ist diese Checkbox ausgewählt, dann wird beim Berechnen der symbolischen Lösung für das Ergebnis der Frage und 

@@ -1,10 +1,10 @@
-# Test beurteilen
+# Aktivität beurteilen
 
 LeTTo beurteilt Berechnungs-, Multiple-Choice-, Zuordnungs- und Lückentextfragen automatisch. Der Lehrer kontrolliert
-die Ergebnisse in den [Test-Ergebnissen](../Test-Ergebnisse/index.md) und korrigiert sie bei Bedarf – vor allem bei
+die Ergebnisse in den [Ergebnissen der Aktivität](../Test-Ergebnisse/index.md) und korrigiert sie bei Bedarf – vor allem bei
 Freitextfragen, abgegebenen Dateien und fehlerhaften Fragen. Geöffnet werden die Ergebnisse im Menü unter dem Namen der
 Aktivität (**Ergebnisse**), über das Listen-Symbol im Dialog [Aktivität bearbeiten](../../Bibliothek/Aktivitaeten/index.md#aktivität-bearbeiten)
-der Bibliothek oder über die Testnote im [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md#online-tests).
+der Bibliothek oder über die Note der Aktivität im [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md#online-tests).
 
 ## Ergebnisse kontrollieren
 
@@ -54,12 +54,12 @@ festgelegte Beurteilungen bleiben dabei erhalten.
 
 ## Note im Katalog
 
-Die Note des Tests erscheint im [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md#online-tests) des Gegenstandes.
+Die Note der Aktivität erscheint im [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md#online-tests) des Gegenstandes.
 Wie stark sie in die Gesamtnote eingeht, legen die Gewichtung der Aktivität und die
 [Beurteilungskonfiguration](../../Konfiguration/Beurteilung/index.md) fest.
 
 ### siehe auch
 
-* [Test beenden](../Testbeenden/index.md)
-* [Test-Ergebnisse](../Test-Ergebnisse/index.md)
-* [Testprotokoll](../Test-Ergebnisse/index.md#testprotokoll)
+* [Aktivität beenden](../Testbeenden/index.md)
+* [Ergebnisse der Aktivität](../Test-Ergebnisse/index.md)
+* [Protokoll der Aktivität](../Test-Ergebnisse/index.md#testprotokoll)

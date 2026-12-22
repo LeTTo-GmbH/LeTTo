@@ -1,6 +1,6 @@
-# Test anlegen
+# Aktivität anlegen
 
-Ein Online-Test (allgemein eine **Online-Aktivität**: Test, Hausübung, Rechenübung, Schularbeit …) wird in der LeTTo-App
+Eine **Online-Aktivität** (Test, Hausübung, Rechenübung, Schularbeit …) wird in der LeTTo-App
 für einen Gegenstand einer Klasse angelegt. Das geht an zwei Stellen:
 
 ## In der Bibliothek
@@ -44,7 +44,7 @@ Einstellung, unter [Aktivitäts-Einstellungen](../Online-Tests/index.md#aktivit�
 
 * **Aktivitäts-Bezeichnung** eingeben (ohne `/` und `\`) und die **Art der Aktivität** wählen.
 * **Sichtbar für Schüler** ist bei einer neuen Aktivität schon angehakt. Das Häkchen entfernen, wenn die Schüler den
-  Test erst sehen sollen, wenn er fertig ist. Die Sichtbarkeit lässt sich später jederzeit umschalten.
+  Aktivität erst sehen sollen, wenn sie fertig ist. Die Sichtbarkeit lässt sich später jederzeit umschalten.
 * Bei Bedarf Zeitbegrenzung, Passwort, [IP-Einschränkung](../IP-Einschränkung/index.md), Fokusverlust usw. einstellen.
 
 Mit **Speichern** wird die Aktivität angelegt. Sie ist danach gleich **zur Bearbeitung festgelegt**: Die App wechselt in
@@ -57,8 +57,8 @@ Kollegen, siehe [Aktivitätskopie](../../Bibliothek/Aktivitaeten/index.md#aktivi
 ## Weiter mit
 
 * [Fragen zur Aktivität hinzufügen](../BeispielezuTesthinzufügen/index.md)
-* [Testbearbeitung fortsetzen](../Testbearbeitungfortsetzen/index.md), wenn ein schon vorhandener Test geändert werden soll
-* [Test ausführen](../Testausführen/index.md)
+* [Bearbeitung einer Aktivität fortsetzen](../Testbearbeitungfortsetzen/index.md), wenn eine schon vorhandene Aktivität geändert werden soll
+* [Aktivität durchführen](../Testausführen/index.md)
 
 ### siehe auch
 

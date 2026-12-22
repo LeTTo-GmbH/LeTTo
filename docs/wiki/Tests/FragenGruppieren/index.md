@@ -7,7 +7,7 @@ zu einem Thema für jeden Schüler zwei gezogen.
 ## Voraussetzungen
 
 * Die Aktivität muss sich im Modus **Testbearbeitung** befinden (Link „Aktivität zur Bearbeitung festlegen“, siehe
-  [Beispiele zu Test hinzufügen](../BeispielezuTesthinzufügen/index.md)). Die Fragen der Aktivität werden dann in der
+  [Fragen zu einer Aktivität hinzufügen](../BeispielezuTesthinzufügen/index.md)). Die Fragen der Aktivität werden dann in der
   Frageliste angezeigt.
 * Die Fragen, die gruppiert werden sollen, sind bereits in der Aktivität enthalten.
 
@@ -49,6 +49,6 @@ Damit alle Schüler gleich viele Punkte erreichen können, sollten **alle Fragen
 
 ## Siehe auch
 
-* [Beispiele zu Test hinzufügen](../BeispielezuTesthinzufügen/index.md)
-* [Test anlegen](../Testanlegen/index.md)
-* [Test-Ergebnisse](../Test-Ergebnisse/index.md)
+* [Fragen zu einer Aktivität hinzufügen](../BeispielezuTesthinzufügen/index.md)
+* [Aktivität anlegen](../Testanlegen/index.md)
+* [Ergebnisse einer Aktivität](../Test-Ergebnisse/index.md)

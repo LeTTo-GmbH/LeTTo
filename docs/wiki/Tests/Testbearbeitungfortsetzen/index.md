@@ -1,6 +1,6 @@
-# Testbearbeitung fortsetzen
+# Bearbeitung einer Aktivität fortsetzen
 
-Um bei einem bestehenden Test (einer Online-Aktivität) Fragen hinzuzufügen, zu entfernen oder umzustellen, wird er
+Um bei einer bestehenden Online-Aktivität Fragen hinzuzufügen, zu entfernen oder umzustellen, wird sie
 wieder **zur Bearbeitung festgelegt**. Dafür gibt es mehrere Wege:
 
 ## In der Bibliothek
@@ -31,11 +31,11 @@ In allen Fällen öffnet sich die Seite [Fragen der Aktivität](../../Bibliothek
 und die Kopfzeile der Bibliothek zeigt Name und Punkte der Aktivität. Weiter mit
 [Fragen zur Aktivität hinzufügen](../BeispielezuTesthinzufügen/index.md).
 
-**Achtung:** Haben Schüler den Test schon begonnen, ändern neue oder entfernte Fragen deren Versuche nicht mehr. Wird
+**Achtung:** Haben Schüler die Aktivität schon begonnen, ändern neue oder entfernte Fragen deren Versuche nicht mehr. Wird
 eine Frage geändert, bekommen Aktivitäten mit bestehenden Ergebnissen automatisch eine Kopie der alten Version (siehe
 [Fragen bearbeiten und entkoppeln](../../Bibliothek/Aktivitaeten/index.md#fragen-bearbeiten-und-entkoppeln)).
 
 ### siehe auch
 
-* [Test anlegen](../Testanlegen/index.md)
+* [Aktivität anlegen](../Testanlegen/index.md)
 * [Testbearbeitung fortsetzen in der alten Oberfläche](../Testbearbeitungfortsetzen-alt/index.md)

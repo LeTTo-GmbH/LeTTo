@@ -19,7 +19,7 @@ Spalte.
 * **Noten** – optional die Noten aller Schüler in alphabetischer Reihenfolge, durch Beistrich getrennt
 * **Aufgabenstellung** – Thema bzw. Beschreibung der Übung
 * **Beurteilungsart** – **Labor**; die Teilnoten kommen aus dem [Labor-Schema](../LaborBenotung/index.md#beurteilungsschema-für-das-labor)
-* **Online-Aktivitäten zu dieser Beurteilung** – für Teilnoten mit `*` (hier die Prüfung) kann gleich ein Online-Test
+* **Online-Aktivitäten zu dieser Beurteilung** – für Teilnoten mit `*` (hier die Prüfung) kann gleich eine Online-Aktivität
   angelegt werden, siehe [Labor Übungstest](../LaborÜbungstest/index.md)
 * **Kompetenzen / Deskriptoren** – optional die Zuordnung zu einer Kompetenz des Lehrplans
 

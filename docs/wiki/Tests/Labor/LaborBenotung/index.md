@@ -21,7 +21,7 @@ Beistriche getrennt, zB.
 | Zeichen | Bedeutung |
 |---|---|
 | Zahl am Ende | **Gewichtung** der Teilnote. Im Beispiel zählt die Prüfung 2-fach, die Mitarbeit 4-fach und das Protokoll 3-fach. Ohne Zahl gilt 1. |
-| `*` | Für diese Teilnote kann ein **Online-Test** angelegt werden (zB. Einstiegstest), siehe [Labor Übungstest](../LaborÜbungstest/index.md). Die Note des Tests wird automatisch übernommen. |
+| `*` | Für diese Teilnote kann eine **Online-Aktivität** angelegt werden (zB. ein Einstiegstest), siehe [Labor Übungstest](../LaborÜbungstest/index.md). Ihre Note wird automatisch übernommen. |
 | `!` | **verpflichtende** Teilnote – solange sie fehlt (zB. das Protokoll), gilt die Laborübung als unvollständig und wird im Katalog markiert. |
 | `#` | **Gruppenbeurteilung** – die Teilnote kann beim Bewerten mit einem Klick für alle Schüler derselben Gruppe übernommen werden. |
 
@@ -49,7 +49,7 @@ Ein Klick auf die Zelle eines Schülers in der Spalte der Laborübung öffnet de
   Gruppe.
 * **∑** zeigt die errechnete Note der Laborübung. Im Feld **Prozent / Note** kann sie überschrieben bzw. als
   Summennote direkt eingegeben werden.
-* Teilnoten mit Online-Test werden aus dem Test übernommen.
+* Teilnoten mit Online-Aktivität werden aus der Aktivität übernommen.
 
 ## Gewichtung der Lehrernoten bei Team-Teaching
 

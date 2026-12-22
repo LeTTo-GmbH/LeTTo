@@ -1,11 +1,11 @@
-# Test beenden
+# Aktivität beenden
 
-Ein Test (eine Online-Aktivität) wird vom Lehrer **beendet**. Erst dann werden alle Versuche abgeschlossen und
+Eine Online-Aktivität wird vom Lehrer **beendet**. Erst dann werden alle Versuche abgeschlossen und
 beurteilt, und die Schüler sehen ihre Ergebnisse mit den richtigen Lösungen.
 
 ## Beenden
 
-Der **Stopp**-Knopf steht in den [Test-Ergebnissen](../Test-Ergebnisse/index.md#aktivität-beenden) in der Symbolleiste
+Der **Stopp**-Knopf steht in den [Ergebnissen der Aktivität](../Test-Ergebnisse/index.md#aktivität-beenden) in der Symbolleiste
 und auf der Seite der Aktivität ([Ansicht des Lehrers](../../Schueler/AktivitaetStart/index.md#ansicht-des-lehrers)).
 
 | Symbol | Zustand |
@@ -14,7 +14,7 @@ und auf der Seite der Aktivität ([Ansicht des Lehrers](../../Schueler/Aktivitae
 | rotes Stopp-Symbol, gefüllt | der Bereich ist geöffnet – ein Klick schließt ihn |
 | grünes Häkchen | die Aktivität ist beendet (Datum im Tooltip) – ein Klick erlaubt erneutes Beenden bzw. Neubeurteilen |
 
-![Bereich Testergebnisse freigeben in den Test-Ergebnissen](aktivitaet-beenden.png)
+![Bereich Testergebnisse freigeben in den Ergebnissen der Aktivität](aktivitaet-beenden.png)
 
 Im Bereich **Testergebnisse freigeben**:
 
@@ -27,7 +27,7 @@ Im Bereich **Testergebnisse freigeben**:
 Nach dem Beenden wird die Seite mit dem neuen Zustand neu geladen.
 
 **Achtung:** Eingaben, die Schüler im Moment des Beendens noch nicht gespeichert haben, gehen verloren. Gespeichert wird
-beim Wechsel der Frage, mit **Speichern**, **Prüfen** und bei der Abgabe. Den Test daher erst nach einer Ankündigung
+beim Wechsel der Frage, mit **Speichern**, **Prüfen** und bei der Abgabe. Die Aktivität daher erst nach einer Ankündigung
 beenden, wenn noch Schüler arbeiten.
 
 ## Einzelnen Versuch beenden
@@ -45,9 +45,9 @@ den Versuch dieses Schülers.
 Ist in den Einstellungen **Keine Beurteilung anzeigen** gesetzt, sehen die Schüler nach der Abgabe keine Note, sondern
 erst nach dem Beenden – sinnvoll zB. bei Freitextfragen, die noch korrigiert werden.
 
-Weiter mit [Test beurteilen](../Testbeurteilen/index.md).
+Weiter mit [Aktivität beurteilen](../Testbeurteilen/index.md).
 
 ### siehe auch
 
-* [Test-Ergebnisse](../Test-Ergebnisse/index.md)
+* [Ergebnisse der Aktivität](../Test-Ergebnisse/index.md)
 * [Online-Aktivitäten](../Online-Tests/index.md#aktivitäts-ergebnisse)

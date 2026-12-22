@@ -33,7 +33,7 @@ Manche Seiten haben zusätzliche Knöpfe in der Titelzeile, zB. **Alles anzeigen
 
 Oben im Menü stehen die Schule, der Name des angemeldeten Benutzers und die Adresse des LeTTo-Servers. Hat ein Lehrer
 oder Administrator die Rolle eines anderen Benutzers angenommen (zB. **Anmelden** als Schüler in den
-[Test-Ergebnissen](../../Tests/Test-Ergebnisse/index.md#aktionen-eines-versuchs)), erscheint **Rolle: …** – ein Klick
+[Ergebnissen einer Aktivität](../../Tests/Test-Ergebnisse/index.md#aktionen-eines-versuchs)), erscheint **Rolle: …** – ein Klick
 darauf wechselt zurück zum ursprünglichen Benutzer.
 
 ![Menü für Lehrer mit aufgeklappter Konfiguration](menue-lehrer.png)
@@ -49,7 +49,7 @@ darauf wechselt zurück zum ursprünglichen Benutzer.
 | **Logout** | vom System abmelden |
 
 Ist eine Aktivität geöffnet, zeigt das Menü darunter ihren Namen mit den Punkten **Ergebnisse**
-([Test-Ergebnisse](../../Tests/Test-Ergebnisse/index.md)), **Einstellungen**
+([Ergebnisse einer Aktivität](../../Tests/Test-Ergebnisse/index.md)), **Einstellungen**
 ([Aktivität bearbeiten](../../Beurteilungen/Katalog/OnlineAktivitaet/index.md)) und **Fragen bearbeiten**
 ([Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität) in der Bibliothek).
 

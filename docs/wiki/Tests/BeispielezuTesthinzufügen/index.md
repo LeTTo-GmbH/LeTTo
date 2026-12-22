@@ -1,4 +1,4 @@
-# Beispiele zu Test hinzufügen
+# Fragen zu einer Aktivität hinzufügen
 
 Fragen (Beispiele) werden in der [Bibliothek](../../Bibliothek/index.md) zu einer Online-Aktivität hinzugefügt.
 
@@ -17,13 +17,13 @@ der Kopfzeile der Bibliothek: Dort stehen der **Name und die Punkte** der Aktivi
 
 Festgelegt wird die Aktivität durch
 
-* [Test anlegen](../Testanlegen/index.md) – eine neue Aktivität ist gleich in Bearbeitung,
-* [Testbearbeitung fortsetzen](../Testbearbeitungfortsetzen/index.md) – eine bestehende Aktivität wählen.
+* [Aktivität anlegen](../Testanlegen/index.md) – eine neue Aktivität ist gleich in Bearbeitung,
+* [Bearbeitung einer Aktivität fortsetzen](../Testbearbeitungfortsetzen/index.md) – eine bestehende Aktivität wählen.
 
 ## Fragen hinzufügen
 
 1. In der Bibliothek den Ordner mit den gewünschten Fragen öffnen bzw. die Fragen [suchen](../../Bibliothek/Suche/index.md).
-2. In der Kachel der Frage auf **+ Aktivität** klicken. Hat die Aktivität mehrere Testgruppen oder Bereiche, wird das
+2. In der Kachel der Frage auf **+ Aktivität** klicken. Hat die Aktivität mehrere Gruppen oder Bereiche, wird das
    Ziel gewählt. Statt **+ Aktivität** zeigt die Kachel danach den Bereich, in dem die Frage liegt.
 3. Mehrere Fragen auf einmal: [Mehrere auswählen](../../Bibliothek/Fragen/index.md#mehrere-fragen-auswählen) und
    **Zur Aktivität hinzufügen**.
@@ -57,5 +57,5 @@ gruppiert werden – siehe [Fragen in Aktivität gruppieren](../FragenGruppieren
 ### siehe auch
 
 * [Aktivitäten in der Bibliothek](../../Bibliothek/Aktivitaeten/index.md)
-* [Test ausführen](../Testausführen/index.md)
+* [Aktivität durchführen](../Testausführen/index.md)
 * [Beispiele zu Test hinzufügen in der alten Oberfläche](../BeispielezuTesthinzufügen-alt/index.md)

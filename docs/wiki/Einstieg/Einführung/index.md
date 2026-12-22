@@ -31,26 +31,26 @@ Fragen werden in der [Bibliothek](../../Bibliothek/index.md) (Menüpunkt **Bibli
 [Fragetypen](../../Fragen/Fragetypen/index.md); Zahlenwerte und Berechnungen werden über
 [Datensätze](../../Berechnungen/Datensätze/index.md) und [Berechnungen](../../Berechnungen/index.md) definiert.
 
-## Online-Test erstellen
+## Online-Aktivität erstellen
 
-1. [Test anlegen](../../Tests/Testanlegen/index.md) – in der Bibliothek oder auf der Seite des Gegenstandes
+1. [Aktivität anlegen](../../Tests/Testanlegen/index.md) – in der Bibliothek oder auf der Seite des Gegenstandes
 2. [Fragen zur Aktivität hinzufügen](../../Tests/BeispielezuTesthinzufügen/index.md)
-3. Später weiterarbeiten: [Testbearbeitung fortsetzen](../../Tests/Testbearbeitungfortsetzen/index.md)
+3. Später weiterarbeiten: [Bearbeitung einer Aktivität fortsetzen](../../Tests/Testbearbeitungfortsetzen/index.md)
 
-## Online-Test mit Schülern durchführen
+## Online-Aktivität mit Schülern durchführen
 
-Wie ein Test sichtbar gemacht, gestartet und von den Schülern bearbeitet wird, steht unter
-[Test ausführen](../../Tests/Testausführen/index.md). Am Ende wird er [beendet](../../Tests/Testbeenden/index.md), damit
+Wie eine Aktivität sichtbar gemacht, gestartet und von den Schülern bearbeitet wird, steht unter
+[Aktivität durchführen](../../Tests/Testausführen/index.md). Am Ende wird er [beendet](../../Tests/Testbeenden/index.md), damit
 die Schüler ihre Ergebnisse sehen.
 
 ## Ergebnisse
 
-Die [Test-Ergebnisse](../../Tests/Test-Ergebnisse/index.md) zeigen alle Versuche mit Punkten und Note; wie
-Ergebnisse kontrolliert und korrigiert werden, steht unter [Test beurteilen](../../Tests/Testbeurteilen/index.md).
+Die [Ergebnisse einer Aktivität](../../Tests/Test-Ergebnisse/index.md) zeigen alle Versuche mit Punkten und Note; wie
+Ergebnisse kontrolliert und korrigiert werden, steht unter [Aktivität beurteilen](../../Tests/Testbeurteilen/index.md).
 
 ## Katalogführung
 
-Online-Tests, Mitarbeit, Schularbeiten und andere Leistungen werden im
+Online-Aktivitäten, Mitarbeit, Schularbeiten und andere Leistungen werden im
 [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md) des Gegenstandes zusammengeführt. Wie die Gesamtnote
 berechnet wird, legt die [Beurteilungskonfiguration](../../Konfiguration/Beurteilung/index.md) fest.
 

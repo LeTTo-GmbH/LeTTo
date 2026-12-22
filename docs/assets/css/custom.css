@@ -205,3 +205,18 @@ tbody tr:nth-child(odd) {
 .wiki-unterseiten h2 {
     font-size: 1.1em;
 }
+/* Unterseiten sind ein <nav>: die weißen Links der Titelleiste (nav a) hier nicht übernehmen */
+.wiki-unterseiten {
+    display: block;
+}
+.wiki-unterseiten a,
+.wiki-unterseiten a:visited {
+    color: #0645ad;
+    text-decoration: underline;
+    font-size: inherit;
+    padding: 0;
+}
+.wiki-unterseiten a:hover {
+    color: #0b0080;
+    background: none;
+}

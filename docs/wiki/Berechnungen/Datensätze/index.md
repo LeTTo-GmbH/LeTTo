@@ -2,7 +2,13 @@
 [Datensätze definieren](../Datensätzedefinieren/index.md)
 
 Datensatz ist in LeTTo ein Synonym für Variable. Diese können dazu verwendet werden, um Beispiele mit unterschiedlichen Zahlenwerten, durchgerechneten Images und alternativen Lösungen zu erstellen. 
-Der [Lösungsweg der Beispiele](../index.md) wird im Maxima-Eingabefeld definiert und führt zu einer geschlossenen mathematischen Lösung, in die dann zur Laufzeit des Tests Zahlenwerte eingesetzt werden, die in den Datensätzen definiert wurden. Bei der [Erstellung von Datensätzen](../Datensätzedefinieren/index.md) werden immer 40 Wertepaare erzeugt, die bei Tests dann zufällig zugewiesen werden.
+Der [Lösungsweg der Beispiele](../index.md) wird im Maxima-Eingabefeld definiert und führt zu einer geschlossenen mathematischen Lösung, in die dann zur Laufzeit der Aktivität Zahlenwerte eingesetzt werden, die in den Datensätzen definiert wurden. Bei der [Erstellung von Datensätzen](../Datensätzedefinieren/index.md) werden immer 40 Wertepaare erzeugt, die bei Aktivitäten dann zufällig zugewiesen werden.
+
+![Datensätze im Editor der Bibliothek](editor-datensaetze.png)
+
+1. **Fragetext** – die Variable `{D}` (gelb) wird für jeden Schüler durch einen Zahlenwert ersetzt
+2. **Datensätze** – die Variable `D` mit dem Bereich `I30-50` (ganze Zahlen von 30 bis 50) und der Einheit `mm`
+3. **Maxima** – der Lösungsweg rechnet mit der Variable ohne Klammern: `r:D/2`, `u:D*%pi`
 
 ## Verwendung von Variablen
 Im Fragentext können Sie Variable verwenden, indem sie die Bezeichnung des Datensatzes in geschwungene Klammern setzen und den Datensatz in der Tabelle **Datensätze** des [Editors](../../Bibliothek/Editor/index.md) anlegen – am einfachsten mit **F2** direkt nach dem Variablennamen im Fragetext:
