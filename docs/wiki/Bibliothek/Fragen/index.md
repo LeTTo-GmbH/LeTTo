@@ -24,6 +24,24 @@ Wird gerade eine [Aktivität bearbeitet](../Aktivitaeten/index.md), haben die Ka
 **+ Aktivität**, und Fragen, die schon in einer anderen Aktivität dieses Fachs verwendet werden, sind mit
 **Schon verwendet in …** gekennzeichnet.
 
+## Sortierung der Ansicht
+
+Der Knopf mit den Pfeilen über den Kacheln (Tooltip „Fragen sortieren“) öffnet ein Menü, das die **Anzeige** der Fragen
+sortiert – die Reihenfolge im Ordner bleibt dabei unverändert:
+
+* **wie im Ordner** – die gespeicherte Reihenfolge (der Knopf ist dann grau)
+* **nach Nummer im Namen**, **nach Kennung (A, B, C, H, T, E)**, **nach Fragetyp**, **nach Name (ohne Kennung)**
+* **Kennung im Namen anzeigen** bzw. **ausblenden** – zeigt die Namen mit oder ohne vorangestellte Kennung und Nummer
+* **Was bedeuten Kennung und Nummer?** – Erklärung: Kennung und Nummer sind Teil des Fragennamens, zB.
+  „B-012-Ohmsches Gesetz“. Der Buchstabe ist die Kennung (A leicht, B mittel, C schwer, H HTML-Frage, T Theorie mit
+  Interaktion, E Prüfungsfrage – nicht im Übungsmaterial, I Bild/Kachel), danach folgt eine mindestens dreistellige Nummer.
+* **Diese Sortierung als Reihenfolge im Ordner speichern** – übernimmt die angezeigte Reihenfolge dauerhaft in den Ordner
+* **Nummern nach dieser Reihenfolge neu vergeben** – nummeriert die Fragen 1, 2, 3 … in der Reihenfolge im Ordner neu
+  (nach Rückfrage; gesperrte Fragen oder Fragen ohne Rechte bleiben unverändert)
+
+Wird bei einer abweichenden Sortierung eine Frage verschoben, fragt die Bibliothek, ob die angezeigte Reihenfolge zur
+Reihenfolge im Ordner werden soll (**Übernehmen und verschieben**).
+
 ## Fragen verschieben
 
 Kacheln werden mit der Maus gezogen (am Handy: kurz halten und ziehen):

@@ -9,8 +9,9 @@
 ![Hilfe-Fenster der App](hilfe.png)
 
 1. **Hilfe in neuem Fenster öffnen**
-2. **Schließen**
-3. **LeTTo-Logo** – Impressum, Datenschutzerklärung und Barrierefreiheitserklärung
+2. **Schließen** (das Kreuz oben bzw. der Knopf **Schließen** unten)
+3. **LeTTo-Logo** (Tooltip „Impressum, Datenschutz und Barrierefreiheit“) – Impressum, Datenschutzerklärung und
+   Barrierefreiheitserklärung
 
 * Auch die [Bibliothek](../../Bibliothek/index.md) und der [Editor](../../Bibliothek/Editor/index.md) haben ein
   Fragezeichen mit der Hilfe zur jeweiligen Ansicht bzw. zum Fragetyp.

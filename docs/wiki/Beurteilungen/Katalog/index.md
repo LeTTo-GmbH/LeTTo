@@ -8,7 +8,7 @@ Je nach Schulform und Konfiguration wird ein Katalog für ein Semester oder für
 
 ## Übersicht und Aktionsbuttons
 
-Rechts oben befinden sich die wichtigsten Aktionen für den Katalog. Die Symbole sind absichtlich direkt bei den Beschreibungen abgebildet, damit sie in der Anwendung leicht wiedergefunden werden können.
+Rechts oben befinden sich die wichtigsten Aktionen für den Katalog. Die Symbole sind absichtlich direkt bei den Beschreibungen abgebildet, damit sie in der Anwendung leicht wiedergefunden werden können. Die Tooltips der Knöpfe lauten: **Klassenweise Beurteilung hinzufügen**, **Kompetenzorientierung** (Leistungsübersicht), **Anzeige-Konfiguration / Beurteilungsschema**, **Gemeinsamer Katalog aller Lehrer** und **Export / Import der Beurteilungen, Verwaltung von Aktivitäten**.
 
 ![Aktionsbuttons im Katalog](details/katalog-aktionsbuttons.png)
 
@@ -32,7 +32,7 @@ In der normalen Desktopansicht wird durch Anklicken eines Schülers eine neue [I
 
 #### Feedback an den Schüler
 
-Die **Sprechblase** neben dem Namen öffnet ein Textfeld für ein schriftliches Feedback an den Schüler (bis 4000 Zeichen,
+Die **Sprechblase** neben dem Namen (Tooltip „Feedback an den Schüler (sieht er bei seinen Beurteilungen)“) öffnet ein Textfeld für ein schriftliches Feedback an den Schüler (bis 4000 Zeichen,
 ein leeres Feld löscht das Feedback). Ist ein Feedback vorhanden, ist die Sprechblase gefüllt. Der Schüler sieht es in
 seiner Ansicht der Beurteilungen als Karte „Feedback deiner Lehrkraft“ – sofern die Noten im Beurteilungsschema für
 Schüler freigegeben sind.

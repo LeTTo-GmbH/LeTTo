@@ -4,8 +4,8 @@ Das Dashboard sammelt alle Informationen, was der Schüler zu tun hat.
 Von allen Gegenständen des akt. Schuljahres wird nach Aktivitäten gesucht, die zu erledigen sind.<br>
 ![img.png](img.png)
 
-Oben können Sie auswählen, ob sie die Übersicht über alle schon begonnenen Aktivitäten sehen wollen, 
-oder ob Sie eine Liste von allen noch nicht begonnenen Aktivitäten sehen wollen.<br>
+Oben können Sie auswählen, ob sie die Übersicht über alle schon begonnenen Aktivitäten sehen wollen,
+oder ob Sie eine Liste von allen noch nicht begonnenen Aktivitäten sehen wollen (Knopf **Nicht gestartete Aktivitäten**).<br>
 ![img_1.png](img_1.png)<br>
 Sollten die Listen zu lange und damit unübersichtlich sein, 
 dann können Sie über den Such-Button in der Titelzeile die Anzeige des Dashboards einschränken.<br>

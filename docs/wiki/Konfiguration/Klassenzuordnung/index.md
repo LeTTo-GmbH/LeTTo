@@ -36,4 +36,6 @@ Im Feld **Katalogzugriff** kann ein anderer Lehrer ausgewählt werden. Dadurch e
 
 ## Hinzugefügte Klassen/Fächer und fremde Kataloge
 
-Selbst hinzugefügte Zuordnungen werden separat geführt und können mit dem **Papierkorb** wieder gelöscht werden. Ebenso werden Zugriffe auf Kataloge anderer Lehrer aufgelistet; mit dem Papierkorb wird der fremde Katalog wieder zurückgegeben.
+Selbst hinzugefügte Zuordnungen werden separat geführt und können mit dem **Papierkorb** (Tooltip „Löschen“) wieder
+gelöscht werden. Ebenso werden Zugriffe auf Kataloge anderer Lehrer aufgelistet; mit dem Papierkorb bzw. dem Menüpunkt
+**Rechte für den fremden Katalog zurücknehmen** wird der fremde Katalog wieder zurückgegeben.

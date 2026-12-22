@@ -12,27 +12,32 @@ Die Namen der Schüler sind in den Screenshots durch „Schüler 1, 2, …“ er
 Rechts oben über der Tabelle:
 
 * **Beurteilungen** – öffnet alle Beurteilungen dieses Gegenstandes (Katalog).
-* **Daumen hoch** – alle Versuche neu beurteilen. Vom Lehrer festgelegte Beurteilungen bleiben erhalten.
-* **Diagramm** – Statistik über alle Noten und Prozentwerte, dort auch das [Testprotokoll](#testprotokoll).
+* **Daumen hoch** – alle Versuche neu beurteilen (Rückfrage „Alle Versuche neu beurteilen“, mit **Abbrechen** ohne
+  Änderung). Vom Lehrer festgelegte Beurteilungen bleiben erhalten.
+* **Diagramm** – Dialog **Statistikauswertung** über alle Noten und Prozentwerte, dort auch das
+  [Testprotokoll](#testprotokoll).
 * **Raster** (nur bei [gruppierten Fragen](../FragenGruppieren/index.md)) – gruppierte Fragen gemeinsam oder jede Frage
   einzeln anzeigen.
-* **Pfeile im Kreis** – automatisches Aktualisieren (Polling) der Ergebnisse ein- und ausschalten; sinnvoll, während
+* **Pfeile im Kreis** (Tooltip „Polling der Aktivitäts-Ergebnisse ein-/ausschalten“) – automatisches Aktualisieren
+  (Polling) der Ergebnisse ein- und ausschalten; sinnvoll, während
   eine Aktivität läuft.
-* **Liste** – die Beispielnummern der Schüler (Reihenfolge, in der der Schüler die Frage bekommen hat) in den
+* **Liste** (Tooltip „Beispielnummern der Schüler ein-/ausblenden“) – die Beispielnummern der Schüler (Reihenfolge, in der der Schüler die Frage bekommen hat) in den
   Ergebniszellen ein- oder ausblenden.
-* **Stift** – Eingabemodus **Punkte eingeben**: die Punkte je Frage direkt in der Tabelle eintragen, auch ohne
+* **Stift** (Tooltip „Eingabemodus: Punkte je Beispiel direkt in der Tabelle eintragen …“) – Eingabemodus
+  **Punkte eingeben**: die Punkte je Frage direkt in der Tabelle eintragen, auch ohne
   Versuch (Papiertest), siehe [Punkte eingeben](#punkte-eingeben).
 * **Uhr** (nur bei laufender Aktivität mit Zeitbegrenzung) – **Arbeitszeit verlängern**: neue Dauer in Minuten
   (1–600). Die Schüler bekommen die neue Zeit ohne Neuladen mit dem Hinweis „Die Arbeitszeit wurde auf … Minuten
   verlängert“.
 * **Stopp** – Aktivität beenden und die Ergebnisse für die Schüler freigeben. Das Symbol zeigt den Zustand der
   Aktivität (siehe [Aktivität beenden](#aktivität-beenden)).
-* **Teilen** – Dialog „Import / Export / Druck“ für die Ergebnisse. Die von den Schülern **abgegebenen Dateien**
+* **Teilen** (Tooltip „Datenimport / Export der Aktivitäts-Ergebnisse“) – Dialog
+  [Import / Export / Druck](#import--export--druck) für die Ergebnisse. Die von den Schülern **abgegebenen Dateien**
   werden nicht hier, sondern je Frage heruntergeladen: Klick auf die Spaltenüberschrift der Frage (Bp.1, Bp.2, …) und
   dort „Alle Schülerdokumente als ZIP downloaden“ (siehe [Tabelle](#tabelle)).
-* **Bilder / Raster** (violett, ganz rechts) – zwischen der Tabelle und der [Beispielansicht](#beispielansicht)
-  umschalten.
-* **Pfeil nach oben** – Symbolleisten ausblenden, um mehr Platz für die Tabelle zu haben; eingeblendet werden sie
+* **Bilder / Raster** (violett, ganz rechts; Tooltip „Ansicht nach Beispielen: Vorschau und Ergebnisse der Klasse je
+  Beispiel“) – zwischen der Tabelle und der [Beispielansicht](#beispielansicht) umschalten.
+* **Pfeil nach oben** (Tooltip „Toolbars ausblenden“) – Symbolleisten ausblenden, um mehr Platz für die Tabelle zu haben; eingeblendet werden sie
   wieder über das Auge-Symbol rechts oben.
 
 ## Tabelle
@@ -167,6 +172,34 @@ Tabellenform eingetragen werden, zB. wenn LeTTo nur zum Mitteilen der Ergebnisse
   (die Note wird angezeigt, der Schüler kann den Versuch nicht mehr bearbeiten).
 * Während der Eingabemodus aktiv ist, ist das automatische Aktualisieren (Polling) ausgeschaltet. Ein Klick auf eine
   Ergebniszelle öffnet den Detail-Dialog nur außerhalb des Eingabemodus.
+
+## Import / Export / Druck
+
+Der Dialog (Symbol **Teilen** in der Symbolleiste) hat oben vier Bereiche:
+
+| Bereich | Inhalt |
+|---|---|
+| **PDF** | Dokument mit den Angaben bzw. Lösungen der Schüler erzeugen |
+| **Excel** | Ergebnisse als Tabelle exportieren (Excel oder CSV) |
+| **Dateien** | Dateien der Aktivität |
+| **Korrekturen** | korrigierte Dateien als ZIP hochladen, siehe [Korrekturen hochladen](#korrekturen-hochladen) |
+
+**PDF** – unter „Auswahl der Einstellungen für Dokumenterzeugung“ die Art des Ausdrucks:
+
+* **Ausdruck nur mit Fragen** – nur der Fragetext der Angaben (zB. für einen Papiertest)
+* **Ausdruck mit Antworten** – Frage und richtige Antwort (Lösung)
+* **Ausdruck mit Antwort und Lösungsweg** – zusätzlich die Berechnungsformel
+* **komplett mit Info** – Frage, Antwort, Berechnungsformel und die Info-Elemente der Fragen
+* **Prüfungseinsichtnahme (ohne MultipleChoice und Zuordnung mit Schülerlösungen)** – für die Einsicht der Schüler:
+  mit ihren eigenen Ergebnissen, aber ohne Multiple-Choice- und Zuordnungsfragen
+
+Unter „Konfiguration der Ausgabe“: **Neue Seite pro Beispiel** und **Trennlinien nach Beispiel**.
+
+**Excel** – welche Versuche exportiert werden (**Alle**, **Begonnene**, bei mehreren Versuchen der **Bester** oder
+**Erster**), das **Dateiformat** (Excel oder CSV) und als **Zusatz-Infos** die **eMail-Adresse** und die
+**Benutzerkennung** der Schüler.
+
+Der Dialog wird mit **Abbrechen** bzw. dem Kreuz oben rechts geschlossen.
 
 ## Korrekturen hochladen
 

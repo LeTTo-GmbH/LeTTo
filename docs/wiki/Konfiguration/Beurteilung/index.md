@@ -38,6 +38,12 @@ Ein `!` vor oder nach einer Teilbeurteilung kennzeichnet eine für den Abschluss
 
 **Fragentext anzeigen** ermöglicht bei der Beurteilung die zusätzliche Erfassung der Aufgabenstellung. **Min.-Prozentsatz verwenden** berücksichtigt bei der Prozentberechnung die im Schema definierte Untergrenze.
 
+## Schema kopieren
+
+**Kopieren** in der Leiste unten (Tooltip „Kopieren dieses Schemas: Damit kann ein eigenes Beurteilungs-Schema definiert
+werden.“) legt eine Kopie des angezeigten Schemas an – zB. um ein globales Schema der Schule als Ausgangspunkt für ein
+eigenes zu verwenden. Der Name der Kopie wird um **_Kopie** ergänzt; gespeichert wird sie mit **Speichern**.
+
 ## Neues Schema aus Vorlage
 
 Statt mit einem leeren Schema zu beginnen, kann über **Vorlage** ein neues Schema aus einer Vorlage erstellt werden:

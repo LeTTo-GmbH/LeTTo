@@ -16,15 +16,18 @@ ihre Klassen, Schüler finden ihre Aufgaben im [Dashboard](../../Schueler/Dashbo
 
 ## Titelzeile
 
-| Knopf | Beschreibung |
-|---|---|
-| Pfeil zurück | zur vorigen Seite (auf Unterseiten) |
-| Haus | zur Startseite |
-| Lupe | Suche in der Seite einblenden (nur auf Seiten mit Suche) |
-| Pfeil links / rechts | Menü aus- bzw. einblenden, um mehr Platz für die Seite zu haben |
-| Kreis-Pfeil (gelb) | Seite neu laden – während einer Aktivität immer diesen Knopf statt **F5** verwenden |
-| Fragezeichen | Hilfe zur aktuellen Seite, siehe [Hilfesystem](../Hilfesystem/index.md) |
-| Download | fertige Exporte und Downloads (erscheint, sobald es welche gibt) |
+| Knopf | Tooltip | Beschreibung |
+|---|---|---|
+| Pfeil zurück | Zurück | zur vorigen Seite (auf Unterseiten) |
+| Haus | Zur Startseite | zur Startseite |
+| Lupe | Suche einblenden | Suche in der Seite einblenden (nur auf Seiten mit Suche) |
+| Pfeil links / rechts | Menü ein/ausblenden | Menü aus- bzw. einblenden, um mehr Platz für die Seite zu haben |
+| Kreis-Pfeil (gelb) | Neu Laden / Refresh | Seite neu laden – während einer Aktivität immer diesen Knopf statt **F5** verwenden |
+| Fragezeichen | Hilfe | Hilfe zur aktuellen Seite, siehe [Hilfesystem](../Hilfesystem/index.md) |
+| Download | | fertige Exporte und Downloads (erscheint, sobald es welche gibt) |
+
+Manche Seiten haben zusätzliche Knöpfe in der Titelzeile, zB. **Alles anzeigen** in der Ansicht einer Klasse
+(siehe [Schuljahr / Gegenstand / Ordner](../../Tests/Schuljahr_neu/index.md#alles-anzeigen)).
 
 ## Menü für Lehrer
 
@@ -55,10 +58,10 @@ Ist eine Aktivität geöffnet, zeigt das Menü darunter ihren Namen mit den Punk
 Weiter unten folgen:
 
 * **Zuletzt verwendet** – die zuletzt geöffneten Aktivitäten, ein Klick öffnet sie wieder
-* **Sprache** – Sprache der App (Deutsch, Englisch, Spanisch, Französisch, Ungarisch)
+* **Sprache** – Sprache der App (Deutsch, English, Español, Français, Magyar); ein Klick auf die Flagge öffnet die Auswahl
 * **Theme** – Design der App (zB. hell oder dunkel)
 
-Der unauffällige graue Link **Alte Bibliothek (main)** oben im Menü öffnet noch die bisherige Beispielsammlung des
+Der unauffällige graue Link **Alte Bibliothek (main)** (Tooltip „Die bisherige Bibliothek in main öffnen“) oben im Menü öffnet noch die bisherige Beispielsammlung des
 LeTTo-Servers (siehe [Beispielsammlung (alte Oberfläche)](../../Fragen/Beispielsammlung/index.md)).
 
 ## Startseite für Lehrer

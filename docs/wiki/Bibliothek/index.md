@@ -36,6 +36,9 @@ Geöffnet wird die Bibliothek im Menü der App über **Bibliothek**. Über **Bib
 | 8 | Fragezeichen | Hilfe zur aktuellen Seite |
 | 9 | Logout | vom System abmelden |
 
+Der Knopf **Einführung in die neue Bibliothek** öffnet eine kurze bebilderte Einführung, was sich gegenüber der
+bisherigen Beispielsammlung geändert hat; sie erscheint beim ersten Öffnen der Bibliothek automatisch.
+
 Sind Druck- oder Export-Dokumente erzeugt worden (zB. PDF eines Ordners), erscheint zusätzlich eine **Wolke** mit der
 Anzahl der fertigen Dokumente – ein Klick zeigt sie zum Herunterladen an.
 

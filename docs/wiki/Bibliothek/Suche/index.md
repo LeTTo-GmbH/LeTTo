@@ -13,7 +13,7 @@ mit diesem Ordner vorbelegt.
    getrennt und gelten als ODER. Ob Autor **und** Ordner oder Autor **oder** Ordner zutreffen müssen, wird mit dem
    Schalter darunter festgelegt.
 4. **Markierung** – nur Fragen mit einer bestimmten [Kennzeichnung](../Fragen/index.md#kennzeichnung) (zB. alle
-   fehlerhaften Fragen)
+   fehlerhaften Fragen); Vorgabe ist **Keine Einschränkung**
 5. **Fragetypen** – nur die gewählten Fragetypen; ohne Auswahl werden alle Fragetypen gesucht
 6. **Exchange-Server durchsuchen** – dieselbe Suche in der Fragensammlung des Exchange-Servers
 7. **Suchen** – die gefundenen Fragen werden im Dialog aufgelistet; **Im Ordner anzeigen** öffnet den Ordner der Frage

@@ -64,6 +64,37 @@ In der eigenen Ansicht eines Gegenstandes bzw. Ordners hat jede Karte rechts obe
 * Nach dem Verschieben in einen anderen Ordner bzw. ein anderes Fach zeigt ein Hinweis den Knopf **Rückgängig** – damit
   kommt die Aktivität wieder an ihre alte Stelle.
 
+### Bedienelemente für Lehrer
+
+Im Kopf jeder Karte (Gegenstand bzw. Ordner):
+
+| Knopf | Tooltip | Wirkung |
+|---|---|---|
+| **+** | Neue Aktivität oder neuen Ordner an dieser Stelle anlegen | Menü mit Neue Aktivität, Neuer Ordner, Link anlegen, Dokument hochladen und Aktivitätskopie (siehe oben) |
+| Kurve | Beurteilungen | öffnet den [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md) des Gegenstandes |
+| Name der Karte | | öffnet den Gegenstand bzw. – mit dem Pfeil nach oben – die übergeordnete Ebene |
+
+In jeder Zeile einer Aktivität (je nach Art):
+
+| Symbol | Tooltip | Wirkung |
+|---|---|---|
+| Blatt | Ergebnisse der Aktivität anzeigen | öffnet die [Test-Ergebnisse](../Test-Ergebnisse/index.md) der Aktivität |
+| Auge (grün) | Für Schüler sichtbar – Klick verbirgt | die Aktivität ist für Schüler sichtbar; ein Klick blendet sie für Schüler aus |
+| Auge durchgestrichen | Für Schüler unsichtbar – Klick macht sichtbar | die Aktivität ist ausgeblendet (Name durchgestrichen); ein Klick macht sie sichtbar |
+| Zahnrad | Einstellungen der Aktivität | Dialog [Aktivität bearbeiten](../../Beurteilungen/Katalog/OnlineAktivitaet/index.md) (Name, Zeitraum, Modus, Sicherheit …) |
+| Papierkorb | Löschen | löscht nach einer Rückfrage, siehe unten |
+| Name | | startet die Aktivität (Lehrer: Vorschau), öffnet den Ordner, Link oder das Dokument |
+
+Die Sichtbarkeit wirkt sofort und wird gespeichert; sie gilt für Aktivitäten, Ordner, Links und Dokumente.
+
+### Alles anzeigen
+
+In der Ansicht einer ganzen Klasse zeigt der Knopf **Alles anzeigen** (Personen-Symbol in der Titelzeile) die Klasse so,
+wie die Schüler sie sehen: alle Gegenstände **aller Lehrer** der Klasse mit ihren Aktivitäten. Aktivitäten anderer
+Lehrer sind dort nur zu sehen, nicht zu bearbeiten, zu verschieben oder zu löschen. Die Beurteilungen (der Katalog)
+anderer Lehrer sind nicht zugänglich – außer für eingetragene Fremdlehrer (siehe
+[Klassenzuordnung](../../Konfiguration/Klassenzuordnung/index.md)) und Administratoren.
+
 **Löschen:** Der Papierkorb rechts in der Zeile löscht die Aktivität, den Link, das Dokument bzw. den Ordner (mit
 Inhalt) nach einer Rückfrage. Hat eine Online-Aktivität schon Versuche von Schülern, wird zusätzlich nachgefragt, ob die
 Versuche mitgelöscht werden sollen.
