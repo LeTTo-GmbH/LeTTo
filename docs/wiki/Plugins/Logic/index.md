@@ -69,7 +69,7 @@ Bindung: NICHT vor UND/NAND vor XOR/XNOR vor ODER/NOR vor imp vor equiv.
 | `notation=` | schule (Überstrich, ·, +), logik (∧ ∨ ¬), c, text; `konst=01\|tf\|hl` |
 | `negation=` | kreis (Negation am Gattereingang) oder gatter (eigenes NICHT-Gatter) |
 | `leitungen=` | on: Eingänge als senkrechte Leitungen, off: als Anschlüsse |
-| `form=` | min, dnf, knf, minknf (Ausdruck und Schleifen), bei Eingaben auch nand, nor |
+| `form=` | min, dnf, knf, minknf (Ausdruck und Schleifen), bei Eingaben auch nand, nor (eine einzelne Negation `!C` zählt als NAND bzw. NOR mit verbundenen Eingängen) |
 | `kvlabel=` | balken (Standard) oder gray; `schleifen=on` zeichnet minimale Schleifen |
 | `inputs=`, `outputs=` | Reihenfolge der Ein- und Ausgänge |
 | `zeit=`, `raster=`, `signale=` | Zeitbereich (`0..10us`), Raster, gezeigte Signale (Busse `Q[3:0]`) |
