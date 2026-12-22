@@ -190,12 +190,19 @@ tbody tr:nth-child(odd) {
 }
 /* Navigation im Wiki-Baum (_layouts/default.html) */
 .wiki-pfad {
+    display: block; /* nicht flex wie die Kopfnavigation, sonst sitzen Links und aktuelle Seite verschieden hoch */
     font-size: 0.9em;
     color: #555;
     margin-bottom: 0.8em;
 }
 .wiki-pfad a {
     color: #555;
+    font-size: inherit;
+    padding: 0;
+}
+.wiki-pfad a:hover {
+    background-color: transparent;
+    text-decoration: underline;
 }
 .wiki-unterseiten {
     margin-top: 2em;
