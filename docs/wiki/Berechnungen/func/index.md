@@ -28,6 +28,7 @@
 | [atanh](trigonometrische-funktionen/atanh/index.md) | [trigonometrische Funktionen](trigonometrische-funktionen/index.md) |
 | [band](funktionen-fuer-ganzzahlen/band/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [bcd](funktionen-fuer-ganzzahlen/bcd/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
+| [bequiv](funktionen-fuer-ganzzahlen/bequiv/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [between](boolesche-boolsche-funktionen/between/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [bimp](funktionen-fuer-ganzzahlen/bimp/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [bin](funktionen-fuer-ganzzahlen/bin/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
@@ -35,7 +36,10 @@
 | [binv](funktionen-fuer-ganzzahlen/binv/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [bitstream](funktionen-fuer-ganzzahlen/bitstream/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [blockparity](funktionen-fuer-ganzzahlen/blockparity/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
+| [bnand](funktionen-fuer-ganzzahlen/bnand/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
+| [bnor](funktionen-fuer-ganzzahlen/bnor/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [bor](funktionen-fuer-ganzzahlen/bor/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
+| [bxnor](funktionen-fuer-ganzzahlen/bxnor/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [bxor](funktionen-fuer-ganzzahlen/bxor/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [byte](funktionen-fuer-ganzzahlen/byte/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [cAbs](komplexe-zahlen/cabs-gross-1/index.md) | [komplexe Zahlen](komplexe-zahlen/index.md) |
@@ -104,6 +108,7 @@
 | [delay](spezialfunktionen-letto/delay/index.md) | [Spezialfunktionen LeTTo](spezialfunktionen-letto/index.md) |
 | [diff](maxima-basierte-funktionen/diff/index.md) | [Maxima-basierte Funktionen](maxima-basierte-funktionen/index.md) |
 | [div](funktionen-fuer-ganzzahlen/div/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
+| [dnf](boolesche-boolsche-funktionen/dnf/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [double](funktionen-zu-einheiten/double/index.md) | [Funktionen zu Einheiten](funktionen-zu-einheiten/index.md) |
 | [e12](spezialfunktionen-technik/e12/index.md) | [Spezialfunktionen Technik](spezialfunktionen-technik/index.md) |
 | [e12down](spezialfunktionen-technik/e12down/index.md) | [Spezialfunktionen Technik](spezialfunktionen-technik/index.md) |
@@ -164,6 +169,7 @@
 | [issetnumeric](typ-funktionen/issetnumeric/index.md) | [Typ-Funktionen](typ-funktionen/index.md) |
 | [kgV](funktionen-fuer-rationale-und-ganzzahlen/kgv-gross-2/index.md) | [Funktionen für rationale und Ganzzahlen](funktionen-fuer-rationale-und-ganzzahlen/index.md) |
 | [kill](variable/kill/index.md) | [Variable](variable/index.md) |
+| [knf](boolesche-boolsche-funktionen/knf/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [komplement](funktionen-fuer-ganzzahlen/komplement/index.md) | [Funktionen für Ganzzahlen](funktionen-fuer-ganzzahlen/index.md) |
 | [land](boolesche-boolsche-funktionen/land/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [laplace](maxima-basierte-funktionen/laplace/index.md) | [Maxima-basierte Funktionen](maxima-basierte-funktionen/index.md) |
@@ -171,6 +177,8 @@
 | [le](boolesche-boolsche-funktionen/le/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [lhs](gleichungen-und-gleichungssysteme/lhs/index.md) | [Gleichungen und Gleichungssysteme](gleichungen-und-gleichungssysteme/index.md) |
 | [linspace](algebra/linspace/index.md) | [Algebra](algebra/index.md) |
+| [lmin](boolesche-boolsche-funktionen/lmin/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
+| [lminknf](boolesche-boolsche-funktionen/lminknf/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |
 | [ln](exponentialfunktionen/ln/index.md) | [Exponentialfunktionen](exponentialfunktionen/index.md) |
 | [lnoopt](optimierung-der-ausdruecke/lnoopt/index.md) | [Optimierung der Ausdrücke](optimierung-der-ausdruecke/index.md) |
 | [lnot](boolesche-boolsche-funktionen/lnot/index.md) | [boolesche(boolsche) Funktionen](boolesche-boolsche-funktionen/index.md) |

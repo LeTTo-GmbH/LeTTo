@@ -2,6 +2,8 @@
 
 [Zurück zu Berechnungen](../../index.md) · [Alle Funktionen](../index.md)
 
+Schreibweisen, Bindungsstärken und Ausgabe logischer Ausdrücke: [Logische Ausdrücke](logische-ausdruecke/index.md)
+
 | Funktion | Beschreibung |
 | --- | --- |
 | [between](between/index.md) | prüft ob Parameter1 kleiner als Parameter2 und Parameter2 kleiner als Parameter 3 . Parameter 4 und 5 können optinal für die Toleranz verwendet werden. DEMO-Beispiel |
@@ -16,3 +18,7 @@
 | [lt](lt/index.md) | kleiner DEMO-Beispiel |
 | [ne](ne/index.md) | ungleich ne(wert1,wert2),ne(wert1,wert2,toleranz),ne(wert1,wert2,toleranz,absolut) DEMO-Beispiel |
 | [not](not/index.md) | logisches NICHT. Vorsicht ein symbolisches Ergebnis von Maxima liefert not als Prefix-Operator, welcher vom Parser nicht unterstützt wird ( Verwende statt dessen **lnot** ) DEMO-Beispiel |
+| [dnf](dnf/index.md) | vollständige disjunktive Normalform eines logischen Ausdrucks |
+| [knf](knf/index.md) | vollständige konjunktive Normalform eines logischen Ausdrucks |
+| [lmin](lmin/index.md) | minimale disjunktive Form (Quine-McCluskey, KV-Diagramm) |
+| [lminknf](lminknf/index.md) | minimale konjunktive Form (Quine-McCluskey, KV-Diagramm) |

@@ -135,7 +135,7 @@ Folgende smbolischen Modi sind definiert:
 | symbolexp       | Optimierung von Exponentialfunktionen      | Exponentialfunktions-Terme werden vereinfacht (noch nicht realisiert)                                                       |
 | symbollog       | Optimierung von logarithmischen Funktionen | Logarithmus-Therme werden vereinfacht (noch nicht realisiert)                                                               |
 | symbolfull      | vollständige Optimierung                   | Alle Optimierungstufen werden ausgeführt bzw. wenn das nicht hilft wird das Ergebnis durch Testvektoren numerische geprüft. |
-| symbolboolsch   | Optimierung von booleschen(boolschen) Funktionen       | boolesche(boolsche) Funktionen werden vereinfacht (noch nicht realisiert)                                                              |
+| symbolboolsch   | logische (boolesche) Ausdrücke             | Die Schülereingabe wird als logischer Ausdruck gelesen (alle gängigen Schreibweisen, siehe unten) und über die Wahrheitstabelle mit der Lösung verglichen (höchstens 16 Variablen). Konstanten werden nicht eingesetzt. |
 
 
 Nach dem Optimierungsmode folgt durch **Strichpunkt** getrennt die Verarbeitungsart von Konstanten und durch einen weiteren Strichpunkt getrennt die Verarbeitungsart von Datensätzen.
@@ -184,6 +184,27 @@ Funktionen sind spezielle symbolische Ausdrücke, bei denen nur definiert Funkti
 |-----------|--------------------------------------------------------------------------------------------------------------|
 | set       | Vektoren werden ohne Berücksichtigung von doppelten Einträgen in beliebiger Reihenfolge als Menge verglichen |
 | multiset  | Vektoren werden ohne Berücksichtigung der Reihenfolge der Eintrag als Menge verglichen                       |
+
+### Parameter für logische Ausdrücke (symbolboolsch)
+
+Bei der Zieleinheit `symbolboolsch` wird die Schülereingabe vor der Auswertung in die Syntax des Parsers übersetzt.
+Erlaubt sind alle gängigen Schreibweisen (`A·B`, `A∧B`, `A AND B`, `A+B`, `A∨B`, `/A`, `¬A`, `A'`, `\overline{A}`, `A⊕B`,
+`A→B`, `A↔B`, `NAND`, `NOR`, `XNOR`, `0/1`, `true/false` …), die vollständige Liste steht unter
+[Logische Ausdrücke](../func/boolesche-boolsche-funktionen/logische-ausdruecke/index.md).
+Die Lösung wird mit der Schülereingabe über die vollständige Wahrheitstabelle verglichen; das ist bis zu **16 Variablen** möglich.
+Ein Syntaxfehler wird dem Schüler bei der Validierung als verständliche Meldung angezeigt (z. B. „Die Klammer '(' an Stelle 1 wird nicht geschlossen.“).
+Konstanten wie `e`, `g`, `k` oder `h` und Einheitennamen wie `A`, `V` oder `s` sind bei `symbolboolsch` normale Variablen.
+
+* Die Parameter sind durch **Strichpunkt** von der Zieleinheit getrennt, z. B. `symbolboolsch;implicitand;logic(logik,hl)`.
+
+| parameter                   | Funktion |
+|-----------------------------|----------|
+| implicitand                 | Nebeneinanderschreiben bedeutet UND: `AB` = `A·B`, `AB'+A'B`, `(A+B)(C+D)`. Wirkt nur, wenn alle Variablen der Lösung aus einem einzelnen Zeichen bestehen; sonst ist `AB` eine eigene Variable. Ohne diesen Parameter ist `AB` immer eine Variable. |
+| logic(stil)                 | Schreibweise für die Anzeige der Lösung und der Vorschau der Schülereingabe. Stile: `schule` (Standard: A̅·B + C, ⊕), `logik` (¬A ∧ B ∨ C), `c` (!A&B &#124; C, ^), `text` (NOT A AND B OR C) |
+| logic(stil,konstanten)      | zusätzlich die Darstellung der Konstanten: `01` (Standard), `tf` (true/false), `hl` (H/L) |
+| logic(konstanten)           | nur die Darstellung der Konstanten, Stil `schule` |
+
+Der Parameter `term` (vereinfachte Termeingabe) ist bei `symbolboolsch` ohne Wirkung; für das Nebeneinanderschreiben wird `implicitand` verwendet.
 
 ### Parameter für die vereinfachte Eingabe von symbolischen Ausdrücken
 

@@ -105,10 +105,14 @@ Liste der problematischen Funktionen:
 |----------|-----------|-------------------------------------------|----------------|-------------|
 | [&#124;](operatoren/infix/oder/index.md) | 20 | Bitweise oder logisches ODER | 9&#124;5 <br> true&#124;false | 13 <br>true |
 | [or](operatoren/infix/or/index.md) | 20 | Bitweise oder logisches ODER | 9 or 5 | 13 |
-| [&amp;](operatoren/infix/und/index.md) | 21 | Bitweise oder logisches UND | 13&amp;10 | 8 |
-| [and](operatoren/infix/and/index.md) | 21 | Bitweise oder logisches UND | 13 and 10 | 8 |
-| [xor](operatoren/infix/xor/index.md) | 22 | Bitweise oder logisches exklusiv oder XOR | 13 xor 10 | 7 |
-| [imp](operatoren/infix/imp/index.md) | 23 | Bitweise oder logisches impliziert IMP | 13 imp 10 | -5 (siehe Detailseite) |
+| [&amp;](operatoren/infix/und/index.md) | 22 | Bitweise oder logisches UND | 13&amp;10 | 8 |
+| [and](operatoren/infix/and/index.md) | 22 | Bitweise oder logisches UND | 13 and 10 | 8 |
+| [xor](operatoren/infix/xor/index.md) | 21 | Bitweise oder logisches exklusiv oder XOR | 13 xor 10 | 7 |
+| [nand](operatoren/infix/nand/index.md) | 22 | Bitweise oder logisches NAND | 13 nand 10 | -9 |
+| [nor](operatoren/infix/nor/index.md) | 20 | Bitweise oder logisches NOR | 13 nor 10 | -16 |
+| [xnor](operatoren/infix/xnor/index.md) | 21 | Bitweise oder logisches XNOR | 13 xnor 10 | -8 |
+| [imp](operatoren/infix/imp/index.md) | 18 | Bitweise oder logisches impliziert IMP (rechtsassoziativ) | 13 imp 10 <br> true imp false | -6 <br> false |
+| [equiv](operatoren/infix/equiv/index.md) | 16 | Bitweise oder logische Äquivalenz | true equiv false | false |
 | [&lt;&lt;](operatoren/infix/links-schieben/index.md) | 35 | Bitweise links schieben | 5&lt;&lt;2 | 20 |
 | [&gt;&gt;](operatoren/infix/rechts-schieben/index.md) | 35 | Bitweise rechts schieben | 8&gt;&gt;2 | 2 |
 
@@ -173,7 +177,11 @@ Alle Funktionsnamen, Operatoren, Konstanten und Klammerarten in den folgenden Ta
 | [band](func/funktionen-fuer-ganzzahlen/band/index.md) | bitweises UND [DEMO-Beispiel](../../demobsp.html?id=3514) | band(4,12) | 4 |
 | [bor](func/funktionen-fuer-ganzzahlen/bor/index.md) | bitweises ODER | bor(4,1) | 5 |
 | [bxor](func/funktionen-fuer-ganzzahlen/bxor/index.md) | bitweises EXKLUSIV ODER | bxor(4,5) | 1 |
-| [bimp](func/funktionen-fuer-ganzzahlen/bimp/index.md) | bitweises Parameter1 impliziert Parameter2 | bimp(13,10) | -5 (laut aktueller Implementierung; siehe Detailseite) |
+| [bimp](func/funktionen-fuer-ganzzahlen/bimp/index.md) | bitweises Parameter1 impliziert Parameter2 | bimp(13,10) | -6 |
+| [bnand](func/funktionen-fuer-ganzzahlen/bnand/index.md) | bitweises NAND (beliebig viele Parameter) | bnand(13,10) | -9 |
+| [bnor](func/funktionen-fuer-ganzzahlen/bnor/index.md) | bitweises NOR (beliebig viele Parameter) | bnor(13,10) | -16 |
+| [bxnor](func/funktionen-fuer-ganzzahlen/bxnor/index.md) | bitweises XNOR (beliebig viele Parameter) | bxnor(13,10) | -8 |
+| [bequiv](func/funktionen-fuer-ganzzahlen/bequiv/index.md) | bitweise Äquivalenz | bequiv(13,10) | -8 |
 | [binv](func/funktionen-fuer-ganzzahlen/binv/index.md) | bitweises NICHT mit 8 bit | binv(0x0F) | 0xF0 |
 | [shl](func/funktionen-fuer-ganzzahlen/shl/index.md) | Schiebe Ganzzahl bitweise nach links | shl(8,2) | 32 |
 | [shr](func/funktionen-fuer-ganzzahlen/shr/index.md) | Schiebe Ganzzahl bitweise nach rechts | shr(8,2) | 2 |
@@ -225,6 +233,8 @@ Alle Funktionsnamen, Operatoren, Konstanten und Klammerarten in den folgenden Ta
 
 #### boolesche(boolsche) Funktionen
 
+Schreibweisen der Schülereingabe, Bindungsstärken und Ausgabe-Stile logischer Ausdrücke: [Logische Ausdrücke](func/boolesche-boolsche-funktionen/logische-ausdruecke/index.md)
+
 | Funktion  | Beschreibung                                                                                                                                                                                                                                             | Beispiel               | Ergebnis |
 |-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|----------|
 | [eq](func/boolesche-boolsche-funktionen/eq/index.md) | gleich eq(wert1,wert2),eq(wert1,wert2,toleranz),eq(wert1,wert2,toleranz,absolut) [DEMO-Beispiel](../../demobsp.html?id=3182) | eq(4,4) | true |
@@ -239,6 +249,10 @@ Alle Funktionsnamen, Operatoren, Konstanten und Klammerarten in den folgenden Ta
 | [lor](func/boolesche-boolsche-funktionen/lor/index.md) | logisches ODER [DEMO-Beispiel](../../demobsp.html?id=3191) | lor(a&lt;b,b&lt;c) |  |
 | [not](func/boolesche-boolsche-funktionen/not/index.md) | logisches NICHT. Vorsicht ein symbolisches Ergebnis von Maxima liefert not als Prefix-Operator, welcher vom Parser nicht unterstützt wird ( Verwende statt dessen **lnot** ) [DEMO-Beispiel](../../demobsp.html?id=3192) | not(a&lt;b) |  |
 | [lnot](func/boolesche-boolsche-funktionen/lnot/index.md) | logisches NICHT, wie not jedoch wird es von Maxima nicht ausgewertet [DEMO-Beispiel](../../demobsp.html?id=3193) | lnot(a&lt;b) |  |
+| [dnf](func/boolesche-boolsche-funktionen/dnf/index.md) | vollständige disjunktive Normalform | dnf(a imp b) | !a&amp;!b&#124;!a&amp;b&#124;a&amp;b |
+| [knf](func/boolesche-boolsche-funktionen/knf/index.md) | vollständige konjunktive Normalform | knf(a xor b) | (a&#124;b)&amp;(!a&#124;!b) |
+| [lmin](func/boolesche-boolsche-funktionen/lmin/index.md) | minimale disjunktive Form (Quine-McCluskey) | lmin(a&amp;b&#124;a&amp;!b&#124;!a&amp;b) | a&#124;b |
+| [lminknf](func/boolesche-boolsche-funktionen/lminknf/index.md) | minimale konjunktive Form (Quine-McCluskey) | lminknf(a&amp;b&#124;a&amp;c) | a&amp;(b&#124;c) |
 
 
 #### Funktionen zu Einheiten

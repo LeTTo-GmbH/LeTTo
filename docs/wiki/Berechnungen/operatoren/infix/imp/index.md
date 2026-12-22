@@ -8,13 +8,13 @@
 
 ## Detaillierte Beschreibung
 
-Bitweise oder logisches impliziert IMP. Die Parserpriorität beträgt **23**; die Bindung ist infix.
+Bitweise oder logisches impliziert IMP. Die Parserpriorität beträgt **18**; die Bindung ist infix und **rechtsassoziativ** (`a imp b imp c` = `a imp (b imp c)`).
 
 ### Anwendung und Besonderheiten
 
 Die Operatoren des internen Parsers sind teilweise anders als in Maxima definiert. Für eine symbolische Maxima-Berechnung sind gegebenenfalls die entsprechenden Funktionen zu verwenden.
 
-Die aktuelle Java-Implementierung berechnet bei Ganzzahlen `(~a) | b` mit BigInteger ohne feste Bitbreite. Daher liefert `bimp(13,10)` den Wert **-5**, nicht 8. Bei booleschen Parametern implementiert der Code derzeit `!(a || b)` (NOR), etwa `bimp(false,false) = true`; das entspricht nicht der üblichen Implikation `!a || b`. Der Name beschreibt die beabsichtigte Operation, diese Angaben beschreiben den mitgelieferten Code.
+Bei Ganzzahlen wird `(~a) | b` mit BigInteger ohne feste Bitbreite berechnet, daher ergibt `13 imp 10` den Wert **-6**. Bei booleschen Werten gilt die übliche Implikation `!a | b`.
 
 ## Syntax
 
@@ -33,7 +33,8 @@ x imp y
 
 | Ausdruck | Ergebnis |
 | --- | --- |
-| 13 imp 10 | -5 |
+| 13 imp 10 | -6 |
+| true imp false | false |
 
 ## Demobeispiele
 
@@ -49,8 +50,10 @@ Für dieses Element sind in den bereitgestellten Unterlagen keine Bildschirmhard
 
 ## Datum der letzten Änderung
 
-**Diese Dokumentationsseite:** 06.10.2026.
+**Diese Dokumentationsseite:** 22.12.2026
 
 Das Datum der letzten Änderung der Implementierung ist aus den bereitgestellten Dateien nicht ermittelbar.
+
+Bindungsstärken und Schreibweisen aller logischen Operatoren: [Logische Ausdrücke](../../../func/boolesche-boolsche-funktionen/logische-ausdruecke/index.md).
 
 [Zurück zu Berechnungen](../../../index.md)

@@ -7,6 +7,10 @@
 | [band](band/index.md) | bitweises UND DEMO-Beispiel |
 | [bcd](bcd/index.md) | Wandelt in eine Long-Zahl in ein Feld aus BCD-kodierten Zahlen um |
 | [bimp](bimp/index.md) | bitweises Parameter1 impliziert Parameter2 |
+| [bnand](bnand/index.md) | bitweises NAND |
+| [bnor](bnor/index.md) | bitweises NOR |
+| [bxnor](bxnor/index.md) | bitweises XNOR |
+| [bequiv](bequiv/index.md) | bitweise Äquivalenz |
 | [bin](bin/index.md) | Alias zu `decbin`: Wandelt eine Zahl in eine Ganzzahl um und gibt sie als Binär-String aus. |
 | [binv](binv/index.md) | bitweises NICHT mit 8 bit |
 | [bitstream](bitstream/index.md) | Erzeugt aus einer Ganzzahl einen Bitstrom als String mit einer definierten Anzahl von Bit (MSB werden nötigenfalls mit 0 gefüllt) : bitstream(Daten,Bitanzahl,Gruppengröße) |

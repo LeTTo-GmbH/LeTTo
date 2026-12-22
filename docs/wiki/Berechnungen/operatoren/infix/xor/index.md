@@ -8,7 +8,7 @@
 
 ## Detaillierte Beschreibung
 
-Bitweise oder logisches exklusiv oder XOR. Die Parserpriorität beträgt **22**; die Bindung ist infix.
+Bitweise oder logisches exklusiv oder XOR. Die Parserpriorität beträgt **21**; die Bindung ist infix.
 
 ### Anwendung und Besonderheiten
 
@@ -49,8 +49,10 @@ Für dieses Element sind in den bereitgestellten Unterlagen keine Bildschirmhard
 
 ## Datum der letzten Änderung
 
-**Diese Dokumentationsseite:** 06.10.2026.
+**Diese Dokumentationsseite:** 22.12.2026
 
 Das Datum der letzten Änderung der Implementierung ist aus den bereitgestellten Dateien nicht ermittelbar.
+
+Bindungsstärken und Schreibweisen aller logischen Operatoren: [Logische Ausdrücke](../../../func/boolesche-boolsche-funktionen/logische-ausdruecke/index.md).
 
 [Zurück zu Berechnungen](../../../index.md)

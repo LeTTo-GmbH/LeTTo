@@ -8,11 +8,11 @@
 
 ## Detaillierte Beschreibung
 
-Verknüpft zwei Werte bitweise bzw. logisch. Der Funktionsname steht für eine Implikation; die mitgelieferte Implementierung weist davon abweichende Fälle auf.
+Implikation zweier Werte: bitweise bei Ganzzahlen, logisch bei booleschen Werten (`wert1 imp wert2` = `!wert1 | wert2`).
 
 ### Anwendung und Besonderheiten
 
-Die aktuelle Java-Implementierung berechnet bei Ganzzahlen `(~a) | b` mit BigInteger ohne feste Bitbreite. Daher liefert `bimp(13,10)` den Wert **-5**, nicht 8. Bei booleschen Parametern implementiert der Code derzeit `!(a || b)` (NOR), etwa `bimp(false,false) = true`; das entspricht nicht der üblichen Implikation `!a || b`. Der Name beschreibt die beabsichtigte Operation, diese Angaben beschreiben den mitgelieferten Code.
+Bei Ganzzahlen wird `(~a) | b` mit BigInteger ohne feste Bitbreite berechnet. Daher liefert `bimp(13,10)` den Wert **-6** (`~13 = …11110010`, ODER `1010` ergibt `…11111010` = -6), nicht 10 wie bei einer festen Breite von 4 Bit. Bei booleschen Parametern gilt die übliche Implikation `!a || b` (seit Dezember 2026; davor lieferte der Code fälschlich NOR).
 
 Die Implementierung erwartet genau 2 Argumente.
 
@@ -31,10 +31,11 @@ bimp(wert1, wert2)
 
 ## Beispiele
 
-| Ausdruck | Ergebnis laut Java-Implementierung |
+| Ausdruck | Ergebnis |
 | --- | --- |
-| `bimp(13,10)` | -5 |
+| `bimp(13,10)` | -6 |
 | `bimp(false,false)` | true |
+| `bimp(true,false)` | false |
 
 ## Demobeispiele
 
@@ -50,7 +51,7 @@ Für dieses Element sind in den bereitgestellten Unterlagen keine Bildschirmhard
 
 ## Datum der letzten Änderung
 
-**Diese Dokumentationsseite:** 06.10.2026.
+**Diese Dokumentationsseite:** 22.12.2026
 
 Das Datum der letzten Änderung der Implementierung ist aus den bereitgestellten Dateien nicht ermittelbar.
 
