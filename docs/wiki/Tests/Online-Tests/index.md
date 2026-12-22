@@ -7,22 +7,30 @@ Rechenübungen etc.
 Online-Aktivitäten werden normalerweise für eine ganze Klasse zur Verfügung gestellt. 
 Je nach Art und Konfiguration zeigen diese Onlne-Aktivitäten unterschiedliches Verhalten.
 
-Links zum [Klassenzimmer](../Klassenzimmer/index.md), zur [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht/index.md)
-### Navigation in einer Aktivität für Lehrer
-![250px-ClipCapIt-180826-115902.PNG](250px-ClipCapIt-180826-115902.PNG)<br>
-Ist eine Aktivität im [Klassenzimmer](../Klassenzimmer/index.md) ausgewählt worden, dann stehenen dem Lehrer folgende Links zur Navigation zur Verfügung:
-* Zum Test: [Test durchführen](#test-durchführen-)
-* Testeinstellungen: [Aktivitäts-Einstellungen](#aktivitäts-einstellungen)
-* Fragen bearbeiten: In der [Beispielsammlung](../../Fragen/Beispielsammlung/index.md) können die Fragen dieser Aktivität geändert werden
-* Ergebnisse: [Anzeige aller Schülerergebnisse zu dieser Aktivität](../Test-Ergebnisse/index.md)
-* Test Beenden: [Zentrales Beenden](#zentrales-beenden) 
+Der Ablauf Schritt für Schritt: [Test anlegen](../Testanlegen/index.md) →
+[Fragen hinzufügen](../BeispielezuTesthinzufügen/index.md) → [Test ausführen](../Testausführen/index.md) →
+[Test beenden](../Testbeenden/index.md) → [Test beurteilen](../Testbeurteilen/index.md).
 
-Diese Box mit der Testnavigation ist solange sichtbar, bis der Test wieder verlassen wird.
+### Navigation in einer Aktivität für Lehrer
+Ist eine Aktivität geöffnet (über die Seite des Gegenstandes, das [Dashboard](../../Schueler/Dashboard/index.md) oder
+**Zuletzt verwendet**), zeigt das Menü der App links unter dem Namen der Aktivität:
+* **Ergebnisse**: [Anzeige aller Schülerergebnisse zu dieser Aktivität](../Test-Ergebnisse/index.md), dort auch das
+  [Beenden](../Testbeenden/index.md) der Aktivität
+* **Einstellungen**: [Aktivitäts-Einstellungen](#aktivitäts-einstellungen) im Dialog
+  [Aktivität bearbeiten](../../Beurteilungen/Katalog/OnlineAktivitaet/index.md)
+* **Fragen bearbeiten**: die [Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität) in der Bibliothek
+
+![Menü und Seite einer geöffneten Aktivität](../Testausführen/aktivitaet-start.png)
+
+Die Seite der Aktivität selbst zeigt für Lehrer den Start eines eigenen Versuchs, die Ergebnisse und den Stopp-Knopf, siehe
+[Starten einer Aktivität](../../Schueler/AktivitaetStart/index.md#ansicht-des-lehrers).
 
 ### Aktivitäts-Einstellungen ###
 ![img_2.png](img_2.png)<br>
 Unter dem Begriff Aktivität (früher Test) wird im Folgenden jede Online-Aktivität verstanden - also nicht nur 
 ein Test an sich, sondern auch alle anderen Arten von Aufgabenstellungen wie SMÜ, HÜ etc.
+![Einstellungen einer Aktivität](../Testanlegen/aktivitaet-einstellungen.png)
+
 #### Art der Aktivität
 Mit der Art der Aktivität wird das Verhalten zur Laufzeit des Tests festgelegt.
 Folgende Modis sind normalerweise möglich:
@@ -40,21 +48,21 @@ um die Schüler zum korrekten Ergebnis hinzuführen.
 während die guten Schüler selbständig arbeiten können.
 
 Bei allen andern Testmodis gibt es während der Testausführung keine Rückmeldungen vom System. 
-Die unterschiedlichen Modis sind deshalb verfügbar, um über die [Beurteilungskonfiguration](../../Beurteilungen/Beurteilungskonfiguration/index.md) die 
+Die unterschiedlichen Modis sind deshalb verfügbar, um über die [Beurteilungskonfiguration](../../Konfiguration/Beurteilung/index.md) die 
 unterschiedlichen Kategorien an Arbeiten unterschiedlich gewichten und beurteilen zu können. 
-Siehe auch [Katalog](../../Beurteilungen/Katalog-alt/index.md).
+Siehe auch [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md).
 
 Die unterschiedlichen Modis sind von Administrator für die ganze Schule definierbar!
 
 ####  Aktivitäts-Bezeichnung, Datum 
-Legt den Namen der Online-Aufgabenstellung und das Ausführungsdatum fest. Im [Klassenzimmer](../Klassenzimmer/index.md) wird immer die Kombination aus Bezeichnung und Datum angezeigt. 
+Legt den Namen der Online-Aufgabenstellung und das Ausführungsdatum fest. Auf der [Seite des Gegenstandes](../Schuljahr_neu/index.md) wird immer die Kombination aus Bezeichnung und Datum angezeigt. 
 Der Systemvorschlag für den Namen kann geändert oder überschrieben werden.
 
 #### Gewichtung 
 Definition, wie stark diese Aktivität in die Gesamtbeurteilung eingehen soll.
 
 #### Sichtbarkeit
-Die Sichtbarkeit legt fest, ob der Test für SchülerInnen im [Klassenzimmer](../Klassenzimmer/index.md) verfügbar und sichtbar ist. 
+Die Sichtbarkeit legt fest, ob der Test für SchülerInnen auf der [Seite des Gegenstandes](../Schuljahr_neu/index.md) und im Dashboard verfügbar und sichtbar ist. 
 Bei Änderung der Testart wird bei Test, Schularbeit, Stundenwiederholung die Sichtbarkeit automatisch 
 auf unsichtbar gesetzt.
 
@@ -70,7 +78,7 @@ Die Fragen müssen in der vom Lehrer definierten Reihenfolge abgearbeitet werden
 beantwortete Frage ist nicht mehr möglich.
 
 #### Anzahl an Gruppen
-Über die Anzahl an Gruppen legen Sie fest, wieviele Gruppen ein Test haben soll. In der [Beispielsammlung](../../Fragen/Beispielsammlung/index.md) können sie dann für die unterschiedlichen Gruppen die Beispiele festlegen.
+Über die Anzahl an Gruppen legen Sie fest, wieviele Gruppen ein Test haben soll. Auf der Seite [Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität) in der Bibliothek stehen die Gruppen dann als Reiter, dort werden die Beispiele je Gruppe festgelegt.
 **Achtung:** Wenn Sie die Gruppenanzahl verkleinern, dann gehen die Beispiele in gelöschten Gruppen verloren!
 
 #### Abbruch Fokusverlust
@@ -105,7 +113,7 @@ Für jeden fehlerhaften Versuch werden Punkte abgezogen. Der Abzug wird in der F
 
 #### Info zur Gruppierung - Gruppierung von Aktivitäten
 Über eine Gruppierung können mehrere Aktivitäten zu einer Gruppe zusammengefasst werden, 
-wobei immer nur der beste, der erste oder der letzte Versuch im [Katalog](../../Beurteilungen/Katalog-alt/index.md) aufscheint und bewertet wird. 
+wobei immer nur der beste, der erste oder der letzte Versuch im [Katalog](../../Beurteilungen/Katalog/index.md) aufscheint und bewertet wird. 
 Anwendung der Gruppierung zB. bei Nachtests, Nachschularbeiten oder Prüfungen, die nach einer Abwesenheit
 für den versäumten Test durchgeführt werden.
 Im Dialog ***Gruppierungseigenschaften*** (![img_3.png](img_3.png)) können Sie festlegen, 
@@ -170,50 +178,34 @@ Mit **Begrenzung in Minuten** legen Sie fest, wie lange ein Testversuch maximal 
 -->
 
 ### Test durchführen ###
-![220px-ClipCapIt-180826-090323.PNG](220px-ClipCapIt-180826-090323.PNG)<br>
-Durch Anklicken eines Online-Tests im [Klassenzimmer](../Klassenzimmer/index.md) wird der Tests zum Start vorbereitet.
-Ist der Test verfügbar (siehe auch [Testeinstellungen](#testeinstellungen-)) und noch nicht gestartet, dann kann ein Testversuch mit **Test starten** begonnen werden.
+Wie ein Test freigegeben, gestartet, bearbeitet und abgegeben wird, beschreibt [Test ausführen](../Testausführen/index.md);
+die Sicht der Schüler steht unter [Starten einer Aktivität](../../Schueler/AktivitaetStart/index.md) und
+[Gesicherter Modus](../../Schueler/GesicherterModus/index.md).
 
-Beim Starten des Tests werden die Zahlenwerte aller [Variablen](../../Berechnungen/Datensätze/index.md) von Berechnungsbeispielen festgelegt. **Achtung:** Diese Zahlenwerte können NICHT mehr geändert werden, da sonst die Schülerergebnisse nicht mehr zur Angabe passen würden. Fehler in Beispielen, die schon in gestarteten Test bemerkt werden, können geändert werden (vor allem math. Fehler), ausser Fehler die bei der Datensatz-Definition gemacht wurden!
-
-![220px-ClipCapIt-180826-090304.PNG](220px-ClipCapIt-180826-090304.PNG)<br>
-Tests können jederzeit unterbrochen werden. Ist ein Testversuch noch nicht beendet, dann kann er später fortgesetzt werden.
-
-In nebenstehender Abbildung ist ein Versuch eines Lehrers dargestellt. Lehrerversuche können mit dem x-Löschen-Button wieder entfernt werden. Für Schüler ist ein Löschen von Testversuchen nicht möglich.
+Beim Starten eines Versuchs werden die Zahlenwerte aller [Variablen](../../Berechnungen/Datensätze/index.md) von
+Berechnungsbeispielen festgelegt. **Achtung:** Diese Zahlenwerte können NICHT mehr geändert werden, da sonst die
+Schülerergebnisse nicht mehr zur Angabe passen würden. Fehler in Beispielen, die erst in einem gestarteten Test bemerkt
+werden, können geändert werden (vor allem math. Fehler), außer Fehlern in der Datensatz-Definition!
 
 #### Test nicht verfügbar ####
-In der [Tests#testeinstellungen-](/notimplemented/index.md) kann festgelegt werden, zu welchen Zeitpunkten ein Test ausgeführt werden darf. Ist das Öffnen eines bereits begonnenen Testversuchts nicht mehr erlaubt, dann erscheint am Bildschirm folgende Meldung:
+In den [Aktivitäts-Einstellungen](#aktivitäts-einstellungen) kann festgelegt werden, zu welchen Zeitpunkten ein Test ausgeführt werden darf. Ist das Öffnen eines bereits begonnenen Testversuchs nicht mehr erlaubt, dann erscheint am Bildschirm folgende Meldung:
 <br>
 ![img.png](img.png)<br>
 Angezeigt wird auch der Zeitraum, in dem die Testbearbeitung erlaubt war.
 
 #### Testfragen ####
-![200px-ClipCapIt-180826-091941.PNG](200px-ClipCapIt-180826-091941.PNG)<br>
-Wurde der Testversuch gestartet, dann ist im [Navigationsbereich](../../Einstieg/LeTTo-Hauptansicht/index.md#navigation) auf der linken Seite eine Box mit **Fragenauswahl** zu sehen. 
+Oben stehen die Nummern aller Fragen des Versuchs; jede Frage kann durch Klick auf ihre Nummer angezeigt werden, die
+Eingaben werden dabei gespeichert. Je nach Art der Aktivität sind Testfragen während der Ausführung kontrollierbar oder
+nicht: Im Modus **Test** gibt es nur **Speichern** bzw. **Nächste Frage**, bei **Hausübung** oder **Rechenübung**
+zusätzlich **Prüfen**, mit dem die Eingabe auf Richtigkeit geprüft wird.
 
-**Naviagation innerhalb des Tests**
-In der Fragenauswahl sind alle Beispiele dieses Tests durch Beispielnummern angeführt. Jedes Beispiel kann durch Klick auf die entsprechende Beispielnummer ausgewählt und angezeigt werden. Wird ein anderes Beispiel gewählt, dann werden alle Eingaben automatisch zwischengespeichert.
-
-![300px-ClipCapIt-180826-092107.PNG](300px-ClipCapIt-180826-092107.PNG)<br>
-Je nach [Testeinstellung](#testeinstellung-) sind Testfragen während der Testausführung kontrollierbar oder nicht. Im Modus 'Test' kann der Schüler die Eingaben natürlich nicht kontrollieren, am Ende des Beispiels ist nur der Button **Nächste Frage** eingeblendet.
-Im Modus **Hausübung** oder **Rechenübung** wird ein weiterer Button **Prüfen** angezeigt, mit dem die Eingabe auf Richtigkeit geprüft werden kann.
-
-Zum Abgeben oder Beenden des Onine-Tests finden Sie in der **Fragenauswahl** einen Link **Test beenden / beurteilen**.
-
-In der **Fragenauswahl** werden Fragen, die bereits beantwortet, aber noch nicht kontrolliert wurden, mit grauer Farbe hinterlegt. Kontrollierte Fragen werden in roter, gelber oder grüner Farbe gekennzeichnet. Dabei bedeutet:
-* hellrot: falsch
-* hellgelb: teilweise richtig
-* hellgrün: richtig
-* Die Farben kräftiger bedeuten, dass der Lehrer das Ergebnis manuell und nachträglich geändert hat.
+Die Farbe der Fragennummer zeigt den Stand: beantwortet, aber noch nicht geprüft, bzw. nach dem Prüfen falsch
+(rot), teilweise richtig (gelb) oder richtig (grün).
 
 #### Test beenden
-Vor der Abgabe eines Tests bekommt der Schüler noch eine Rückmeldung, ob alle Fragen beantwortet wurden. Sollten irrtümlich Fragen vergessen worden sein, dann kann man mit den entsprechenden Buttons neben den Fragen wieder zur Fragebeantwortung wechseln.
-
-<br>![200px-ClipCapIt-180826-102302.PNG](200px-ClipCapIt-180826-102302.PNG)
-
-Mit **Test abgeben** wird der Test endgültig abgegeben, es sind dann keine Änderungen mehr möglich.
-
-Mit **Test fortsetzten** kann man zurück zur Testbearbeitung wechseln.
+Mit **Aktivität beenden** unten in der Frage erscheint die **Testabgabe – Fragenübersicht** mit dem Status jeder Frage
+(**Beantwortet** / **Nicht beantwortet**). Mit **Öffnen** kann man zu einer vergessenen Frage zurückkehren,
+**Aktivität abgeben** gibt den Versuch endgültig ab – es sind dann keine Änderungen mehr möglich.
 
 ## Aktivitäts-Ergebnisse
 ### Ergebnisse für Schüler
@@ -228,16 +220,11 @@ Nach Abgabe der Aktivität bekommt der Schüler eine Rückmeldung, abhängig vom
 Siehe [Test-Ergebnisse](../Test-Ergebnisse/index.md)
 
 ### Zentrales Beenden
-Tests können zentral vom Lehrer geschlossen werden:
-<br>![500px-ClipCapIt-180826-102441.PNG](500px-ClipCapIt-180826-102441.PNG)
-#### Test schließen
-Mit dem Button **Test schließen** wird in den Testeinstellungen der betreffende Test als geschlossen markiert. Neue Testversuche können dann von Schülern nicht mehr geöffnet oder fortgesetzt (bspw. nach Focusverlust) werden. Die vom Schüler zur Laufzeit aktuell bearbeiteten Beispiele können aber noch gespeichert werden.
+Der Lehrer beendet eine Aktivität mit dem **Stopp**-Knopf in den [Test-Ergebnissen](../Test-Ergebnisse/index.md#aktivität-beenden).
+Dabei werden alle offenen Versuche geschlossen und beurteilt, und die Schüler sehen ihre Ergebnisse mit den Lösungen.
+Eingaben, die Schüler im Moment des Beendens noch nicht gespeichert haben, gehen verloren – daher bitte nur nach
+vorheriger Ankündigung beenden.
 
-Direkt nach dem Schließen des Tests sind die korrekten Ergebnisse für jene Schüler sichtbar, welche bereits abgegeben haben und somit sind die korrekten Lösungen auch sichtbar.
+Mit der Checkbox **Auch nicht gestartete Versuche (negativ) beurteilen** werden für alle Schüler negative Noten eingetragen, die gar keinen Testversuch gestartet haben. Diese Option darf nicht bei Tests oder Stundenwiederholungen verwendet werden, sondern dient vor allem zur negativen Beurteilung von nicht gemachten Hausübungen oder Rechenübungen.
 
-#### Zentrales Beenden des Tests
-Dies ist die schärfere Version des Test-Beendens. Alle Testversuche werden SOFORT geschlossen und auch beurteilt. Nach dem zentralen Beenden des Test werden clientseitige Eingaben der Schüler nicht mehr am Server gespeichert! Daher bitte nur nach vorheriger Ankündigung verwenden, da die aktuellen Eingaben nicht mehr übernommen werden! Es kommt durch den Klick auf den Button Nächste Frage, durch die direkte Beispielwahl des Schülers sowie der manuellen Testabgabe des Schülers zur Speicherung der Schülerlösungen am Server. 
-**Das bedeutet, durch das zentrale Beenden des Tests finden alle Eingaben der Schüler, welche noch nicht am Server gespeichert sind, keine Berücksichtigung bei der Bewertung des Test. Nicht gespeicherte Eingaben gehen verloren.** 
-
-Mit der Checkbox **Auch nicht gestartete Testversuche (negativ) beurteilen** werden für alle Schüler negative Noten eingetragen, die gar keinen Testversuch gestartet haben. Diese Option darf nicht bei Tests oder Stundenwiederholungen verwendet werden, sondern dient vor allem zur negativen Beurteilung von nicht gemachten Hausübungen oder Rechenübungen.
-
+Details: [Test beenden](../Testbeenden/index.md).

@@ -1,4 +1,7 @@
 # Schülerpasswort setzen
+
+> **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Benutzer](../Benutzer/index.md).
+
 [Video](https://youtu.be/2KPOjBSYLh8)
 
 Schülerpasswörter können von jedem Lehrer geändert werden. Lehrerpasswörter können nur vom Admin (die Rolle kann mehreren 

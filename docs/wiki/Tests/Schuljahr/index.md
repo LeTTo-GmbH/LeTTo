@@ -3,7 +3,7 @@
 > **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Schuljahr / Gegenstand / Ordner](../Schuljahr_neu/index.md).
 In dieser Ansicht werden alle Informationen zu einem Schuljahr bereitgestellt. Die Ansicht ist für Schüler und Lehrer unterschiedlich.
 
-Hilfestellungen: [Einführung](../../Einstieg/Einführung/index.md), [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht/index.md)
+Hilfestellungen: [Einführung](../../Einstieg/Einführung-alt/index.md), [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht-alt/index.md)
 
 ### Schuljahresübersicht für Schüler
 Schüler sehen automatisch die Ansicht des [Klassenzimmers](../Klassenzimmer/index.md), in der alle Online-Tests, Ordnerer, Dokumente und Projekte - nach Gegenständen geordnet - angezeigt werden.

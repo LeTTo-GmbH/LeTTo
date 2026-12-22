@@ -94,7 +94,7 @@ Beispiel:
 * sqrt(16) wird zu 4 ausgewertet.
 
 ## Variable / Datensätze
-Siehe [Variable / Datensätze definieren](../../Berechnungen/Datensätzedefinieren/index.md#erstellung---änderung-über-den-datensatz-bereich)
+Siehe [Variable / Datensätze definieren](../../Berechnungen/Datensätzedefinieren/index.md#erstellung-und-änderung-in-der-datensatz-tabelle)
 
 <!--
 [//]: # (## Kompetenzen zuordnen)

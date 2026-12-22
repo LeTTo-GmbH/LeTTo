@@ -1,4 +1,7 @@
 # Eigenes Lehrerpasswort ändern
+
+> **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Mein Profil – Passwort ändern](../Mein-Profil/index.md#passwort-ändern).
+
 Um das eigene Lehrerpasswort zu ändern klicken Sie auf der linken Seite unter Konfiguration auf Benutzer - siehe Abbildung.
 
 <br>![500px-ClipCapIt-201012-205407.PNG](500px-ClipCapIt-201012-205407.PNG)

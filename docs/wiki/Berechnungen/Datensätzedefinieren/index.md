@@ -1,39 +1,49 @@
 # Datensätze definieren
-Siehe auch [Einführung zu Datensätzen](../Datensätze/index.md), [Editor für den Angabetext#datensätze-und-variable-](../../Fragen/EditorfürdenAngabetext/index.md#datensätze-und-variable-)
+Siehe auch [Einführung zu Datensätzen](../Datensätze/index.md) und den [Editor der Bibliothek](../../Bibliothek/Editor/index.md).
 
 Jede Variable, die im Angabetext in geschwungenen Klammern eingesetzt werden kann, wird über einen Datensatz definiert.
 
-### Erstellung aus dem [Editor](../../Fragen/EditorfürdenAngabetext/index.md)
-Wenn im Text der Frage in geschwungenen Klammern eine Variablenbezeichnung verwendet wird, dann ist die Variable mit Klick der rechten Maustaste --&gt; **Datensatz einfügen**
-<br>![ClipCapIt-200304-202515.PNG](ClipCapIt-200304-202515.PNG)
-vom Benutzer anzulegen.
+### Erstellung aus dem Fragetext
+Schreiben Sie im Fragetext des [Editors](../../Bibliothek/Editor/index.md) den Namen der Variable (zB. `R1`) und drücken
+Sie unmittelbar danach
 
-**TIPP:** 
-Drücken Sie im Fragentext unmittelbar nach dem Variablennamen die **F2**-Taste. Es wird die Variable in geschwungenen Klammern gesetzt und der Datensatz in der Datensatzliste angelegt. Aus der Variabel x wird {x}.
+* **F2** – die Variable wird in geschwungene Klammern gesetzt (aus `x` wird `{x}`) und der Datensatz in der Tabelle
+  **Datensätze** angelegt,
+* **F3** – wie F2, zusätzlich wird die Variable als Formel geschrieben (aus `x` wird `$x={x}$`).
 
-Drücken Sie im Fragentext unmittelbar nach dem Variablennamen die **F3**-Taste wird die Variable ebenfalls in geschwungenen Klammern gesetzt und der Datensatz in der Datensatzliste angelegt. Der Fragentext wird um die Mathematikmodusdarstellung von LaTeX ergänzt. Aus der Variabel x wird $x={x}$.
+Dieselben Funktionen haben die Knöpfe `{x}` und `x=` in der Werkzeugleiste des Fragetexts und das Kontextmenü
+(rechte Maustaste) des Fragetexts (**Datensatz einfügen (F2)** bzw. **Datensatz „…“ als Formel (F3)**).
 
-Aus dem Variablennamen wird laut SI-Einheitensystem die entsprechende SI-Einheit zugeordnet.
-Die Wertebereiche und die Einheiten können aber in jeder [Kategorie](../../Fragen/Ordnerverwaltung/index.md) eigens definiert und überschrieben werden.
+Aus dem Variablennamen wird laut SI-Einheitensystem die entsprechende SI-Einheit zugeordnet. Wertebereiche und Einheiten
+können für jeden [Ordner](../../Bibliothek/Ordner/index.md#ordner-bearbeiten) eigens vorgegeben werden
+(**Datensätze / Einheiten anpassen**).
 
-### Erstellung - Änderung über den Datensatz-Bereich
-<br>![250px-ClipCapIt-180620-222938.PNG](250px-ClipCapIt-180620-222938.PNG)
-<br>![120px-ClipCapIt-180831-181125.PNG](120px-ClipCapIt-180831-181125.PNG)
+### Erstellung und Änderung in der Datensatz-Tabelle
+Im Editor stehen alle Datensätze der Frage in der Tabelle **Datensätze** mit drei Spalten:
 
-Die Tabelle zur Definition der Datensätze enthält drei Spalten:
-* DS: Name der Variable
-* Werte: Definition des Wertebereiches und des Types der Variable
-* EH: Einheit der Variable
+* **Name** der Variable
+* **Bereich** – Definition des Wertebereiches und des Typs der Variable (zB. `I1-10`, `1-100`, `E12:20k-35k`); leer
+  bedeutet die Vorgabe
+* **EH** – Einheit der Variable; leer bedeutet die Einheit aus dem Formelzeichen
 
-Über das Kontext-Menüs (rechte Maustaste) dieser Datensatz-Tabelle können auch neue Variablen hinzugefügt 
-und bestehende gelöscht werden. Weiters können auch Datensätze mit vordefinierten Werten aus einer 
-Datei importiert werden.
+![Tabelle Datensätze im Editor](datensaetze-tabelle.png)
+
+1. **+** – neuer Datensatz (oder **F2** auf einem Wort im Fragetext); daneben **zufällig** (jeder Schüler bekommt einen
+   zufälligen Datensatz) und **⋮** mit weiteren Aktionen
+2. Spalten **Name**, **Bereich** und **EH**
+
+Die Felder werden direkt in der Tabelle geändert. Die rechte Maustaste auf eine Zeile öffnet das Menü des Datensatzes:
+
+![Menü eines Datensatzes](datensatz-menue.png)
+
+**Alle Werte anzeigen**, **Werte neu würfeln**, **Datensatz umbenennen**, **Datensatz duplizieren**, **Nach oben/unten**,
+**Neuer Datensatz**, **Datensatz einfügen …**, **Werte importieren …**,
+**Geschichten-Datensatz anlegen …** (unterschiedliche Angabetexte je Datensatz) und **Datensatz löschen**. Nicht mehr verwendete Datensätze entfernt der Knopf
+**Überflüssige Datensätze löschen** in der [Werkzeugleiste](../../Bibliothek/Editor/index.md#werkzeugleiste).
 
 #### Datensatz-Import aus einer Datei (Werte importieren)
 
-![400px-ClipCapIt-180831-181504.PNG](400px-ClipCapIt-180831-181504.PNG)
-
-* Über das Kontext-Menü (rechte Maustaste) der Datensatz-Tabelle kann eine Datei mit vordefinierten Werten importiert werden.
+* Über **Werte importieren …** im Menü der Datensatz-Tabelle kann eine Datei mit vordefinierten Werten importiert werden.
 * Die Datei muss im UTF-8 Format vorliegen.
 * Jede Zeile der Datei enthält einen Datensatz und ist in drei Spalten durch Doppelpunkt getrennt unterteilt:
   * Name der Variable

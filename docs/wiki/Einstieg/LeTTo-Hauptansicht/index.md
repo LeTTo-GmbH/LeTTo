@@ -1,73 +1,93 @@
 # LeTTo-Hauptansicht
-<br>![700px-ClipCapIt-180527-222429.PNG](700px-ClipCapIt-180527-222429.PNG)]]
 
-## Login-Informationen
-Unterhalb des Server-Logos finden Sie den Bereich mit den Login-Informationen:
-<br>![200px-ClipCapIt-180825-213306.PNG](200px-ClipCapIt-180825-213306.PNG)
+Nach dem Login zeigt die **LeTTo-App** links das **Menü** und rechts die gewählte Seite. Oben steht die
+**Titelzeile** mit den Knöpfen der Seite. Für Lehrer ist die [Startseite](#startseite-für-lehrer) die Übersicht über
+ihre Klassen, Schüler finden ihre Aufgaben im [Dashboard](../../Schueler/Dashboard/index.md).
 
-###  Änderung der Rolle 
-Folgende Benutzer-Rollen sind möglich:
-* [globaler Administrator](/notimplemented/index.md)
-* [Administrator](/notimplemented/index.md)
-* [Lehrer](/notimplemented/index.md)
-* [Schüler](/notimplemented/index.md)
-Angezeigt wird der Benutzernamen des angemeldeten Users. Abhängig von der Rolle des Benutzers kann der Login-Status verändert werden. Administratoren können die Rolle eines Lehrers oder eines Schülers annehmen, Lehrer können die Rolle eines Schülers annehmen.
-<br>![200px-ClipCapIt-180825-214001.PNG](200px-ClipCapIt-180825-214001.PNG)
+![LeTTo-Hauptansicht für Lehrer](hauptansicht.png)
 
-Beim Wechsel der Rolle kann mit der Auswahl von Abteilung, Klasse und Benutzer jeder beliebige Schüler ausgewählt werden. Nach Bestätigung mit OK verhält sich das System so, wie wenn sich der ausgewählte Benutzer eingeloggt hätte.
-<br>![200px-ClipCapIt-180825-214234.PNG](200px-ClipCapIt-180825-214234.PNG)
+1. **Kopf des Menüs** – Schule, angemeldeter Benutzer, Adresse des Servers und der Link zur alten Bibliothek
+2. **Menüpunkte**, siehe [Menü für Lehrer](#menü-für-lehrer)
+3. **Zuletzt verwendet** – die zuletzt geöffneten Aktivitäten
+4. **Sprache** und **Theme** (Design) der App
+5. **Klasse** – zeigt die Gegenstände und Aktivitäten der Klasse, siehe [Startseite für Lehrer](#startseite-für-lehrer)
+6. **Gegenstände** der Klasse – öffnen den Beurteilungskatalog
+7. **Titelzeile** mit den Knöpfen der Seite, siehe [Titelzeile](#titelzeile)
 
-Der ausgwählte Benutzer wird in grüner Farbe angezeigt.
+## Titelzeile
 
-###  Ausloggen / Abmelden 
-Wenn das System für 20 Minuten nicht bedient wird, dann werden Sie automatisch ausgeloggt. 
-Trotzdem melden Sie sich bitte vom System ab, wenn Sie den Arbeitsplatz verlassen.
+| Knopf | Beschreibung |
+|---|---|
+| Pfeil zurück | zur vorigen Seite (auf Unterseiten) |
+| Haus | zur Startseite |
+| Lupe | Suche in der Seite einblenden (nur auf Seiten mit Suche) |
+| Pfeil links / rechts | Menü aus- bzw. einblenden, um mehr Platz für die Seite zu haben |
+| Kreis-Pfeil (gelb) | Seite neu laden – während einer Aktivität immer diesen Knopf statt **F5** verwenden |
+| Fragezeichen | Hilfe zur aktuellen Seite, siehe [Hilfesystem](../Hilfesystem/index.md) |
+| Download | fertige Exporte und Downloads (erscheint, sobald es welche gibt) |
 
+## Menü für Lehrer
 
-## Navigation
-Die Navigation kann über die Baumstruktur im Bereich _Navigation_ erfolgen oder auch über die Links oberhalb des Hauptfensters.
-Beim Klick auf einen Link oder auf die Baumstruktur wird im [Arbeitsbereich](#arbeitsbereich-) eine Übersicht mit allen weiteren Möglichkeiten angeboten.
+Oben im Menü stehen die Schule, der Name des angemeldeten Benutzers und die Adresse des LeTTo-Servers. Hat ein Lehrer
+oder Administrator die Rolle eines anderen Benutzers angenommen (zB. **Anmelden** als Schüler in den
+[Test-Ergebnissen](../../Tests/Test-Ergebnisse/index.md#aktionen-eines-versuchs)), erscheint **Rolle: …** – ein Klick
+darauf wechselt zurück zum ursprünglichen Benutzer.
 
-**Tipp:** In der [Navigation](#navigation-) kann ein Element durch Klick auf das kleine Dreickssymbol ![20px-ClipCapIt-180527-223503.PNG](20px-ClipCapIt-180527-223503.PNG) aufgeklappt werden.
+![Menü für Lehrer mit aufgeklappter Konfiguration](menue-lehrer.png)
 
-Der Navigationsbereich tritt nach dem Login am [LeTTo-Server](../../Hauptseite/index.md) in Erscheinung und dient zur Navigation über die Funktionalitäten des Servers.
+| Menüpunkt | Beschreibung |
+|---|---|
+| **Bibliothek** | Fragensammlung: Ordner, Fragen, Editor und das Zusammenstellen von Aktivitäten, siehe [Bibliothek](../../Bibliothek/index.md) |
+| **Startseite** | Klassen und Gegenstände des aktuellen Schuljahres, siehe [Startseite für Lehrer](#startseite-für-lehrer) |
+| **Lernmaterialien** | Übungsaufgaben zum selbständigen Lernen (nur wenn es welche gibt), siehe [Lernmaterialien](../../Schueler/Lernmaterialien/index.md) |
+| **Akt. Schuljahr** | aufklappbar: alle Klassen des Lehrers im aktuellen Schuljahr; ein Klick zeigt die [Gegenstände und Aktivitäten](../../Tests/Schuljahr_neu/index.md) dieser Klasse |
+| **Schuljahre** | aufklappbar: frühere (und allgemein gültige) Schuljahre |
+| **Konfiguration** | aufklappbar: [Mein Profil](../../Konfiguration/Mein-Profil/index.md), [Klassenzuordnung](../../Konfiguration/Klassenzuordnung/index.md), [Benutzer](../../Konfiguration/Benutzer/index.md), [Beurteilung](../../Konfiguration/Beurteilung/index.md), [User-Konfiguration](../../Konfiguration/User-Konfiguration/index.md); für Administratoren zusätzlich [Administration](../../admin/index.md), für den globalen Administrator der [Setup-Service](../../Administration/Setup-Service/index.md) |
+| **Logout** | vom System abmelden |
 
-Folgende Bereiche sind dabei in der Navigation für Lehrer und für Schüler auswählbar.
+Ist eine Aktivität geöffnet, zeigt das Menü darunter ihren Namen mit den Punkten **Ergebnisse**
+([Test-Ergebnisse](../../Tests/Test-Ergebnisse/index.md)), **Einstellungen**
+([Aktivität bearbeiten](../../Beurteilungen/Katalog/OnlineAktivitaet/index.md)) und **Fragen bearbeiten**
+([Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität) in der Bibliothek).
 
-###  Navigation für Lehrer 
-####  Beispielsammlung / Beispiele editieren
-* [Fragevorschau bestehender Beispiele](../../Fragen/Beispielsammlung/index.md)
-* [Beispiele erstellen und verändern](../../Fragen/BeispielsammlungEditieren/index.md)
-* [Baumstrukturartige Darstellung der Beispielsammlung](../../Fragen/Ordnerverwaltung/index.md)
-* [Testerstellung](../../Tests/ErstellenvonTests/index.md)
+![Menü bei geöffneter Aktivität](menue-aktivitaet.png)
 
-####  Schuljahre 
-* [Liste aller Schuljahre](../../Tests/Schuljahr/index.md), die für diesen Lehrer angelegt sind. Hier kann der Lehrer auch ein vergangenes Schuljahr selektieren. In jedem Schuljahr wird die Lehrfächerverteilung in LeTTo eingespielt. Damit sind dann in jedem Schuljahr die entsprechenden Gegenstände dem Lehrer zugeordnet.
+Weiter unten folgen:
 
-####  Akt. Schuljahr 
-* [Liste aller Klassen](../../Tests/Schuljahr/index.md), die vom eingeloggten Lehrer im aktuellen Schuljahr unterrichtet werden: Aus der Liste der Klassen kann eine Klasse für die Bearbeitung im Hauptfenster gewählt werden.
+* **Zuletzt verwendet** – die zuletzt geöffneten Aktivitäten, ein Klick öffnet sie wieder
+* **Sprache** – Sprache der App (Deutsch, Englisch, Spanisch, Französisch, Ungarisch)
+* **Theme** – Design der App (zB. hell oder dunkel)
 
-####  Konfiguration 
-* _Profil anzeigen_: [Ansicht des eigenen Profils](../../Konfiguration/Mein-Profil)
-* _Klassenzuordnung_: Hier ist die [Lehrfächerverteilung](../../Konfiguration/Klassenzuordnung-alt/index.md) abgebildet und jeder Lehrer kann sich zu einer Klasse hinzufügen, wenn er laut Datenimport nicht eingetragen ist. Diese Option kann verwendet werden, um zB. bei Supplierstunden oder Vertretungen Online-Tests zum Üben zu geben. Wenn Klasse, Fach und Gegenstand eingetragen sind, dann kann ganz normal ein [Test](../../Tests/ErstellenvonTests/index.md) angelegt werden.
-* _Themen-Abos_: Hier kann jeder Lehrer die [angezeigten Hauptthemen und Lehrer der Beispielsammlung](../../Fragen/Dialoge/Abos/index.md) einschränken.
-* _Benutzer_: [Benutzer suchen](../../Konfiguration/Benutzer-alt/index.md) und [Schülerpasswörter setzen](../../Konfiguration/Schülerpasswortzurücksetzen/index.md)
-* _Beurteilung_: [Konfiguration des Beurteilungssystems](../../Beurteilungen/Beurteilungskonfiguration/index.md)
-* _Statistik_: Information für die Programmierer
-* _Lehrplan_: [Ansicht und Konfiguration der Lehrpläne](../../Beurteilungen/Kompetenzen/Lehrpläne/index.md)
-* _User-Konfiguration_: [Festlegung von Benutzerdefinierten Parametern](../../Konfiguration/User-Konfiguration-alt/index.md)
+Der unauffällige graue Link **Alte Bibliothek (main)** oben im Menü öffnet noch die bisherige Beispielsammlung des
+LeTTo-Servers (siehe [Beispielsammlung (alte Oberfläche)](../../Fragen/Beispielsammlung/index.md)).
 
-###  Navigation für Schüler 
-#### Schuljahre
-* Liste aller Schuljahre in welchen der Schüler am LeTTo angelegt war: Hier kann der Schüler auch ein vergangenes Schuljahr selektieren
+## Startseite für Lehrer
 
-#### Akt. Schuljahr
-* zur Auswahl des aktuellen Schuljahres
+Die Startseite listet alle **Klassen**, die der Lehrer im aktuellen Schuljahr unterrichtet. Welche Klassen und Gegenstände
+das sind, kommt aus der Lehrfächerverteilung; fehlende Zuordnungen (zB. für Supplierstunden) trägt man in der
+[Klassenzuordnung](../../Konfiguration/Klassenzuordnung/index.md) selbst ein.
 
-#### Mein Profil
-* [Ansicht des eigenen Schülerprofils](../../Konfiguration/Mein-Profil)
+* **Klick auf die Klasse** – zeigt alle Gegenstände des Lehrers in dieser Klasse mit ihren Aktivitäten, Ordnern, Links
+  und Dokumenten (siehe [Schuljahr / Gegenstand / Ordner](../../Tests/Schuljahr_neu/index.md)). Dort werden
+  Aktivitäten angelegt, gestartet, verschoben und gelöscht.
+* **Klick auf einen Gegenstand** rechts in der Zeile – öffnet den [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md)
+  dieses Gegenstandes. Gegenstände anderer Lehrer (gemeinsamer Katalog) tragen den Namen des Lehrers in Klammern.
 
-## Arbeitsbereich
-Im Arbeitsbereich werden alle Tests und Beurteilungen sowie die Verwaltung und Konfiguration durchgeführt.
-Je nach Auswahl in der Navigation erfolgt die Darstellung im Arbeitsbereich.
+Gibt es für den Lehrer noch kein aktuelles Schuljahr, zeigt die Startseite die vorhandenen Schuljahre zur Auswahl.
 
+## Menü für Schüler
+
+Schüler sehen **Dashboard**, **Startseite**, gegebenenfalls **Info** und **Lernmaterialien**, das aktuelle Schuljahr mit
+ihren Gegenständen, die früheren Schuljahre und **Mein Profil** – siehe [Menü - Schüler](../../Schueler/MenueSchueler/index.md).
+
+## Abmelden
+
+Wird die App längere Zeit nicht bedient, wird man automatisch abgemeldet. Bitte trotzdem mit **Logout** abmelden, wenn
+der Arbeitsplatz verlassen wird.
+
+### siehe auch
+
+* [Einführung](../Einführung/index.md)
+* [Bibliothek](../../Bibliothek/index.md)
+* [Schuljahr / Gegenstand / Ordner](../../Tests/Schuljahr_neu/index.md)
+* [LeTTo-Hauptansicht der alten Oberfläche](../LeTTo-Hauptansicht-alt/index.md)

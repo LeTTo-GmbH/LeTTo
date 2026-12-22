@@ -1,7 +1,7 @@
 # Klassenzuordnung
 
 > **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Klassenzuordnung](../Klassenzuordnung/index.md).
-[Zurück zur Hauptansicht](../../Einstieg/LeTTo-Hauptansicht/index.md)
+[Zurück zur Hauptansicht](../../Einstieg/LeTTo-Hauptansicht-alt/index.md)
 
 ### Neuen Eintrag in der Lehrfächerverteilung erstellten
 Im oberen Bereich können Sie einen neuen Gegenstand hinzufügen.

@@ -13,7 +13,7 @@ Dieser Toolbar ist in zwei Bereiche unterteilt: Links kann das Verhalten der Kat
 
 | Button                    | Beschreibung                                                                                                                               |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| ![img_1.png](img_1.png)   | Zurückwechseln zur [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht/index.md)                                                                    |
+| ![img_1.png](img_1.png)   | Zurückwechseln zur [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht-alt/index.md)                                                                    |
 | ![img_2.png](img_2.png)   | Umschalten zwischen der [Bibliotheks Vorschau](../Beispielsammlung/index.md) und dem [Editiermodus](../BeispielsammlungEditieren/index.md) |
 | ![img_3.png](img_3.png)   | Kontextmenü  für den aktuellen Bereich anzeigen                                                                                            |
 | ![img_4.png](img_4.png)   | Neuladen aller [Kategorien](../Ordnerverwaltung/index.md) des Ordnerbaumes                                                                 |

@@ -5,7 +5,7 @@ Datensatz ist in LeTTo ein Synonym für Variable. Diese können dazu verwendet w
 Der [Lösungsweg der Beispiele](../index.md) wird im Maxima-Eingabefeld definiert und führt zu einer geschlossenen mathematischen Lösung, in die dann zur Laufzeit des Tests Zahlenwerte eingesetzt werden, die in den Datensätzen definiert wurden. Bei der [Erstellung von Datensätzen](../Datensätzedefinieren/index.md) werden immer 40 Wertepaare erzeugt, die bei Tests dann zufällig zugewiesen werden.
 
 ## Verwendung von Variablen
-Im Fragentext können Sie Variable verwenden, indem sie die Bezeichnung des Datensatzes in geschwungene Klammern setzen und den Parameter in der Parameterliste eintragen (rechte Maustaste auf die Datensatzdefinitionen --&gt; Datensatz einfügen):
+Im Fragentext können Sie Variable verwenden, indem sie die Bezeichnung des Datensatzes in geschwungene Klammern setzen und den Datensatz in der Tabelle **Datensätze** des [Editors](../../Bibliothek/Editor/index.md) anlegen – am einfachsten mit **F2** direkt nach dem Variablennamen im Fragetext:
   {R1} im Fragetext wird durch einen Zahlenwert in der tatsächlichen Angabe für den Schüler ersetzt
 R1 wurde zB. mit E12:1k-10k, Ohm definiert: R1 kann damit Werte aus der Normreihe E12 im Wertebereich von 1kOhm bis 10kOhm annehmen.
 Details zur Definition von Datensätzen finden Sie [hier](../Datensätzedefinieren/index.md). 

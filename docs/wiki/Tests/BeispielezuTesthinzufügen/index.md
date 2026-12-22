@@ -1,20 +1,61 @@
 # Beispiele zu Test hinzufügen
-###  Voraussetzungen 
-* Um zu einem Test weitere Beispiele hinzufügen zu können muss sich der Test im Zustand "Testbearbeitung" befinden. Dies erkennt man an dem Button "Gruppe 1" in der Symbolleiste im Modus "Beispiele Editieren" oder "Beispielsammlung":
-<br>![ClipCapIt-190927-093051.PNG](ClipCapIt-190927-093051.PNG)
-* In den Modus "Testbearbeitung" kann man durch [Test anlegen](../Testanlegen/index.md) oder [Testbearbeitung fortsetzen](../Testbearbeitungfortsetzen/index.md) gelangen
-* Neu: Ein Test kann auch nach Auswahl eines Tests durch den Link "Aktivität zur Bearbeitung festlegen" aktiviert werden:<br>![img.png](img.png)
-* Weiters können Fragen auch über Copy und Paste (Ctrl-C, CTRL-V) in einen Test eingefügt werden.
 
-###  Beispiele hinzufügen 
-* Auswahl des gewünschten Beispiels aus Kategrie und Frageliste (auch mehrere Beispiele können seletiert werden)
-<br>![ClipCapIt-190927-093545.PNG](ClipCapIt-190927-093545.PNG)
-* Durch einen **Klick auf den Button "Gruppe 1"** werden die selektierten Fragen zum Test hinzugefügt
-<br>![ClipCapIt-190927-094422.PNG](ClipCapIt-190927-094422.PNG)
-* Zieht man mit dem Mauscursor über den Butten "Gruppe 1", so werden die Beispiele angezeigt, die der Test bereits enthält
-<br>![ClipCapIt-190927-093748.PNG](ClipCapIt-190927-093748.PNG)
-* Klickt man in den Bereich "Online-Tests:" und wählt den Test aus, so werden alle Beispiele des Tests in der Frageliste angezeigt
-<br>![ClipCapIt-190927-094204.PNG](ClipCapIt-190927-094204.PNG)
+Fragen (Beispiele) werden in der [Bibliothek](../../Bibliothek/index.md) zu einer Online-Aktivität hinzugefügt.
 
-###  Fragen gruppieren
-Sollen aus mehreren Fragen bei jedem Versuch nur einige zufällig ausgewählt werden, können die Fragen in der Aktivität gruppiert werden – siehe [Fragen in Aktivität gruppieren](../FragenGruppieren/index.md).
+## Voraussetzung: Aktivität in Bearbeitung
+
+Fragen können nur zu der Aktivität hinzugefügt werden, die gerade **zur Bearbeitung festgelegt** ist. Man erkennt das an
+der Kopfzeile der Bibliothek: Dort stehen der **Name und die Punkte** der Aktivität, daneben **Aktivitäten** und
+**Beenden** (siehe [Fragen hinzufügen](../../Bibliothek/Aktivitaeten/index.md#fragen-hinzufügen)).
+
+![Bibliothek mit einer Aktivität in Bearbeitung](../../Bibliothek/Aktivitaeten/bibliothek-mit-aktivitaet.png)
+
+1. **Name und Punkte** der Aktivität in Bearbeitung
+2. **Aktivitäten** – eine andere Aktivität wählen
+3. **Beenden** – Bearbeitung der Aktivität beenden
+4. **+ Aktivität** – die Frage zur Aktivität hinzufügen
+
+Festgelegt wird die Aktivität durch
+
+* [Test anlegen](../Testanlegen/index.md) – eine neue Aktivität ist gleich in Bearbeitung,
+* [Testbearbeitung fortsetzen](../Testbearbeitungfortsetzen/index.md) – eine bestehende Aktivität wählen.
+
+## Fragen hinzufügen
+
+1. In der Bibliothek den Ordner mit den gewünschten Fragen öffnen bzw. die Fragen [suchen](../../Bibliothek/Suche/index.md).
+2. In der Kachel der Frage auf **+ Aktivität** klicken. Hat die Aktivität mehrere Testgruppen oder Bereiche, wird das
+   Ziel gewählt. Statt **+ Aktivität** zeigt die Kachel danach den Bereich, in dem die Frage liegt.
+3. Mehrere Fragen auf einmal: [Mehrere auswählen](../../Bibliothek/Fragen/index.md#mehrere-fragen-auswählen) und
+   **Zur Aktivität hinzufügen**.
+
+Fragen, die im selben Fach schon in einer **anderen** Aktivität verwendet werden, sind mit **Schon verwendet in …**
+gekennzeichnet. Ist eine Frage schon in der Aktivität, fragt die App nach, ob sie trotzdem noch einmal eingefügt werden
+soll (siehe [Dieselbe Frage mehrmals](../../Bibliothek/Aktivitaeten/index.md#dieselbe-frage-mehrmals)).
+
+Fragen können auch mit **Strg+C** kopiert und auf der Seite der Aktivität mit **Strg+V** eingefügt werden.
+
+## Fragen der Aktivität kontrollieren
+
+Ein Klick auf den Namen der Aktivität in der Kopfzeile öffnet die Seite
+[Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität) (die Nummern im Bild sind dort
+erklärt). Dort werden
+
+* die **Reihenfolge** durch Ziehen der Kacheln geändert,
+* die **Punkte** je Frage eingetragen,
+* Fragen **bearbeitet**, **entkoppelt** oder **aus der Aktivität entfernt**,
+* die **Sichtbarkeit** für die Schüler umgeschaltet und die Aktivität gedruckt.
+
+![Fragen einer Aktivität](../../Bibliothek/Aktivitaeten/aktivitaet-seite.png)
+
+Mit **Beenden** in der Kopfzeile ist die Bearbeitung der Aktivität abgeschlossen.
+
+## Fragen gruppieren
+
+Sollen aus mehreren Fragen bei jedem Versuch nur einige zufällig ausgewählt werden, können die Fragen in der Aktivität
+gruppiert werden – siehe [Fragen in Aktivität gruppieren](../FragenGruppieren/index.md).
+
+### siehe auch
+
+* [Aktivitäten in der Bibliothek](../../Bibliothek/Aktivitaeten/index.md)
+* [Test ausführen](../Testausführen/index.md)
+* [Beispiele zu Test hinzufügen in der alten Oberfläche](../BeispielezuTesthinzufügen-alt/index.md)

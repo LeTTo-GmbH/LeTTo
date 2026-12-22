@@ -1,4 +1,7 @@
 # Editor für den Angabetext
+
+> **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Editor der Bibliothek](../../Bibliothek/Editor/index.md).
+
 Der Editor basiert auf dem [CKEditor](https://ckeditor.com/ckeditor-4/) und dient zum Erstellen des Fragetextes.
 Die Angabe für die Frage kann im Editor vernünftig formatiert werden, es können Bilder zur Frage gekoppelt werden sowie die [Plugins](../../Plugins/index.md) eingebunden werden. Die Einbindung von Variablen und Datensätzen erfolgt ebenfalls im Angabetext. Für schön formatierte mathematische Formeln kann eine TEX-Syntag in der Angabestellung verwendet werden.
 ### Toolbar des Editors für den Angabetext
@@ -222,7 +225,7 @@ Beginnt der Text des Listings direkt nach dem Start-Tag des Listings, so wird am
 ### Datensätze und Variable
 Die Verwendung von Datensätzen oder Ergebnissen von Berechnungen erfolgt immer über geschwungene Klammern!
 
-Datensatz erstellen: siehe [Datensätze definieren](../../Berechnungen/Datensätzedefinieren/index.md), [Eingabe im Editor](../../Berechnungen/Datensätzedefinieren/index.md#erstellung-aus-dem-editor)
+Datensatz erstellen: siehe [Datensätze definieren](../../Berechnungen/Datensätzedefinieren/index.md), [Eingabe im Editor](../../Berechnungen/Datensätzedefinieren/index.md#erstellung-aus-dem-fragetext)
 
 Alle  Datensätze, die bei der Frage definiert wurden sowie alle Ergebnisse der Maxima-Berechnung können im Fragetext innerhalb oder außerhalb von Tex-Formeln verwendet werden.
 

@@ -1,36 +1,59 @@
 # Einführung
-### Login
-<br>![200px-ClipCapIt-180621-131154.PNG](200px-ClipCapIt-180621-131154.PNG)
 
-Zum Anmelden am LeTTo-Server geben Sie bitte Ihren Loginnamen und Ihr Passwort ein.
+Diese Seite führt durch die wichtigsten Schritte in der **LeTTo-App** – vom Login bis zur Beurteilung.
 
-Haben Sie als Lehrer ihr Passwort vergessen, wenden Sie sich bitte an einen Systemadministrator.
-Haben Schüler ihr Passwort vergessen, dann können Sie als Lehrer die [Schülerpasswörter zurücksetzen](../../Konfiguration/Schülerpasswortzurücksetzen/index.md).
+## Login
 
-### Hauptansicht
-Nach dem Login erscheint für Lehrer eine Ansicht, in der im Hauptfenster die Daten des [aktuellen Schuljahres](../../Tests/Schuljahr/index.md) eingeblendet sind.
-<br>![200px-ClipCapIt-180621-124851.PNG](200px-ClipCapIt-180621-124851.PNG)
-![70px-ClipCapIt-180621-124931.PNG](70px-ClipCapIt-180621-124931.PNG): Auf der linken Seite sind Links zum jeweiligen [Klassenzimmer](../../Tests/Klassenzimmer/index.md) angelegt. In dieser Ansicht können Tests im Schülermodus ausgeführt werden, Lehrer können unterschiedliche Aktivitäten in Ordnern sortieren, Tests probehalber ausprobieren, Testergebnisse eingesehen werden, ...
-<br>![250px-ClipCapIt-180621-125552.PNG](250px-ClipCapIt-180621-125552.PNG)
+![Login der LeTTo-App](login.png)
 
-Rechts davon sind Links angeordnet, die zu den [Katalogen](../../Beurteilungen/Katalog-alt/index.md) der jeweiligen Gegenständen der links angeführten Klasse führen. Im System ist die Lehrfächerverteilung hinterlegt und jeder Lehrer sieht seine Gegenstände.
+Angemeldet wird man in der App mit dem Loginnamen und dem Passwort der Schule bzw. – wenn die Schule es eingerichtet
+hat – mit dem Konto von Microsoft oder Google. Ein vergessenes Passwort kann man mit bestätigter E-Mail-Adresse selbst
+zurücksetzen, siehe [Passwort vergessen](../../Konfiguration/Passwort-vergessen/index.md). Lehrer können
+Schülerpasswörter in der [Benutzerverwaltung](../../Konfiguration/Benutzer/index.md) neu setzen.
 
-### Navigation
-Siehe auch [LeTTo-Hauptansicht](/notimplemented/index.md)
-<br>![200px-ClipCapIt-180621-125708.PNG](200px-ClipCapIt-180621-125708.PNG)
-**Tipp zur Navigation:** Verwenden Sie bitte zum raschen Navigieren durch die Ordnerstruktur die **kleinen Dreiecke** ![15px-ClipCapIt-180618-205507.PNG](15px-ClipCapIt-180618-205507.PNG) auf der linken Seite jedes Ordners! Damit werden Order auf- und zugeklappt, ohne dass auf die Datenbank zugegriffen werden muss, was die Reaktionszeiten verkürzt.
-Wenn Sie den Inhalt auswählen, dann wird die entsprechende Ansicht geladen und angezeigt.
+## Hauptansicht
 
-### Beispiele erstellen
-Zum Erstellen von Beispielen wählen Sie in der Navigation bitte den Link mit [Beispiele editieren](../../Fragen/BeispielsammlungEditieren/index.md).
+Nach dem Login sieht man links das Menü und rechts die [Startseite](../LeTTo-Hauptansicht/index.md#startseite-für-lehrer):
+für Lehrer die Klassen des aktuellen Schuljahres mit ihren Gegenständen.
 
-### Online-Test erstellen
-[https://doc.letto.at/wiki/Testanlegen/](https://doc.letto.at/wiki/Testanlegen/)
+![Startseite für Lehrer](../LeTTo-Hauptansicht/hauptansicht.png)
 
-### Online-Test mit Schülern durchführen
+* Ein Klick auf eine **Klasse** zeigt die Gegenstände mit allen Aktivitäten, Ordnern, Links und Dokumenten – ähnlich
+  einem Kurs in Moodle (siehe [Schuljahr / Gegenstand / Ordner](../../Tests/Schuljahr_neu/index.md)).
+* Ein Klick auf einen **Gegenstand** öffnet den [Beurteilungskatalog](../../Beurteilungen/Katalog/index.md).
 
-### Ergebnisse
+Alles zum Menü und zur Titelzeile: [LeTTo-Hauptansicht](../LeTTo-Hauptansicht/index.md).
 
-### Katalogführung
-Siehe [Katalog](../../Beurteilungen/Katalog-alt/index.md)
+## Fragen erstellen
 
+Fragen werden in der [Bibliothek](../../Bibliothek/index.md) (Menüpunkt **Bibliothek**) in Ordnern verwaltet und im
+[Editor](../../Bibliothek/Editor/index.md) erstellt und bearbeitet. Welche Arten von Fragen es gibt, steht unter
+[Fragetypen](../../Fragen/Fragetypen/index.md); Zahlenwerte und Berechnungen werden über
+[Datensätze](../../Berechnungen/Datensätze/index.md) und [Berechnungen](../../Berechnungen/index.md) definiert.
+
+## Online-Test erstellen
+
+1. [Test anlegen](../../Tests/Testanlegen/index.md) – in der Bibliothek oder auf der Seite des Gegenstandes
+2. [Fragen zur Aktivität hinzufügen](../../Tests/BeispielezuTesthinzufügen/index.md)
+3. Später weiterarbeiten: [Testbearbeitung fortsetzen](../../Tests/Testbearbeitungfortsetzen/index.md)
+
+## Online-Test mit Schülern durchführen
+
+Wie ein Test sichtbar gemacht, gestartet und von den Schülern bearbeitet wird, steht unter
+[Test ausführen](../../Tests/Testausführen/index.md). Am Ende wird er [beendet](../../Tests/Testbeenden/index.md), damit
+die Schüler ihre Ergebnisse sehen.
+
+## Ergebnisse
+
+Die [Test-Ergebnisse](../../Tests/Test-Ergebnisse/index.md) zeigen alle Versuche mit Punkten und Note; wie
+Ergebnisse kontrolliert und korrigiert werden, steht unter [Test beurteilen](../../Tests/Testbeurteilen/index.md).
+
+## Katalogführung
+
+Online-Tests, Mitarbeit, Schularbeiten und andere Leistungen werden im
+[Beurteilungskatalog](../../Beurteilungen/Katalog/index.md) des Gegenstandes zusammengeführt. Wie die Gesamtnote
+berechnet wird, legt die [Beurteilungskonfiguration](../../Konfiguration/Beurteilung/index.md) fest.
+
+### siehe auch
+
+* [Einführung in die alte Oberfläche](../Einführung-alt/index.md)

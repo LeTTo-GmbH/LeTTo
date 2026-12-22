@@ -1,42 +1,64 @@
 # Labor Benotung
-**LeTTo** erlaubt Leistungen der SchülerInnen im Laborunterricht gesammelt zu verwalten. Das Beurteilungsschema für Laborunterricht ist bereits vordefiniert aber jederzeit "Lehrer-individuel" adaptierbar. Nach erfolgreicher Anmeldung am LeTTo-Server ist auf der linken Seite im Bereich Konfiguration und Navigation der Button **Beurteilung** anwählbar.
 
-<br>![220px-ClipCapIt-201002-133315.PNG](220px-ClipCapIt-201002-133315.PNG)
+**LeTTo** verwaltet die Leistungen der Schülerinnen und Schüler im Laborunterricht im
+[Beurteilungskatalog](../../../Beurteilungen/Katalog/index.md) des Laborgegenstandes. Jede Laborübung ist eine
+[klassenweise Beurteilung](../Laborübunganlegen/index.md) mit der Beurteilungsart **Labor**, die sich aus Teilnoten
+(zB. Prüfung, Mitarbeit, Protokoll) zusammensetzt.
 
-Im Bereich Beurteilungskonfiguration können die unterschiedlichsten Beurteilungsschemen ausgewählt werden. Wählt man das "Labor Default" - Schema ist es möglich die global gültige Vorlage für die Laborbeurteilung zu ändern. **VORSICHT**: Alle LehrerInnen bzw. deren Beurteilungen, welche dieses Schema verwenden (egal in welchen Gegenstand) sind dann davon betroffen.
+## Beurteilungsschema für das Labor
 
-Für ein individuelles Labor-Beurteilungsschema kopiert man das "Labor Default" durch Auswahl des Schemas "Labor Default" und Drücken des Buttons **Kopieren**. 
+Wie die Teilnoten zur Note einer Laborübung verrechnet werden, steht im Beurteilungsschema. Es wird in der App unter
+**Konfiguration → Beurteilung** bearbeitet (siehe [Beurteilungskonfiguration](../../../Konfiguration/Beurteilung/index.md)).
 
-<br>![370px-ClipCapIt-201001-212902.PNG](370px-ClipCapIt-201001-212902.PNG)
+![Beurteilungsart Labor mit Teilbeurteilungen](../../../Konfiguration/Beurteilung/detail-weitere-beurteilungen.png)
 
-Eine Kopie wird angelegt. Diese Kopie kann wiederum adaptiert werden und bei anderen Gegenständen eingesetzt werden.
+In der Tabelle **Verwendete Beurteilungsarten** die Zeile **Labor** wählen. Rechts stehen die **Bewertungen**
+(Notenstufen mit Prozentgrenzen), darunter im Feld **Weitere Beurteilungen** die Teilnoten einer Laborübung, durch
+Beistriche getrennt, zB.
 
-<br>![570px-ClipCapIt-201001-214519.PNG](570px-ClipCapIt-201001-214519.PNG)
+`*Prüfung 2, Mitarbeit 4, !Protokoll 3`
 
+| Zeichen | Bedeutung |
+|---|---|
+| Zahl am Ende | **Gewichtung** der Teilnote. Im Beispiel zählt die Prüfung 2-fach, die Mitarbeit 4-fach und das Protokoll 3-fach. Ohne Zahl gilt 1. |
+| `*` | Für diese Teilnote kann ein **Online-Test** angelegt werden (zB. Einstiegstest), siehe [Labor Übungstest](../LaborÜbungstest/index.md). Die Note des Tests wird automatisch übernommen. |
+| `!` | **verpflichtende** Teilnote – solange sie fehlt (zB. das Protokoll), gilt die Laborübung als unvollständig und wird im Katalog markiert. |
+| `#` | **Gruppenbeurteilung** – die Teilnote kann beim Bewerten mit einem Klick für alle Schüler derselben Gruppe übernommen werden. |
 
-| Graphikverweis | Beschreibung                                          | Anmerkung                                                                                                                                                                                                                                                                                                                                                                                |
-|----------------|-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1              | Ergebnisse (Notenstand) sind für Schüler einsehbar    |                                                                                                                                                                                                                                                                                                                                                                                          |
-| 2              | Fügt im Notenkatalog eine Spalte Gruppe ein           | erleichtert die Gruppenverwaltung im Unterricht                                                                                                                                                                                                                                                                                                                                          |
-| 3              | Auswahlmöglichkeit für gewähltes Beurteilungsschema   |                                                                                                                                                                                                                                                                                                                                                                                          |
-| 4              | Definition der Einträge pro Laborübung                | in der Abb. darunter ist das Ergebnis sichtbar dargestellt. Das ***** vor dem Wort Prüfung erlaubt Online-Test in die Beurteilung aufzunehmen. Dabei wird die Note eines Online-Tests hier eingefügt - Ideal für Einstiegsprüfungen. Das **!** vor dem Protokoll färbt die Summennote ROT, solange keine Protokollnote eingetragen wurde - erhöht die Übersichtlichkeit im Notenkatalog. |
-| 5              | Bewertungsdefinition - Notenintervall                 |                                                                                                                                                                                                                                                                                                                                                                                          |
-| 6              | Soll die Summe über alle Lehrernoten gebildet werden? | Nur interessant im Team-Teaching - also mehr als ein Lehrer im Unterricht. Es wird nur mehr der Summen-Prozentwert der Lehrernote dargestellt (Werkstatt, Labor). Für die Brechnung des Summen-Prozentwertes sind die Einzelnoten der Leher individuell gewichtbar.                                                                                                                      |
+Weitere Einstellungen des Schemas, die für das Labor wichtig sind:
 
+* **Ergebnisse für Schüler** – die Schüler sehen ihren Notenstand.
+* **Gruppierung aktivieren** bzw. die Spalte **Gruppe** im Katalog – erleichtert die Verwaltung der Laborgruppen.
+* **Summe über Lehrer** – bei Team-Teaching (mehrere Lehrer im Labor) wird je Lehrer ein Summen-Prozentwert gebildet,
+  siehe [Gemeinsamer Katalog](../../../Beurteilungen/Katalog/index.md#gemeinsamer-katalog).
 
+**Vorsicht beim globalen Labor-Schema:** Ein globales Schema gilt für alle Lehrer, die es verwenden. Für ein eigenes
+Labor-Schema das Schema mit **Kopieren** kopieren und die Kopie anpassen; sie kann dann bei anderen Gegenständen
+verwendet werden.
 
-Um die Gewichtung der Einzelleistungen der SchülerInnen zu verändern, schreibt man (wie folgend dargestellt) die gewünschten Gewichtungsfaktoren hinter die defnierten Einträge - siehe oben Beurteilungsschema mit Graphikverweis 4.
+## Labornoten eintragen
 
-<br>![300px-ClipCapIt-201001-221510.PNG](300px-ClipCapIt-201001-221510.PNG)
-In diesem Beispiel würde die Prüfung mit 2, die Mitarbeit mit 4 sowie das Protokoll mit 3 gewichtet werden - daraus errechnet sich die Laborübungsnote für eine Übung zu 82.6% (-Gut).
-<br>![180px-ClipCapIt-201002-135638.PNG](180px-ClipCapIt-201002-135638.PNG)
+Ein Klick auf die Zelle eines Schülers in der Spalte der Laborübung öffnet den Dialog
+[Klassenbeurteilung bewerten](../../../Beurteilungen/Katalog/KlassenbeurteilungBewerten/index.md):
 
-###  Labornoten - Eintrag 
-Um eine Laborübungsnote einzutragen klickt man auf die entsprechende Spalte der klassenweisen Beurteilung - siehe Abb. roter Pfeil.
-<br>![400px-ClipCapIt-201002-144736.PNG](400px-ClipCapIt-201002-144736.PNG)
-Es öffnet sich die Noteneingabemaske. Diese enthält jene Einträge, welche im Laborbeurteilungsschema vordefiniert wurden. In diesem speziellen Beispiel die Default-Werte: Prüfung, Mitarbeit, Protokoll (beliebig adaptier- und erweiterbar -- siehe Beurteilungsschema).
-Es besteht hier die Möglichkeit (blauer Pfeil) Teilnoten zu vergeben. In der letzten Zeile (grüner Pfeil) besteht die errechnete Note zu überschreiben bzw. eine Summennote zu definieren. **LeTTo** unterstützt auch im Laborbetrieb Online-Tests (Bsp. Einstiegstest). Das Ergebenis des Online-Tests wird automatisch übertragen.
+![Note einer Laborübung eintragen](../../../Beurteilungen/Katalog/KlassenbeurteilungBewerten/klassenbeurteilung-bewerten.png)
 
-###  Notenkatalog - Gewichtung der LehrerInnennoten bei Team-Teaching 
-Die LehrerInnennoten können unteschiedlich gewichtet werden. Dann gehen die gesammelten Noten der unterschiedlichen LehrerInnen auch unterschiedlich stark in die Note ein - siehe [Video](https://youtu.be/qGjJTbg7-kw). Solange die Gewichtung nicht verändert wird, gewichtet LeTTo die LehrerInnennoten alle gleich.
+* Für jede Teilnote aus dem Schema gibt es eine Zeile; in Klammern steht ihre Gewichtung. Rechts davon zeigt LeTTo den
+  Prozentwert und die Note.
+* Bei einer Gruppenbeurteilung (`#`) überträgt das **Personengruppen-Symbol** die Teilnote auf alle Schüler derselben
+  Gruppe.
+* **∑** zeigt die errechnete Note der Laborübung. Im Feld **Prozent / Note** kann sie überschrieben bzw. als
+  Summennote direkt eingegeben werden.
+* Teilnoten mit Online-Test werden aus dem Test übernommen.
 
+## Gewichtung der Lehrernoten bei Team-Teaching
+
+Unterrichten mehrere Lehrer das Labor, können ihre Noten im gemeinsamen Katalog unterschiedlich gewichtet werden – siehe
+[Gewichtung der Lehrer](../../../Beurteilungen/Katalog/index.md#gewichtung-der-lehrer). Solange die Gewichtung nicht
+verändert wird, zählen alle Lehrernoten gleich.
+
+### siehe auch
+
+* [Laborübung anlegen](../Laborübunganlegen/index.md)
+* [Labor Übungstest](../LaborÜbungstest/index.md)
+* [Labor Benotung in der alten Oberfläche](../LaborBenotung-alt/index.md)

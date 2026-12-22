@@ -1,12 +1,33 @@
 # Labor Übungstest
-Für die Erstellung eines Labor Übungstests (oder Labor-Einstiegstests) ist für einen automatischne Noteneintrag direkt zur Laborübung im Beuteilungsschema an entsprechnder Stelle ein ***** vor dem Wort Prüfung zu setzten - siehe [Labor Benotung](../LaborBenotung/index.md) - Graphikverweis 4.
-<br>![400px-ClipCapIt-201003-144427.PNG](400px-ClipCapIt-201003-144427.PNG)
-Klicken Sie wie in obiger Graphik dargestellt auf den Spaltenkopf der Laborübung, für welche Sie einen Online-Test anlegen möchten. Es öffnet sich der Dialog zur Editierung der Klassenbeurteilung. Klicken Sie auf den Link (roter Pfeil - Graphik unten) um einen Online-Test zu erstellen.
-<br>![500px-ClipCapIt-201003-145026.PNG](500px-ClipCapIt-201003-145026.PNG)
-Es wird der Dialog zur Testerstellung geöffnet.
-<br>![500px-ClipCapIt-201003-145740.PNG](500px-ClipCapIt-201003-145740.PNG)
 
-Editieren Sie den Test nach Ihren Vorstellungen. Für die Fragenauswahl benützen Sie den Button **Speichern / Fragen ändern**. Sie werden sofort in den Editiermodus von LeTTo zur Fragenauswahl geleitet. 
-<br>![500px-ClipCapIt-201003-150633.PNG](500px-ClipCapIt-201003-150633.PNG)
-Wählen Sie aus dem Pool der bestehenden Fragen - siehe Graphik oben Hinweis 1 - die gewünschten Fragen - siehe Graphik oben Hinweis 2 - aus. Mit dem Button **+Gruppe 1** - siehe Graphik oben Hinweis 3 - werden die selektierten Fragen dem Labor-Test hinzugefügt.
+Ein Labor-Übungstest (oder Labor-Einstiegstest) ist ein Online-Test, dessen Note automatisch als Teilnote einer
+Laborübung übernommen wird.
 
+## Voraussetzung
+
+Die Teilnote muss im Labor-Schema mit einem `*` gekennzeichnet sein, zB. `*Prüfung 2, Mitarbeit 4, !Protokoll 3` – siehe
+[Labor Benotung](../LaborBenotung/index.md#beurteilungsschema-für-das-labor).
+
+## Test anlegen
+
+1. Im Katalog des Laborgegenstandes auf die Überschrift der Laborübung klicken bzw. eine neue Laborübung
+   [anlegen](../Laborübunganlegen/index.md). Es öffnet sich der Dialog der Klassenbeurteilung.
+2. Unter **Online-Aktivitäten zu dieser Beurteilung** steht jede Teilnote mit `*`. Auf **Test anlegen** (1) klicken.
+
+![Test für die Teilnote Prüfung anlegen](test-anlegen.png)
+
+3. Der Test wird für genau diese Teilnote angelegt. Danach stehen in der Zeile der Name des Tests und die Knöpfe
+   **Ergebnisse**, **Sichtbarkeit** (Auge), **Bearbeiten** (Stift) und **Löschen** (Papierkorb).
+4. Mit dem **Stift** werden die Einstellungen des Tests bearbeitet (siehe
+   [Dialog „Aktivität bearbeiten“](../../../Beurteilungen/Katalog/OnlineAktivitaet/index.md)); dort führt
+   **Fragen bearbeiten** in die Bibliothek.
+5. In der Bibliothek die Fragen zum Test hinzufügen – siehe [Fragen zur Aktivität hinzufügen](../../BeispielezuTesthinzufügen/index.md).
+
+Der Test wird wie jeder andere Online-Test [ausgeführt](../../Testausführen/index.md) und
+[beendet](../../Testbeenden/index.md). Seine Note erscheint automatisch als Teilnote der Laborübung im Dialog
+[Klassenbeurteilung bewerten](../../../Beurteilungen/Katalog/KlassenbeurteilungBewerten/index.md#teilbeurteilung-mit-online-aktivität).
+
+### siehe auch
+
+* [Test anlegen](../../Testanlegen/index.md)
+* [Labor Übungstest in der alten Oberfläche](../LaborÜbungstest-alt/index.md)

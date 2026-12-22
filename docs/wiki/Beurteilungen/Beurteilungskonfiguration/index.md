@@ -1,8 +1,11 @@
 # Beurteilungskonfiguration
 
-> In der App wird jedes Schema vor dem Speichern geprüft (Prüfbericht mit Ampel), die Notenskala als Balken angezeigt
-> und mit **Was wäre wenn?** durchgerechnet – siehe [Beurteilungskonfiguration in der App](../../Konfiguration/Beurteilung/index.md).
-<br>![800px-ClipCapIt-181204-091825.PNG](800px-ClipCapIt-181204-091825.PNG)
+> **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Beurteilungskonfiguration](../../Konfiguration/Beurteilung/index.md).
+> Die Begriffe (Beurteilungsarten, Gewichtung, Hierarchie der Schemen) gelten auch für die App. In der App wird jedes
+> Schema vor dem Speichern geprüft (Prüfbericht mit Ampel), die Notenskala als Balken angezeigt und mit
+> **Was wäre wenn?** durchgerechnet.
+
+<br>![600px-ClipCapIt-181204-091825.PNG](600px-ClipCapIt-181204-091825.PNG)
 ### Einführung
 
 Die Konfiguration des Beurteilungssystems erfolgt über sogennante Beurteilungskonfigurationen (Beurteilungsschemen): 

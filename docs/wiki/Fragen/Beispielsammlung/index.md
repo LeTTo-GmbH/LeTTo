@@ -20,7 +20,7 @@ In beiden Modis sind im Toolbar die folgenden Buttons sichtbar:<br>
 
 ###  siehe auch 
 * [LeTTo](/notimplemented/index.md)
-* [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht/index.md)
+* [LeTTo-Hauptansicht](../../Einstieg/LeTTo-Hauptansicht-alt/index.md)
 * [Tree](../Ordnerverwaltung/index.md)
 * [Liste aller Fragen](../Fragenliste/index.md)
 * [Beispielsammlung Editieren](../BeispielsammlungEditieren/index.md)

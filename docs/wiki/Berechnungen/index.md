@@ -40,7 +40,7 @@ Liste der definierten Konstanten:
 
 
 ## Berechnung mit Maxima
-* Maxima wird **nur für symbolische Berechnungen** bei der Erstellung von Beispielen verwendet. Hierbei wird, wie schon oberhalb im Schema angegeben, zuerst die Moodle.mac geladen, dann das [Maxima-Feld](../Fragen/BeispielsammlungEditieren/index.md#maxima-feld) berechnet und anschließend die Maxima-Felder aller Teilfragen. Das Ergebnis der Berechnung wird dann als symbolischer Ausdruck im Lösungfeld eingetragen.
+* Maxima wird **nur für symbolische Berechnungen** bei der Erstellung von Beispielen verwendet. Hierbei wird, wie schon oberhalb im Schema angegeben, zuerst die Moodle.mac geladen, dann das Maxima-Feld des [Editors](../Bibliothek/Editor/index.md) berechnet und anschließend die Maxima-Felder aller Teilfragen. Das Ergebnis der Berechnung wird dann als symbolischer Ausdruck im Lösungfeld eingetragen.
 * Da zum Zeitpunkt der **Maxima-Berechnung keine Datensätze** vorhanden sind, kann keine numerische Berechnung in Maxima durchgeführt werden, welche die [Datensätze](Datensätze/index.md) benötigt. Dies muss der interne Parser zum Zeitpunkt des Online-Test-Laufes erledigen. Numerische Berechnungen, welche der interne Parser nicht kann können deshalb auch nicht mit Maxima berechnet werden.
 * Da das Lösungsfeld, welches mit Maxima berechnet wird symbolisch ausgewertet wird, können in Maxima sämtliche symbolischen Berechnungsverfahren angewendet werden, welche ein symbolisches Ergebnis liefern und keine numerischen Werte der Datensätze benötigen.
 * Reicht im Maximafeld die Zeilenlänge nicht aus ist es möglich einen defninierten Zeilenumbruch zu realisieren. Schreiben Sie dazu "&#92;" (einfacher Backslash) am Ende der Zeile.
@@ -782,12 +782,15 @@ Dazu gibt es die Möglichkeit, in der Frage das Häkchen Vorberechnung auszuwäh
 Dabei werden allerdings alle Einheiten entfernt und können wieder über .... zu den entsprechenden Formelzeichen hinzugefügt werden. Bedenken Sie aber, dass die Einheiten bei Berechnung mit Maxima zur Laufzeit prinzipiell verloren gehen.
 
 ## Ergebnisvorschau
-Aufruf dieses Dialoges über den ![25px-ClipCapIt-180904-181443.PNG](25px-ClipCapIt-180904-181443.PNG)-Button aus dem [Toolbar](../Fragen/Toolbar/index.md).
+Im [Editor](../Bibliothek/Editor/index.md#werkzeugleiste) wird die Frage mit **Durchrechnen** (bzw. **Strg+M**) mit
+Maxima bzw. dem Parser berechnet: Die Lösungen der Teilfragen werden eingetragen, der Rechengang wird nicht angezeigt.
 
-Die Berechnungen aus dem Maxima-Feld bei der [Fragendefinition](/notimplemented/index.md) können auch über den ![25px-ClipCapIt-180904-182120.PNG](25px-ClipCapIt-180904-182120.PNG)-Button durchgeführt werden. Hier wird die Berechnung durchgeführt und das Lösungsfeld ausgefüllt, aber der Rechengang wird nicht angezeigt.
-<br>![400px-ClipCapIt-180904-181415.PNG](400px-ClipCapIt-180904-181415.PNG)
+Beim Fehlersuchen oder bei komplexen Berechnungen helfen
 
-Beim Fehlersuchen oder bei komplexen Berechnungen kann es aber hilfreich sein, den ganzen Maxima-Lösungsweg zu sehen, dies ist über den ![25px-ClipCapIt-180904-181443.PNG](25px-ClipCapIt-180904-181443.PNG)-Button möchlich.
+* **Durchrechnen und Ergebnis anzeigen** – zeigt das Ergebnis der Berechnung,
+* **Teilergebnisse** – die Werte aller Variablen des Maxima-Feldes für den gewählten Datensatz,
+* **Alle Datensätze und Ergebnisse** – eine Tabelle mit den Werten aller Variablen und den Ergebnissen der Teilfragen
+  für jeden Datensatz.
 
 Kategorie:Berechnung
 

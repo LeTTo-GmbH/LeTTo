@@ -1,12 +1,41 @@
 # Testbearbeitung fortsetzen
-* Um zu einem Test weitere Beispiele hinzufügen zu können muss sich der Test im Zustand "Testbearbeitung" befinden. Dies erkennt man an dem Button "Gruppe 1" in der Symbolleiste im Modus "Beispiele Editieren" oder "Beispielsammlung":
-<br>![ClipCapIt-190927-093051.PNG](ClipCapIt-190927-093051.PNG)
-* In den Modus "Testbearbeitung" gelangt man durch [Test anlegen](../Testanlegen/index.md) oder wie hier beschrieben
-###  Testbearbeitung forstsetzen 
-* Wechseln sie in den Modus "Beispiele Editieren" oder "Beispielsammlung"
-<br>![ClipCapIt-190927-090113.PNG](ClipCapIt-190927-090113.PNG)
-* Wählen sie im Bereich "Online-Tests:" in dem gewünschten Gegenstand in der gewünschten Klasse den gewünschten Test aus
-<br>![ClipCapIt-190927-094805.PNG](ClipCapIt-190927-094805.PNG)
-* Wählen sie mit der rechten Maustaste "Test zur Bearbeitung festlegen"
-<br>![ClipCapIt-190927-094849.PNG](ClipCapIt-190927-094849.PNG)
 
+Um bei einem bestehenden Test (einer Online-Aktivität) Fragen hinzuzufügen, zu entfernen oder umzustellen, wird er
+wieder **zur Bearbeitung festgelegt**. Dafür gibt es mehrere Wege:
+
+## In der Bibliothek
+
+1. Im Menü **Bibliothek** öffnen und in der Kopfzeile **Aktivitäten** wählen.
+2. Im Dialog [Aktivität bearbeiten](../../Bibliothek/Aktivitaeten/index.md#aktivität-bearbeiten) Klasse und Fach
+   wählen bzw. die Aktivität über die **Suche** finden.
+3. Die Aktivität mit dem **Stift**, mit **Bearbeiten** oder mit einem **Doppelklick** festlegen
+   (im Kontextmenü: **Aktivität zur Bearbeitung festlegen**).
+
+![Dialog Aktivität bearbeiten](../../Bibliothek/Aktivitaeten/aktivitaeten.png)
+
+Im Bild: Suche (1), Klasse und Fach (2), Stift (5) bzw. **Bearbeiten** (7) – alle Nummern siehe
+[Aktivität bearbeiten](../../Bibliothek/Aktivitaeten/index.md#aktivität-bearbeiten).
+
+## Aus der geöffneten Aktivität
+
+Ist eine Aktivität geöffnet (zB. über die Seite des Gegenstandes oder **Zuletzt verwendet**), steht im Menü links unter
+ihrem Namen **Fragen bearbeiten**. Derselbe Knopf ist auch im Dialog mit den Einstellungen der Aktivität
+([Dialog „Aktivität bearbeiten“](../../Beurteilungen/Katalog/OnlineAktivitaet/index.md#fußleiste)) und in den
+Eigenschaften einer Aktivität im Beurteilungskatalog.
+
+![Menü bei geöffneter Aktivität](../../Einstieg/LeTTo-Hauptansicht/menue-aktivitaet.png)
+
+## Ergebnis
+
+In allen Fällen öffnet sich die Seite [Fragen der Aktivität](../../Bibliothek/Aktivitaeten/index.md#fragen-der-aktivität)
+und die Kopfzeile der Bibliothek zeigt Name und Punkte der Aktivität. Weiter mit
+[Fragen zur Aktivität hinzufügen](../BeispielezuTesthinzufügen/index.md).
+
+**Achtung:** Haben Schüler den Test schon begonnen, ändern neue oder entfernte Fragen deren Versuche nicht mehr. Wird
+eine Frage geändert, bekommen Aktivitäten mit bestehenden Ergebnissen automatisch eine Kopie der alten Version (siehe
+[Fragen bearbeiten und entkoppeln](../../Bibliothek/Aktivitaeten/index.md#fragen-bearbeiten-und-entkoppeln)).
+
+### siehe auch
+
+* [Test anlegen](../Testanlegen/index.md)
+* [Testbearbeitung fortsetzen in der alten Oberfläche](../Testbearbeitungfortsetzen-alt/index.md)

@@ -1,4 +1,7 @@
 # Schülerpasswort zurücksetzen
+
+> **Alte Oberfläche:** Diese Seite beschreibt den bisherigen LeTTo-Server. Die aktuelle Beschreibung steht unter [Benutzer](../Benutzer/index.md).
+
 <br>![500px-ClipCapIt-180621-131723.PNG](500px-ClipCapIt-180621-131723.PNG)
 Wählen Sie in der Navigation den Begriff **Konfiguration** und dort **Benutzer** aus.
 

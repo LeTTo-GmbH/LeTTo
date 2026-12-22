@@ -27,7 +27,7 @@ Ein Schüler bekommt die Klassen der Beispielsammlung, die in Schultyp und Jahrg
 sowie Klassen, in denen er direkt Mitglied ist. Allgemein gültige Schuljahre gelten in der App nie als aktuelles
 Schuljahr, ihr Inhalt erscheint also nicht auf der Startseite.
 
-**Alte Oberfläche:** Für jeden Schüler sind die angelegten Themenbereiche und die darin angelegten Gegenstände und Beispiele über die [Navigation](../../Einstieg/LeTTo-Hauptansicht/index.md#navigation) unter **Beispiele** zu finden:
+**Alte Oberfläche:** Für jeden Schüler sind die angelegten Themenbereiche und die darin angelegten Gegenstände und Beispiele über die [Navigation](../../Einstieg/LeTTo-Hauptansicht-alt/index.md#navigation) unter **Beispiele** zu finden:
 
 <br>![500px-ClipCapIt-181005-224850.PNG](500px-ClipCapIt-181005-224850.PNG)
 
