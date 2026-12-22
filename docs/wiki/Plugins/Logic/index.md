@@ -24,7 +24,12 @@ Kommentare beginnen mit `//`. Variablen der Frage werden mit `{name}` eingesetzt
 | `Y(A,B,C) = tt(0x6A)` oder `tt("01101010")` | Wahrheitstabelle als Zahl (Bit i = Zeile i) bzw. als Spalte |
 | `[S,Co] = fa(A,B,Ci)` | Baustein mit mehreren Ausgängen |
 | `G1: Y = A & B` | Name des Gatters für Layout-Befehle |
-| `def HA(a,b) -> s,c` … `end` | eigener Baustein (Teilschaltung), Aufruf wie ein Baustein |
+| `def HA(a,b) -> s,c` … `end` | eigener Baustein (Teilschaltung), Aufruf wie ein Baustein; im Schaltbild ein Kasten mit Namen und Anschlüssen |
+| `seg7(D,C,B,A)`, `led(A & B)` | Anzeigen ohne Ausgang (keine Zuweisung nötig) |
+
+**Achtung:** Signale nicht wie Teilfragen benennen (`Q0`, `Q1`, …), wenn die Frage Teilfragen hat. LeTTo hält solche
+Namen in der Plugin-Definition für Schülereingaben und zeichnet das Bild dann erst nach der Eingabe. Besser `QA`, `QB`
+oder `Q` verwenden.
 
 ### Schreibweisen
 In der Konfiguration und bei Schülereingaben sind alle gängigen Schreibweisen erlaubt:
@@ -102,9 +107,20 @@ Einstellungen im PIG gelten nur für dieses Bild.
 nicht an den Browser geschickt.
 
 ## Rechenfunktion
-Im Lösungsfeld liefert `Logic1("Y")` den Ausdruck des Ausgangs Y, `Logic1("Y","min")` die minimale DNF,
-außerdem `"dnf"`, `"knf"`, `"minknf"`, `"tt"` (Zahl der Wahrheitstabelle), `"anzahl"`, `"minterms"`, `"maxterms"`,
-`"tex"` und `"text"`.
+In Formeln der Frage (Lösungsfeld, Maxima-Feld mit LeTTo-Parser, `{=...}` im Text) ruft `plugin("Logic1","Y")` die
+Rechenfunktion des Plugins `Logic1` für den Ausgang Y auf (Ausdruck wie in der Schaltung). Der dritte Parameter wählt
+das Ergebnis:
+
+| Aufruf | Ergebnis |
+|---|---|
+| `plugin("Logic1","Y","min")` | minimale DNF |
+| `"dnf"`, `"knf"`, `"minknf"` | kanonische DNF, kanonische KNF, minimale KNF |
+| `"tt"` | Zahl der Wahrheitstabelle (Bit i = Zeile i) |
+| `"anzahl"` | Anzahl der Einsen |
+| `"minterms"`, `"maxterms"` | Liste als Text, z. B. 1,3,5 |
+| `"tex"`, `"text"` | Ausdruck als LaTeX bzw. Text, kombinierbar mit der Form: `"min,tex"` |
+
+Die Frage muss mit dem LeTTo-Parser rechnen (nicht mit Maxima).
 
 ## Grafischer Editor
 Im Konfigurationsdialog öffnet **Grafischer Editor** die Schaltung zum Bearbeiten: Bausteine aus der Palette einfügen,
