@@ -41,6 +41,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Anmeldearten je Rolle (SSO)](Administration/Setup-Service/Keycloak/Anmeldearten/index.md)
 * [Anlegen von einzelnen Lehrern mit Gegenständen](admin/AnlegenvoneinzelnenLehrernmitGegenständen/index.md)
 * [Anonyme Befragung](Tests/AnonymeBefragung/index.md)
+* [Avr](Plugins/Avr/index.md)
 * [Bearbeitung einer Aktivität fortsetzen](Tests/Testbearbeitungfortsetzen/index.md)
 * [Beispielsammlung](Fragen/Beispielsammlung/index.md)
 * [Beispielsammlung Editieren](Fragen/BeispielsammlungEditieren/index.md)
