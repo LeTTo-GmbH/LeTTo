@@ -27,7 +27,7 @@ Zahlen dürfen Einheiten haben (`200mV`, `1kHz`, `10us`). Ohne weitere Angaben s
 
 | Anweisung | Bedeutung |
 |---|---|
-| `CH1 = sin(2V,1kHz,offset=1V,phase=30)` | Sinus mit Scheitelwert und Frequenz, auch `cos` |
+| `CH1 = sin(2V,1kHz,offset=1V,phase=30°)` | Sinus mit Scheitelwert und Frequenz, auch `cos`. Winkel in Radiant (`phase=pi/6`) oder mit Einheit (`30°`, `30deg`) |
 | `CH1 = sin(U1,2*f1)` | Variablen der Frage (Datensätze und Ergebnisse der Berechnung), auch in Rechnungen und Einstellungen: `CH1.vdiv=U1/2` |
 | `CH1 = u` | Variable, die eine Funktion der Zeit `t` ist, z. B. `u=U1*sin(2*pi*f1*t)` |
 | `CH1 = if(t<1ms,U1,0V)` | Fallunterscheidung; Dauer bis zur Wiederholung mit `periode=4ms` |
@@ -35,7 +35,7 @@ Zahlen dürfen Einheiten haben (`200mV`, `1kHz`, `10us`). Ohne weitere Angaben s
 | `rect(1V,1kHz,duty=30%,tr=1us)` | Rechteck von −1 V bis +1 V, Tastgrad, Flankendauer |
 | `pwm(5V,1kHz,30%)`, `puls(5V,1kHz,10us)` | Impulse von 0 bis 5 V |
 | `tri(1V,1kHz)`, `saw(1V,1kHz)` | Dreieck, Sägezahn |
-| `dimmer(325V,50Hz,90)` | Phasenanschnitt mit Zündwinkel in Grad |
+| `dimmer(325V,50Hz,90°)` | Phasenanschnitt mit Zündwinkel (Radiant oder mit Einheit) |
 | `5V`, `2*sin(2*pi*50*t)+0.5*sin(2*pi*150*t)` | Gleichspannung, beliebiger Ausdruck (Zeit `t` in Sekunden) |
 | `5*exp(-t/1ms)` mit `periode=10ms` | nicht periodischer Ausdruck, wird nach der Periode wiederholt |
 | `rc(pwm(5V,62.5kHz,30%),1k,100nF)`, `cr(...)` | Signal nach einem RC-Tiefpass bzw. CR-Hochpass |
