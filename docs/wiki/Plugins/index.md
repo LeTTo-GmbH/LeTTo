@@ -16,6 +16,7 @@
   * [DigiGraph](DigiGraph/index.md): zeichnet digitale Signale in ein virtuelles Oszilloskop 
   * [Plot](Plot/index.md): zeichnet Funktionsgraphen  - siehe [Video](https://youtu.be/s0ju5sV31yU)
   * [EasyPlot](EasyPlot/index.md): zeichnet Funktionsgraphen wie Plot, aber im Browser - zoomen und verschieben möglich
+  * [Oszi](Oszi/index.md): bedienbares Oszilloskop mit 2 oder 4 Kanälen, Messungen, Cursor, Mathematik und FFT, auch im Design TDS224; Schüler stellen das Gerät ein oder lesen Werte ab
   * [Logic](Logic/index.md): logische Schaltungen aus Ausdrücken oder Netzliste mit Wahrheitstabelle, KV-Diagramm, Zeitdiagramm, Zustandsdiagramm und Logikanalysator; Schülereingaben und grafischer Editor
   * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
   * [Freihand](Freihand/index.md): Stellt für den Schüler ein Zeichenfenster zur Verfügung, in dem der Schüler Freihand zeichnen kann
