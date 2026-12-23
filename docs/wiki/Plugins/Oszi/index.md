@@ -22,13 +22,16 @@ Menüs, Mathematik nur mit + und −, FFT. Das Standardgerät hat den vollen Umf
 - Auf schmalen Anzeigen (Handy) steht unter dem Schirm ein Bedienfeld mit Tasten statt der Knöpfe.
 
 ## Signale definieren
-Eine Anweisung je Zeile oder durch `;` getrennt, Kommentare mit `//`, Variablen der Frage mit `{name}`.
+Eine Anweisung je Zeile oder durch `;` getrennt, Kommentare mit `//`, Variablen der Frage direkt mit ihrem Namen.
 Zahlen dürfen Einheiten haben (`200mV`, `1kHz`, `10us`). Ohne weitere Angaben stellt sich das Gerät wie mit Autoset ein.
 
 | Anweisung | Bedeutung |
 |---|---|
 | `CH1 = sin(2V,1kHz,offset=1V,phase=30)` | Sinus mit Scheitelwert und Frequenz, auch `cos` |
-| `CH1 = sin({U}V,{f}Hz)` | mit Variablen der Frage |
+| `CH1 = sin(U1,2*f1)` | Variablen der Frage (Datensätze und Ergebnisse der Berechnung), auch in Rechnungen und Einstellungen: `CH1.vdiv=U1/2` |
+| `CH1 = u` | Variable, die eine Funktion der Zeit `t` ist, z. B. `u=U1*sin(2*pi*f1*t)` |
+| `CH1 = if(t<1ms,U1,0V)` | Fallunterscheidung; Dauer bis zur Wiederholung mit `periode=4ms` |
+| `{U}`, `{=2*U1}` | Zahlenwert ohne Einheit bzw. mit LeTTo berechneten Ausdruck als Text einsetzen, z. B. `sin({U}V,1kHz)` |
 | `rect(1V,1kHz,duty=30%,tr=1us)` | Rechteck von −1 V bis +1 V, Tastgrad, Flankendauer |
 | `pwm(5V,1kHz,30%)`, `puls(5V,1kHz,10us)` | Impulse von 0 bis 5 V |
 | `tri(1V,1kHz)`, `saw(1V,1kHz)` | Dreieck, Sägezahn |
