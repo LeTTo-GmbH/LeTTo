@@ -7,7 +7,8 @@ Das erste Diagramm gibt eine Notenübersicht wieder,
 während das zweite Diagramm eine Aufschlüsselung nach Prozentwerten anzeigt.
 
 Über den Button [Detailauswertungen](#detailsauswertungen) werden die einzelnen Testfragen nach falschen und korrekten
-Ergebnissen aufgeschlüsselt
+Ergebnissen aufgeschlüsselt: Die Statistik schließt sich und die Testergebnisse wechseln in die Ansicht nach Beispielen
+(Tooltip „Ergebnisse je Frage (richtig, teilweise, falsch) in der Ansicht nach Beispielen“).
 
 ![img.png](img.png)<br>
 

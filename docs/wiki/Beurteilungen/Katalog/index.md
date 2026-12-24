@@ -122,7 +122,7 @@ Eine **Individualbeurteilung** ist daher die richtige Wahl, wenn nicht alle Sch�
 
 ## Gemeinsamer Katalog
 
-Wenn mehrere Lehrer denselben Gegenstand gemeinsam unterrichten, kann mit dem **∑-Button** in den gemeinsamen Katalog gewechselt werden.
+Wenn mehrere Lehrer denselben Gegenstand gemeinsam unterrichten, kann mit dem **∑-Button** (Tooltip **Gemeinsamer Katalog aller Lehrer**) in den gemeinsamen Katalog gewechselt werden. Im gemeinsamen Katalog ist der Knopf hervorgehoben und führt mit dem Tooltip **Zurück zum eigenen Katalog** wieder zum eigenen Katalog.
 
 ![Gemeinsamer Katalog](details/gemeinsamer-katalog-uebersicht.png)
 

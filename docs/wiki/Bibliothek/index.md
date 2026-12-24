@@ -31,7 +31,7 @@ Geöffnet wird die Bibliothek im Menü der App über **Bibliothek**. Über **Bib
 | 3 | Aktivitäten | [Aktivität zum Bearbeiten wählen](Aktivitaeten/index.md) – während eine Aktivität bearbeitet wird, stehen hier ihr Name und ihre Punkte |
 | 4 | Lupe | [Fragen suchen](Suche/index.md) |
 | 5 | Uhr | zuletzt bearbeitete Fragen |
-| 6 | Zahnrad | [Einstellungen der Bibliothek](Einstellungen/index.md): Abos, Design, Sprache, TeX-Vorlagen, fremde Server |
+| 6 | Zahnrad | [Einstellungen der Bibliothek](Einstellungen/index.md): Abos, Design, Sprache, TeX-Vorlagen, fremde Server (Tooltip „Setup: Abos, Design, Sprache, TeX, fremde Server ...“) |
 | 7 | Pfeil im Kreis | Ordnerbaum und Fragen neu vom Server laden |
 | 8 | Fragezeichen | Hilfe zur aktuellen Seite |
 | 9 | Logout | vom System abmelden |

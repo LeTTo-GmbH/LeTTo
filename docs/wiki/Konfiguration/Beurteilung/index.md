@@ -77,8 +77,8 @@ Beurteilungsart oder Notenstufe) und markiert es.
 
 | Schwere | Beispiele |
 |---|---|
-| **Fehler** | Beurteilungsart ohne bzw. mit nicht vorhandener globaler Art; Gruppe fehlt im Schema bzw. global oder ist doppelt; keine Notenstufen (außer bei Online-Arten); keine Stufe mit Untergrenze 0 %; Symbol fehlt oder ist doppelt; Prozentwert außerhalb von 0–100; negative Gewichtung; Schema ohne Name oder ohne Beurteilungsart |
-| **Warnung** | gleiche Art mit gleicher Bezeichnung; Online-Art ohne Notenstufen; mehrere Stufen mit derselben Untergrenze; Prozentwert unter der Untergrenze; leere Teilbeurteilung |
+| **Fehler** | Beurteilungsart ohne bzw. mit nicht vorhandener globaler Art; Gruppe fehlt im Schema bzw. global oder ist doppelt; keine Notenstufen (außer bei Online-Arten); keine Stufe mit Untergrenze 0 %; mehrere Stufen, die durch die aktuelle Bearbeitung dieselbe Untergrenze bekommen haben; Symbol fehlt oder ist doppelt; Prozentwert außerhalb von 0–100; negative Gewichtung; Schema ohne Name oder ohne Beurteilungsart |
+| **Warnung** | gleiche Art mit gleicher Bezeichnung; Online-Art ohne Notenstufen; mehrere Stufen mit derselben Untergrenze, die schon so gespeichert waren (zB. Mitarbeit mit +, ~, - alle ab 0 %); Prozentwert unter der Untergrenze; leere Teilbeurteilung |
 | **Hinweis** | Gewichtung 0 (zB. „Allgemeines“); Beurteilungsart ohne Gruppe bei aktiver Gruppierung |
 
 Dieselben Regeln gelten für alle Wege, auf denen ein Schema gespeichert wird. Ist das Schema eines Katalogs fehlerhaft,
@@ -92,7 +92,9 @@ welcher Notenstufe gehört – genau so, wie der Server aus einem Prozentwert di
 Bereich angezeigt. Hervorgehoben werden:
 
 * **Lücken** – unter einer Grenze gibt es keine Note (eine Stufe braucht die Untergrenze 0 %),
-* **gleiche Untergrenzen** – von mehreren Stufen mit derselben Untergrenze wird nur eine vergeben.
+* **gleiche Untergrenzen** – von mehreren Stufen mit derselben Untergrenze wird nur eine vergeben. Entsteht so eine
+  Überschneidung beim Bearbeiten neu, zeigt die Ampel Rot und das Schema kann erst mit verschiedenen Untergrenzen
+  gespeichert werden; bereits gespeicherte Überschneidungen bleiben eine Warnung.
 
 ### Markierungen (Prozentwert -1)
 
