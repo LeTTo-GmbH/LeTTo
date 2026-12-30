@@ -21,7 +21,8 @@ Stil, Layout und Bilder im Browser: siehe [Schaltungen im Browser](../../Plugins
 
 * Jeder Platz darf eine beliebige Beschaltung aus R, L und C sein: `+` für Serie, `*` für parallel, z. B. `RE1+RE2*CE`.
 * Einen Platz auslassen: `LL` (offen) oder `KS` (Kurzschluss). Am Ende dürfen Plätze entfallen.
-* Fester Wert ohne Datensatz: `R1'10k'`
+* Wert statt Name: `KOMPNI(1kOhm,5kOhm)`, auch `100nF` oder `10mH`. Die Bauteile werden durchnummeriert (hier R1 und R2,
+  bereits verwendete Namen werden übersprungen), der Wert steht in der Schaltung, ein Datensatz ist nicht nötig.
 * Umbenennen in der Zeichnung: `TE(RB1,RB2,R1,RE);R1:RC`. Der Datensatz heißt weiter `R1`.
   `RC`, `RL` und `RS` sind als Name nicht möglich, weil sie als Bauteilfolge gelesen werden.
 * Schaltungen mit mehreren Eingängen sind nur als erste Stufe möglich.
