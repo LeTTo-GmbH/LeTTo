@@ -215,8 +215,8 @@ liest weder Mails noch Dateien, Kalender oder Gruppen der Schule und kann nichts
 
 * Die App-ID `97254a09-a010-4478-be98-6ba979bd44c9` gehört zur App „LeTTo“ im Mandanten `lettogmbh.onmicrosoft.com` und ist für alle Schulen gleich,
   die den zentralen Broker nutzen. Sie ist kein Geheimnis, sie steht bei jeder Anmeldung in der Adresse.
-* Microsoft zeigt die App als **„nicht überprüft“**, solange die Prüfung der LeTTo GmbH als Herausgeber bei Microsoft noch läuft. Danach steht
-  dort „LeTTo GmbH“ mit Haken. Ob Benutzer dann selbst zustimmen dürfen, entscheidet weiter die Schule in ihren Einstellungen
+* Die LeTTo GmbH ist bei Microsoft als **Herausgeber überprüft** (seit 30.12.2026). Auf der Zustimmungsseite steht deshalb „LeTTo GmbH“ mit
+  blauem Haken. Ob Benutzer selbst zustimmen dürfen, entscheidet trotzdem die Schule in ihren Einstellungen
   (Entra Admin Center → Unternehmensanwendungen → **Zustimmung und Berechtigungen**). Die einmalige Zustimmung durch den Administrator
   funktioniert in jedem Fall.
 * Ohne die Zustimmung bleibt die Anmeldung mit LeTTo-Passwort auf der Login-Seite (gegebenenfalls mit zweitem Faktor) und mit Google möglich.

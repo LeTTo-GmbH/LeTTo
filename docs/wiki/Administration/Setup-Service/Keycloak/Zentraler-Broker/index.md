@@ -26,9 +26,10 @@ Browser ─► Login-Service ─► Keycloak des Servers (letto-keycloak) ─►
   Bestätigung mit dem LeTTo-Passwort.
 * **Abmelden:** Wer sich in LeTTo abmeldet, wird im Keycloak des Servers abgemeldet. Dieser meldet die Sitzung auch beim Broker ab, der nächste
   SSO-Login verlangt also wieder die Anmeldung beim Anbieter.
-* **Microsoft-Schulen brauchen einmal die Zustimmung ihres Administrators.** Microsoft lässt Benutzer einer fremden Organisation einer
-  App ohne verifizierten Herausgeber nicht selbst zustimmen; bei der ersten Anmeldung erscheint dann „Administratorgenehmigung erforderlich“.
-  Der IT-Administrator der Schule stimmt einmal für die ganze Schule zu, indem er als Administrator seines Microsoft-Mandanten diese Adresse öffnet:
+* **Microsoft-Schulen brauchen je nach Einstellung einmal die Zustimmung ihres Administrators.** Die LeTTo GmbH ist bei Microsoft als
+  Herausgeber der App „LeTTo“ überprüft. Ob Benutzer der App selbst zustimmen dürfen, legt aber jede Schule in ihrem Microsoft-Mandanten fest.
+  Ist es gesperrt, erscheint bei der ersten Anmeldung „Administratorgenehmigung erforderlich“. Der IT-Administrator der Schule stimmt dann
+  einmal für die ganze Schule zu, indem er als Administrator seines Microsoft-Mandanten diese Adresse öffnet:
   `https://login.microsoftonline.com/organizations/adminconsent?client_id=97254a09-a010-4478-be98-6ba979bd44c9`
 * **Mehrstufige Anmeldung bei Microsoft:** Weist Microsoft eine erfolgte MFA aus, gibt der Broker das an den Server weiter, und LeTTo fragt
   den eigenen Code nicht noch einmal ab (siehe [Zweiter Faktor](../Zweiter-Faktor/index.md#mehrstufige-anmeldung-bei-microsoft)).
