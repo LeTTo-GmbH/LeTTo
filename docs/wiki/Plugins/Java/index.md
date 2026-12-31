@@ -259,6 +259,15 @@ Geprüft wird nur, was die Schüler ändern können. Regeln und Stil zählen ers
 
 **Aufgabe prüfen** im Tab **Prüfen** bewertet die Musterlösung und die unveränderte Vorlage mit allen Tests. Die Musterlösung sollte alle Punkte erreichen, die Vorlage keine. Wer die Vorlage unverändert abgibt, bekommt immer 0 Punkte.
 
+## Abgaben vergleichen
+
+In den Ergebnissen eines Tests auf die Überschrift der Frage klicken und **Abgaben der Schüler vergleichen** wählen. Die ähnlichsten Paare stehen oben, gleiche Stellen sind in beiden Programmen in derselben Farbe markiert.
+
+- Verglichen wird der Aufbau der Programme. Andere Namen, Formatierung, Kommentare und eine andere Reihenfolge der Methoden ändern daran nichts, die Vorgabe der Aufgabe zählt nicht mit.
+- Das Ergebnis ist nur ein Hinweis und ändert keine Punkte. Bei kleinen Aufgaben sind richtige Lösungen oft von selbst gleich, solche Paare tragen den Vermerk **wenig Code**. Zum Einordnen dient die **übliche Ähnlichkeit** aller Paare.
+- Leere, unveränderte und nicht lesbare Abgaben werden nicht verglichen, mehrere Versuche derselben Person nicht untereinander.
+- Verglichen werden nur die Abgaben dieses Tests. Das Plugin bekommt keine Namen und speichert nichts.
+
 ## Aufgaben aus dem Plugin SourceCode {#sourcecode}
 
 Beim Plugin der Frage den Typ von `SourceCode` auf `Java` ändern und den Konfigurationsdialog öffnen: Musterlösung, Tests, Schlüsselwörter, erlaubte Klassen und Punkte werden übernommen, nach **Speichern** steht die Aufgabe im neuen Format. Der Name des Plugins bleibt gleich, der Text der Frage ändert sich nicht. Im Tab **Aufgabe** geht dasselbe über **Aus dem Plugin SourceCode** mit eingefügtem Text.

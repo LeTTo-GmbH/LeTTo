@@ -259,6 +259,15 @@ Solo se comprueba lo que los alumnos pueden modificar. Las reglas y el estilo so
 
 **Aufgabe prüfen** (comprobar ejercicio) en la pestaña **Prüfen** evalúa la solución modelo y la plantilla sin cambios con todas las pruebas. La solución modelo debería obtener todos los puntos, la plantilla ninguno. Entregar la plantilla sin cambios siempre da 0 puntos.
 
+## Comparar entregas
+
+En los resultados de un test, hacer clic en el encabezado de la pregunta y elegir **Comparar las entregas de los alumnos**. Los pares más parecidos aparecen arriba, las partes iguales tienen el mismo color en los dos programas.
+
+- Se compara la estructura de los programas. Otros nombres, otro formato, comentarios u otro orden de los métodos no cambian nada, y el código dado no cuenta.
+- El resultado es solo una indicación y no cambia ningún punto. En ejercicios pequeños, las soluciones correctas suelen parecerse de por sí; esos pares llevan la nota **poco código**. La **similitud habitual** de todos los pares ayuda a valorar los resultados.
+- Las entregas vacías, sin cambios o ilegibles no se comparan, ni tampoco varios intentos de la misma persona entre sí.
+- Solo se comparan las entregas de este test. El plugin no recibe nombres y no guarda nada.
+
 ## Ejercicios del plugin SourceCode {#sourcecode}
 
 En el plugin de la pregunta, cambiar el tipo de `SourceCode` a `Java` y abrir el diálogo de configuración: se toman la solución modelo, las pruebas, las palabras clave, las clases permitidas y los puntos; después de guardar, el ejercicio está en el formato nuevo. El nombre del plugin no cambia y el texto de la pregunta tampoco. En la pestaña **Aufgabe** se consigue lo mismo con un texto pegado mediante **Aus dem Plugin SourceCode**.

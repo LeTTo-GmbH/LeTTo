@@ -259,6 +259,15 @@ Seul ce que les élèves peuvent modifier est contrôlé. Les règles et le styl
 
 **Aufgabe prüfen** (vérifier l'exercice) dans l'onglet **Prüfen** évalue la solution modèle et le modèle inchangé avec tous les tests. La solution modèle devrait obtenir tous les points, le modèle aucun. Remettre le modèle inchangé donne toujours 0 point.
 
+## Comparer les travaux rendus
+
+Dans les résultats d'un test, cliquer sur l'en-tête de la question et choisir **Comparer les travaux des élèves**. Les paires les plus semblables sont en haut, les passages identiques ont la même couleur dans les deux programmes.
+
+- C'est la structure des programmes qui est comparée. D'autres noms, une autre mise en forme, des commentaires ou un autre ordre des méthodes n'y changent rien, et le code fourni ne compte pas.
+- Le résultat n'est qu'une indication et ne change aucun point. Dans les petits exercices, les solutions correctes se ressemblent souvent d'elles-mêmes ; ces paires portent la mention **peu de code**. La **similitude habituelle** de toutes les paires aide à situer les valeurs.
+- Les travaux vides, inchangés ou illisibles ne sont pas comparés, ni plusieurs essais d'une même personne entre eux.
+- Seuls les travaux de ce test sont comparés. Le plugin ne reçoit aucun nom et n'enregistre rien.
+
 ## Exercices du plugin SourceCode {#sourcecode}
 
 Dans le plugin de la question, remplacer le type `SourceCode` par `Java` et ouvrir la boîte de configuration : la solution modèle, les tests, les mots-clés, les classes autorisées et les points sont repris ; après l'enregistrement, l'exercice est au nouveau format. Le nom du plugin reste le même et le texte de la question ne change pas. Dans l'onglet **Aufgabe**, **Aus dem Plugin SourceCode** fait la même chose avec un texte collé.

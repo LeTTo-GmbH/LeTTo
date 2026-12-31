@@ -259,6 +259,15 @@ Only what students can change is checked. Rules and style count only if at least
 
 **Aufgabe prüfen** (check question) in the tab **Prüfen** grades the sample solution and the unchanged template with all tests. The sample solution should get all points, the template none. Submitting the template unchanged always gives 0 points.
 
+## Comparing submissions
+
+In the results of a test, click the heading of the question and choose **Compare student submissions**. The most similar pairs are at the top, matching parts have the same colour in both programs.
+
+- The structure of the programs is compared. Different names, formatting, comments and a different order of methods make no difference, and the given code does not count.
+- The result is only a hint and does not change any points. In small exercises, correct solutions are often alike anyway; such pairs are marked **little code**. The **usual similarity** of all pairs helps to judge the values.
+- Empty, unchanged and unreadable submissions are not compared, nor are several attempts by the same person with each other.
+- Only the submissions of this test are compared. The plugin receives no names and stores nothing.
+
 ## Questions from the SourceCode plugin {#sourcecode}
 
 In the plugin of the question, change the type from `SourceCode` to `Java` and open the configuration dialog: sample solution, tests, keywords, allowed classes and points are taken over, and after saving the question is stored in the new format. The name of the plugin stays the same and the text of the question does not change. In the tab **Aufgabe** you can do the same with pasted text using **Aus dem Plugin SourceCode**.
