@@ -206,6 +206,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Setup Environment](Administration/Docker/SetupEnvironment/index.md)
 * [Shortcuts](Einstieg/Shortcuts/index.md)
 * [SourceCode Konfiguration](Plugins/SourceCodeKonfiguration/index.md)
+* [Sql](Plugins/Sql/index.md)
 * [Stabilitätsprobleme](Administration/Stabilitätsprobleme/index.md)
 * [Suche von Fragen in der Fragensammlung](Fragen/SuchevonFrageninderFragensammlung/index.md)
 * [Svphtosv](Berechnungen/Funktionen/Svphtosv/index.md)
