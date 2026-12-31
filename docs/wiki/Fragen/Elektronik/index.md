@@ -57,8 +57,11 @@ Knoten: e Eingang, a Ausgang, n/p invertierender/nichtinvertierender Eingang, M 
 | `OPVWIEN(R1+C1,R2*C2,R3,R4)` | Wien-Brücken-Oszillator | Z1 a–p, Z2 p–M, Z3 n–M, Z4 n–a | `omega0`, `f0`, `Vmin`, `V` |
 | `OPVPHASE(C1,R1,C2,R2,C3+R3,R4)` | Phasenschieber-Oszillator | drei RC-Glieder, R4 Rückkopplung | `omega0`, `f0`, `RFmin` |
 
-Der Ausgang eines Komparators liegt auf `Upos` oder `Uneg`. Gibt es in der Frage die Datensätze `UaP` und `UaN`,
-gelten diese Werte.
+Der Ausgang eines Komparators und des Rechteckgenerators `OPVAST` erreicht `UaP = Upos − dUpos` und `UaN = Uneg + dUneg`.
+
+* `dUpos`, `dUneg`: Abstand zur positiven und zur negativen Versorgungsspannung, beide als positive Werte. LeTTo legt die
+  Datensätze mit 0 V an. Mit `dUpos` = 1,5 V und `Upos` = 15 V liegt der Ausgang auf 13,5 V.
+* `UaP`, `UaN`: Gibt es Datensätze mit diesen Namen, gelten sie direkt und `dUpos` bzw. `dUneg` wirkt nicht.
 
 ### Transistor und FET
 | Aufruf | Schaltung |
