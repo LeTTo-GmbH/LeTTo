@@ -26,6 +26,9 @@ f(x):=x^2-3;w30h
 | w{zahl}-{pixel}           | Auflösung pixel mal pixel mit einer Bildbreite in Prozent   | w30-500     |
 | w{zahl}-{pixelx}x{pixely} | Auflösung pixelx mal pixely mit einer Bildbreite in Prozent | w30-800x500 |
 
+Mit dem Button links oben im Bild wechselt man die Größe: Ist eine Bildbreite unter 100 % eingestellt (z. B. `w50`), wird das
+Bild auf die volle Breite vergrößert, ohne Angabe wird es auf `w50` verkleinert. Ein weiterer Klick stellt die ursprüngliche Größe wieder her.
+
 
 ###  mögliche size-Parameter 
 
