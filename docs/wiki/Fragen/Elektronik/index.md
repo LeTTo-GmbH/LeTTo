@@ -43,9 +43,14 @@ Knoten: e Eingang, a Ausgang, n/p invertierender/nichtinvertierender Eingang, M 
 | `OPVSUB(Z1,Z2,Z3,Z4)` | Subtrahierer | Z1 e1–n, Z2 n–a, Z3 e2–p, Z4 p–M | |
 | `OPVADD(Z1,…,ZF)` | Addierer | Z1… von e1… nach n, der letzte Platz ist die Rückkopplung | |
 | `OPVINST(Z1,…,Z7)` | Instrumentenverstärker | Z1 n1–n2, Z2 n1–a1, Z3 n2–a2, Z4 a1–n3, Z5 n3–a, Z6 a2–p3, Z7 p3–M | |
+| `OPVT(Z1,Z2,Z3,Z4)` | invertierend mit T-Glied in der Rückkopplung | Z1 e–n, Z2 n–x, Z3 x–a, Z4 x–M | |
+| `OPVT(Z1,Z2,Z3,Z4,Z5)` | überbrücktes T-Glied | wie oben, dazu Z5 n–a | |
 | `OPVLOG(R1)`, `OPVEXP(R1)` | Logarithmierer, Exponentierer | Diode D1 ist eingebaut | |
 | `OPVMFB(Z1,…,Z5)` | Filter 2. Ordnung, Gegenkopplung | Z1 e–x, Z2 x–M, Z3 x–a, Z4 x–n, Z5 n–a | `V0`, `omega0`, `f0`, `Qp`, `D` |
 | `OPVSK(Z1,…,Z6)` | Filter 2. Ordnung, Mitkopplung | Z1 e–x, Z2 x–p, Z3 x–a, Z4 p–M, Z5 n–M, Z6 n–a; ohne Z5, Z6 ist V = 1 | `V0`, `omega0`, `f0`, `Qp`, `D` |
+
+Beim idealen Operationsverstärker wirkt das T-Glied von `OPVT` wie ein Rückkopplungswiderstand `R2 + R3 + R2·R3/R4`. Mit
+R2 = R3 = 100 kΩ und R4 = 1 kΩ sind das 10,2 MΩ.
 
 ### Komparatoren und Oszillatoren
 | Aufruf | Schaltung | Beschaltung | besondere Ergebnisse |
