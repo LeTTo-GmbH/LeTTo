@@ -3,6 +3,7 @@ Spezialseiten sind Übersichts-, Such- und Hilfsseiten der LeTTo-Dokumentation. 
 Fachinhalte, sondern helfen beim Finden und Navigieren.
 
 ## Einstieg und Navigation
+
 | Seite                                         | Beschreibung                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------|
 | [Startseite](../../../index.md)                  | Einstieg in die Dokumentation mit den wichtigsten Links         |
@@ -13,12 +14,14 @@ Fachinhalte, sondern helfen beim Finden und Navigieren.
 | [HowTo](../../../howto/index.md)                 | Anleitungen zu Administration, Installation und Login           |
 
 ## Suche
+
 | Seite                                         | Beschreibung                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------|
 | [Suche](../../../search.html)                    | Volltextsuche über alle Seiten der Dokumentation                |
 | [Google-Suche](../../../searchgoogle.html)       | Volltextsuche und zusätzlich Google-Suche über doc.letto.at     |
 
 ## Kategorien
+
 | Seite                                                  | Beschreibung                                           |
 |--------------------------------------------------------|--------------------------------------------------------|
 | [Berechnung](../../Berechnungen)                   | Seiten rund um Berechnungen in Fragen                  |
@@ -27,6 +30,7 @@ Fachinhalte, sondern helfen beim Finden und Navigieren.
 | [Export](../../Fragen/Export/index.md)                           | Datenexport, PDF-Erstellung und Export-Service         |
 
 ## Funktionsreferenz für Berechnungen
+
 | Seite                                                               | Beschreibung                                         |
 |---------------------------------------------------------------------|------------------------------------------------------|
 | [Berechnungen](../../Berechnungen/index.md)                            | Übersicht über den Rechner mit allen Funktionstabellen |
@@ -35,6 +39,7 @@ Fachinhalte, sondern helfen beim Finden und Navigieren.
 | [Klammern](../../Berechnungen/index.md#klammern)                       | Bedeutung der verschiedenen Klammerarten             |
 
 ## Hilfe zum Wiki
+
 | Seite                                         | Beschreibung                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------|
 | [Help-Wiki](../Help-Wiki/index.md)            | Hinweise zum Bearbeiten des Wikis                               |
@@ -42,6 +47,7 @@ Fachinhalte, sondern helfen beim Finden und Navigieren.
 | [ToDo-Liste](../ToDo-Liste/index.md)          | Offene Punkte der Dokumentation                                 |
 
 ## Technische Seiten
+
 | Seite                                         | Beschreibung                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------|
 | [Sitemap](/sitemap.xml)                  | Liste aller Seiten für Suchmaschinen (automatisch erzeugt)      |

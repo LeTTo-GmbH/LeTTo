@@ -10,6 +10,7 @@ Der Definitionsstring bleibt gleich. Die bisherigen Plugins bleiben unverändert
 siehe auch: [Plugins](../index.md), [EasyPlot](../EasyPlot/index.md), [Vect](../Vect/index.md)
 
 ## Stil
+
 | Angabe | Wirkung | Beispiel |
 |---|---|---|
 | `stil=modern` | Standard: geglättete Linien, schlanke Pfeile, TeX-Beschriftung | `U,R1,R2;stil=modern` |
@@ -123,6 +124,7 @@ Gerechnet wird direkt im Plugin, ohne Maxima. Den Zeitverlauf gibt es nur im neu
 | `[PIG plugin1 "t UC1;input=point"/]` | Punkt markieren, ebenso `vline`, `hline` und `interval`. Beurteilt wird mit der Lösung der Teilfrage. |
 
 ### Rechenfunktionen in Formeln
+
 | Formel | Ergebnis |
 |---|---|
 | `plugin("Plugin1","tau")` | Zeitkonstante nach dem ersten Schaltzeitpunkt (bei RLC die größere) |

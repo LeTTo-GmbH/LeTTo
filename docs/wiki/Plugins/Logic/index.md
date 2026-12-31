@@ -45,6 +45,7 @@ In der Konfiguration und bei Schülereingaben sind alle gängigen Schreibweisen 
 Bindung: NICHT vor UND/NAND vor XOR/XNOR vor ODER/NOR vor imp vor equiv.
 
 ### Bausteine
+
 | Baustein | Aufruf |
 |---|---|
 | Multiplexer, Demultiplexer | `Y = mux(S, D0, D1)`, `Y = mux([S1,S0],[D0,D1,D2,D3])`, `[Y0,Y1] = demux(S, D)` |
@@ -62,6 +63,7 @@ Bindung: NICHT vor UND/NAND vor XOR/XNOR vor ODER/NOR vor imp vor equiv.
 `X = can(0x123:0x11,0x22, 500k)`. Die DigiGraph-Schreibweisen (`bit:`, `uart:`, `spi:`, `i2c:`) werden ebenfalls erkannt.
 
 ## Einstellungen
+
 | Einstellung | Werte |
 |---|---|
 | `show=` | schaltung, tabelle, kv, ausdruck, zeit, zustand, zustandstabelle, analysator, editor |
@@ -94,6 +96,7 @@ Layout: `move(G1,20,0)`, `pos(G1,100,40)`, `label(G1,"Text")`, `fix(G1)` (Vorgab
 Einstellungen im PIG gelten nur für dieses Bild.
 
 ## Schülereingaben
+
 | Einstellung | Eingabe |
 |---|---|
 | `input=kv(Y)` | KV-Diagramm ausfüllen (Zellen anklicken: leer → 1 → 0 → x) |

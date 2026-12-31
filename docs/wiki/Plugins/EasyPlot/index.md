@@ -18,6 +18,7 @@ Eine Frage lässt sich umstellen, indem man im Plugin den Typ von *Plot* auf *Ea
 bleibt gleich.
 
 ## Unterschiede zu Plot
+
 | Thema | EasyPlot |
 |---|---|
 | Zeichnen | im Browser. Das Bild für Druck und PDF zeichnet derselbe Programmcode am Server. |
@@ -74,6 +75,7 @@ schaltet wie bisher deren Darstellung auf Punkte; `vect(f)`, `line(f)` und `poly
 ebenfalls unverändert.
 
 ## Beispiele
+
 | Darstellung | Definition (Datensatz) |
 |---|---|
 | Spannung und Strom mit zwei Einheiten | `u(t):U*sin(w*t);i(t):I*cos(w*t);t:0s,40ms;u:-400V,400V;i:-3A,3A` (U=325V, w=314.159Hz, I=2A) |

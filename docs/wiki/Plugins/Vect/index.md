@@ -13,6 +13,7 @@ gelten unverändert. Das Koordinatensystem ist immer kartesisch (`xy`) und stand
 
 
 ## Vektoren
+
 | Befehl | Beschreibung | Beispiel |
 |---|---|---|
 | `vec(x0,y0,vx,vy)` | Vektor mit den Komponenten vx/vy, der im Punkt x0/y0 angreift. Auch als `vec([x0,y0],[vx,vy])`, z. B. mit Vektoren aus der Berechnung. | `vec(1m,2m,3N,4N,tex="\vec F_1")` |
