@@ -11,13 +11,14 @@
   * [Elektronik](../Fragen/Elektronik/index.md): zeichnet und berechnet Schaltungen mit OPV, Transistor und FET
   * [Wsr1, Gsr1, Dsr1, Elektronik1, Zp1](Schaltungen-Browser/index.md): die Schaltungs-Plugins mit Darstellung im Browser, Layout-Befehlen, Eingaben im Bode- und Zeigerdiagramm und Zeitverlauf (Gsr1)
   * [Zp](/notimplemented/index.md): zeichnet eine elektrische Schaltung als Zweipol auf den Bildschirm. Dieses Plugin ist nur aus Kompatibilitätsgründen  vorhanden. Es sollte statt dessen nur mehr "Wsr" verwendet werden.
-  * [SourceCode](CodeCheck/index.md): automatische Bewertung von Sourcecode(aktuell nur Java)
+  * [SourceCode](CodeCheck/index.md): automatische Bewertung von Sourcecode(aktuell nur Java), für neue Java-Aufgaben besser das Plugin [Java](Java/index.md)
   * [Graph](Graph/index.md): zeichnet ein Zeitsignal in ein virtuelles Oszilloskop  - siehe [Video](https://youtu.be/O7dSg1LACq8)
   * [DigiGraph](DigiGraph/index.md): zeichnet digitale Signale in ein virtuelles Oszilloskop 
   * [Plot](Plot/index.md): zeichnet Funktionsgraphen  - siehe [Video](https://youtu.be/s0ju5sV31yU)
   * [EasyPlot](EasyPlot/index.md): zeichnet Funktionsgraphen wie Plot, aber im Browser - zoomen und verschieben möglich
   * [Oszi](Oszi/index.md): bedienbares Oszilloskop mit 2 oder 4 Kanälen, Messungen, Cursor, Mathematik und FFT, auch im Design TDS224; Schüler stellen das Gerät ein oder lesen Werte ab
   * [Avr](Avr/index.md): Mikrocontroller (Arduino, ATmega, ATtiny) in C/C++ programmieren und an einer simulierten Schaltung testen, mit automatischer Bewertung von Programm, Stil und Schaltplan
+  * [Java](Java/index.md): Java-Programme mit mehreren Dateien schreiben, in LeTTo starten und testen; Bewertung mit Ausgabe- und Methodentests, JUnit, Regeln und Stil
   * [Sql](Sql/index.md): SQL-Aufgaben für MySQL mit eigener Datenbank zum Ausprobieren, Bewertung an mehreren Testdatenbanken; ER-Diagramme aus einem Dump oder von Schülern gezeichnet
   * [Logic](Logic/index.md): logische Schaltungen aus Ausdrücken oder Netzliste mit Wahrheitstabelle, KV-Diagramm, Zeitdiagramm, Zustandsdiagramm und Logikanalysator; Schülereingaben und grafischer Editor
   * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
