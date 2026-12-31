@@ -34,6 +34,7 @@ Stil, Layout und Bilder im Browser: siehe [Schaltungen im Browser](../../Plugins
 Knoten: e Eingang, a Ausgang, n/p invertierender/nichtinvertierender Eingang, M Masse, x und y innere Knoten.
 
 ### Operationsverstärker
+
 | Aufruf | Schaltung | Beschaltung | besondere Ergebnisse |
 |---|---|---|---|
 | `OPVI(Z1,Z2)` | invertierend | Z1 e–n, Z2 n–a | |
@@ -53,6 +54,7 @@ Beim idealen Operationsverstärker wirkt das T-Glied von `OPVT` wie ein Rückkop
 R2 = R3 = 100 kΩ und R4 = 1 kΩ sind das 10,2 MΩ.
 
 ### Komparatoren und Oszillatoren
+
 | Aufruf | Schaltung | Beschaltung | besondere Ergebnisse |
 |---|---|---|---|
 | `KOMP()` | Komparator | Ue an p, Uref an n | `UaAuf`, `UaAb` |
@@ -69,6 +71,7 @@ Der Ausgang eines Komparators und des Rechteckgenerators `OPVAST` erreicht `UaP 
 * `UaP`, `UaN`: Gibt es Datensätze mit diesen Namen, gelten sie direkt und `dUpos` bzw. `dUneg` wirkt nicht.
 
 ### Transistor und FET
+
 | Aufruf | Schaltung |
 |---|---|
 | `TE(RB1,RB2,R1,ZE,CK1,CK2,Z)` | Emitterschaltung: R1 am Kollektor, ZE am Emitter, Z Last |
@@ -99,6 +102,7 @@ Modell: Die Basis-Emitter-Spannung `dcUBET1` ist konstant, `BT1` ist die Gleichs
 Wechselstromverstärkung. Der MOSFET rechnet mit `ID=K*(UGS-Uth)^2`, der Sperrschicht-FET mit `IDSS` und `UP`.
 
 ## Optionen
+
 | Angabe | Wirkung |
 |---|---|
 | `;pnp` | pnp-Transistor (Standard `npn`), die Versorgung ist negativ |
@@ -107,6 +111,7 @@ Wechselstromverstärkung. Der MOSFET rechnet mit `ID=K*(UGS-Uth)^2`, der Sperrsc
 | `;h` | zusätzlich h-Parameter `h11eT1`, `h21eT1` |
 
 ## Bilder
+
 | PIG-Tag | Bild |
 |---|---|
 | `[PIG Elektronik1 "S w50"]` | Schaltung |
