@@ -51,6 +51,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Berechtigungen verwalten](Fragen/Dialoge/Berechtigungenverwalten/index.md)
 * [Betreiben hinter einem Apache-Server](Administration/BetreibenhintereinemApache-Server/index.md)
 * [Beurteilungskonfiguration](Beurteilungen/Beurteilungskonfiguration/index.md)
+* [Chemie](Plugins/Chemie/index.md)
 * [CodeCheck](Plugins/CodeCheck/index.md)
 * [Container Struktur](Administration/Docker/ContainerStruktur/index.md)
 * [Csin](Berechnungen/Funktionen/Csin/index.md)
