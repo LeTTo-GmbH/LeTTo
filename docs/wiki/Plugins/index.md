@@ -20,6 +20,7 @@
   * [Avr](Avr/index.md): Mikrocontroller (Arduino, ATmega, ATtiny) in C/C++ programmieren und an einer simulierten Schaltung testen, mit automatischer Bewertung von Programm, Stil und Schaltplan
   * [Java](Java/index.md): Java-Programme mit mehreren Dateien schreiben, in LeTTo starten und testen; Bewertung mit Ausgabe- und Methodentests, JUnit, Regeln und Stil
   * [Sql](Sql/index.md): SQL-Aufgaben für MySQL mit eigener Datenbank zum Ausprobieren, Bewertung an mehreren Testdatenbanken; ER-Diagramme aus einem Dump oder von Schülern gezeichnet
+  * [Musik](Musik/index.md): zeichnet Notenblätter und spielt sie ab; Schüler schreiben Noten (auch als Melodie- und Rhythmusdiktat), benennen Akkorde und Intervalle, ergänzen Akkordsymbole und finden falsche Töne; Import aus MusicXML und MIDI
   * [Logic](Logic/index.md): logische Schaltungen aus Ausdrücken oder Netzliste mit Wahrheitstabelle, KV-Diagramm, Zeitdiagramm, Zustandsdiagramm und Logikanalysator; Schülereingaben und grafischer Editor
   * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
   * [Freihand](Freihand/index.md): Stellt für den Schüler ein Zeichenfenster zur Verfügung, in dem der Schüler Freihand zeichnen kann
