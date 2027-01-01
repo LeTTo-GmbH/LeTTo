@@ -21,6 +21,7 @@
   * [Java](Java/index.md): Java-Programme mit mehreren Dateien schreiben, in LeTTo starten und testen; Bewertung mit Ausgabe- und Methodentests, JUnit, Regeln und Stil
   * [Sql](Sql/index.md): SQL-Aufgaben für MySQL mit eigener Datenbank zum Ausprobieren, Bewertung an mehreren Testdatenbanken; ER-Diagramme aus einem Dump oder von Schülern gezeichnet
   * [Chemie](Chemie/index.md): Formeln, Reaktionsgleichungen, Periodensystem, Atommodell, Moleküle (auch räumlich), Kristallgitter und Gefahrensymbole anzeigen und von Schülern eingeben lassen
+  * [Geo](Geo/index.md): Landkarten der Welt, der Kontinente, der Staaten und von Österreich (Bundesländer, Bezirke) mit wählbaren Ebenen, thematische Karten zu Einwohnern und Amtssprachen, stumme Karten zum Zuordnen mit Maus oder Finger
   * [Logic](Logic/index.md): logische Schaltungen aus Ausdrücken oder Netzliste mit Wahrheitstabelle, KV-Diagramm, Zeitdiagramm, Zustandsdiagramm und Logikanalysator; Schülereingaben und grafischer Editor
   * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
   * [Freihand](Freihand/index.md): Stellt für den Schüler ein Zeichenfenster zur Verfügung, in dem der Schüler Freihand zeichnen kann

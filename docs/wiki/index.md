@@ -103,6 +103,7 @@ Startseite: [Hauptseite](Hauptseite/index.md) · Die Seiten sind in Bereiche geg
 * [Freihand](Plugins/Freihand/index.md)
 * [Funktionen](Berechnungen/Funktionen/index.md)
 * [Gelöschte Schulen (Setup-Service)](Administration/Setup-Service/Geloeschte-Schulen/index.md)
+* [Geo](Plugins/Geo/index.md)
 * [Globale Kategorien](admin/GlobaleKategorien/index.md)
 * [Globale Konfiguration](admin/global/GlobaleKonfiguration/index.md)
 * [Globaler Administrator](admin/global/index.md)
