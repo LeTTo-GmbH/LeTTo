@@ -22,6 +22,7 @@
   * [Sql](Sql/index.md): SQL-Aufgaben für MySQL mit eigener Datenbank zum Ausprobieren, Bewertung an mehreren Testdatenbanken; ER-Diagramme aus einem Dump oder von Schülern gezeichnet
   * [Musik](Musik/index.md): zeichnet Notenblätter und spielt sie ab; Schüler schreiben Noten (auch als Melodie- und Rhythmusdiktat), benennen Akkorde und Intervalle, ergänzen Akkordsymbole und finden falsche Töne; Import aus MusicXML und MIDI
   * [Chemie](Chemie/index.md): Formeln, Reaktionsgleichungen, Periodensystem, Atommodell, Moleküle (auch räumlich), Kristallgitter und Gefahrensymbole anzeigen und von Schülern eingeben lassen
+  * [Geo](Geo/index.md): Landkarten der Welt, der Kontinente, der Staaten und von Österreich (Bundesländer, Bezirke) mit wählbaren Ebenen, thematische Karten zu Einwohnern und Amtssprachen, stumme Karten zum Zuordnen mit Maus oder Finger
   * [Logic](Logic/index.md): logische Schaltungen aus Ausdrücken oder Netzliste mit Wahrheitstabelle, KV-Diagramm, Zeitdiagramm, Zustandsdiagramm und Logikanalysator; Schülereingaben und grafischer Editor
   * [Vect](Vect/index.md): zeichnet Vektoren mit Maßstab je Einheit im kartesischen Koordinatensystem, im Browser zoom- und verschiebbar
   * [Freihand](Freihand/index.md): Stellt für den Schüler ein Zeichenfenster zur Verfügung, in dem der Schüler Freihand zeichnen kann
