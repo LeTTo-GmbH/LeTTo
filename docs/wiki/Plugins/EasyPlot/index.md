@@ -50,6 +50,7 @@ Alle Parameter von [Plot](../Plot/index.md) gelten weiter. Dazu kommen:
 | `zoom=a..b` | Grenzen des Zoomfaktors bezogen auf die Startansicht: `a` ist der kleinste sichtbare Ausschnitt (0.1 = zehnfach vergrößert), `b` der größte (10 = zehnfach verkleinert). Standard: `0.1..10` | `zoom=0.5..4` |
 | Achse `...,zoom=von..bis` | Bereich einer Achse, der beim Zoomen und Verschieben nicht verlassen werden darf, mit Einheit | `t:0s,10ms,zoom=0s..100ms` |
 | `scale2=axis` oder `legend` | Zweite Einheit in der komplexen Ebene bzw. bei `xy`: eigene Skala rechts und oben (`axis`, Standard) oder Maßstab in der Legende (`legend`) | `scale2=legend` |
+| `tools=measure,circle,line,point,rect,polyline,polygon` oder `tools=all` | Werkzeugleiste für [Hilfskonstruktionen](#hilfskonstruktionen) des Schülers | `tools=line,circle,measure` |
 | `equal=on` oder `off` | Maßstab 1:1 ein- oder ausschalten. Standard: `on` bei `xy` und Ortskurve, sonst `off` | `equal=off` |
 | `hide=f` (auch `hide=f,g`) | Die Funktion legt nur ihre Achse fest und wird weder gezeichnet noch in der Legende gezeigt; ihr Ausdruck wird nicht an den Browser geschickt. Gedacht für `input=sketch`, wenn die Achse der gesuchten Funktion gebraucht wird. | `u(t):=10V*sin(314Hz*t);hide=u;input=sketch` |
 
@@ -97,7 +98,8 @@ Die richtige Lösung steht im Lösungsfeld der Teilfrage. Die Toleranz der Teilf
 |---|---|---|---|
 | `input=phasor` | Zeiger vom Ursprung: Spitze setzen | `[3+4*%i, 2-%i]` oder `[[3,4],[2,-1]]` | jeder Zeiger muss getroffen sein, Reihenfolge egal |
 | `input=phasorchain` | Zeigerkette: jeder Zeiger beginnt an der Spitze des vorigen, die Summe wird strichliert gezeigt | `[1V+2V*%i, 3V-1V*%i]` | Reihenfolge zählt |
-| `input=circle` | Kreise: Mittelpunkt setzen, Radius ziehen | `[[mx,my,r], ...]` | Mittelpunkt und Radius, Reihenfolge egal |
+| `input=circle` | ein Kreis aus zwei Punkten: Mittelpunkt und Punkt am Kreis; ein neuer Kreis ersetzt den alten | `[mx,my,r]` | Mittelpunkt und Radius |
+| `input=circles` | mehrere Kreise, jeder aus Mittelpunkt und Punkt am Kreis | `[[mx,my,r], ...]` | Mittelpunkt und Radius, Reihenfolge egal |
 | `input=interval` | Bereiche auf der waagrechten Achse: Anfang setzen, Ende ziehen | `[[2ms,5ms], ...]` | Grenzen, Reihenfolge egal |
 | `input=sketch` | Graph frei skizzieren; Übermalen ersetzt die Skizze im übermalten Bereich | `x^2-1` oder `y=x^2-1` | anteilig, siehe unten |
 | `input=bodeasym` | Asymptotenzug im Betragsdiagramm (`bode`): Knickpunkte setzen, Steigungen rasten auf Vielfache von 20 dB/Dekade ein und werden angezeigt | Matrix der Knickpunkte `[[1Hz,0],[159Hz,0],[100kHz,-56]]` (Pegel in dB) oder die Übertragungsfunktion `1/(1+s/1000)` | Knickfrequenzen, Steigungen und Pegel |
@@ -114,6 +116,31 @@ liegt der Knick bei f = ω/2π. Eine Matrix gibt die Knickpunkte direkt vor. Die
 (bezogen auf die Zahl der Dekaden der Achse, mindestens 0,02 Dekaden) abweichen, Steigungen um 5 dB/Dekade.
 
 Beispiel: `G(s):1/(1+s*R*C);bode;f:1Hz,100kHz;input=bodeasym` mit der Lösung `1/(1+s*R*C)`.
+
+## Hilfskonstruktionen
+Mit `tools=` erscheint über dem Bild eine Werkzeugleiste, mit der der Schüler messen und Hilfskonstruktionen zeichnen
+kann. Sie sind **türkis, dünn und strichliert** und haben offene Punkte; die Lösungseingabe ist durchgezogen und hat die
+Farbe von `inputcolor`. Hilfskonstruktionen werden **nicht gespeichert** und **zählen nicht für die Beurteilung**: Nach
+dem Prüfen oder einem Seitenwechsel sind sie weg.
+
+| Werkzeug | Bedienung |
+|---|---|
+| `measure` | Abstand messen: zwei Punkte. Die Länge bleibt am Maß stehen; haben die Achsen verschiedene Einheiten, stehen dort Δx und Δy. |
+| `line` | Gerade durch zwei Punkte |
+| `circle` | Kreis aus Mittelpunkt und Punkt am Kreis |
+| `point` | einzelner Punkt |
+| `rect` | Rechteck aus zwei gegenüberliegenden Ecken |
+| `polyline` | Linienzug: Punkte anklicken, Doppelklick beendet |
+| `polygon` | Polygon: Punkte anklicken, Doppelklick oder Klick auf den ersten Punkt beendet |
+| `all` | alle Werkzeuge |
+
+* **Lösung** schaltet zurück zur Eingabe der Lösung. Am Anfang ist die Lösungseingabe eingeschaltet.
+* **Verschieben** (Pfeilkreuz) bewegt Hilfskonstruktionen an ihren Punkten oder als Ganzes, daneben das ganze Bild.
+* Zwei Punkte kann man anklicken oder ziehen. Neue Punkte rasten auf vorhandene Punkte ein.
+* **Löschen**: Rechtsklick oder langes Drücken auf die Konstruktion, alle mit dem Papierkorb. **Strg+Z** macht rückgängig.
+* `tools=` geht auch ohne Eingabe (`input=off`), zum Beispiel nur zum Messen in einem Diagramm.
+
+Beispiel: `x:-5,5;y:-5,5;xy;input=point;tools=line,circle,measure`
 
 ## Animation
 Mit `anim=name:von,bis,...` wird ein Animationsparameter definiert, höchstens 5 je Bild. Der Name ist in Funktionen und
